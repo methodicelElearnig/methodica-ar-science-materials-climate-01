@@ -5758,6 +5758,3 @@ video[data-char-pose] { mix-blend-mode: multiply; clip-path: inset(0 0 3px 0); }
 /* flip-card backs and the class-task table are sized for Hebrew line breaks: let Arabic wrap */
 .mc-frc .frc-card-back-content { white-space: normal; }
 .mc-ct-table th, .mc-ct-table td { white-space: normal; }
-/* Arabic build: the narration mp3 files are Hebrew; hide every play / mute control until an Arabic recording exists */
-.mc-narr-btn, .mc-narr-mute, .tra-btn.mc-car-tra { display: none !important; }
-.mc-fio .fio-stage, #s1 .fio-stage, #s2 .fio-stage, #s3 .fio-stage { cursor: default !important; }

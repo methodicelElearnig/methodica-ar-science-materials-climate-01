@@ -551,7 +551,7 @@ function mcCarNarrShow(id, k) {
   if (mcCarNarrK[id] === k) { mcCarNarrGate(id); return; }   /* a DEV re-send of the same card */
   mcCarNarrK[id] = k;
   a.pause();
-  a.src = `assets/audio/narration-${id}-${k + 1}.mp3?v=2026120101`;
+  a.src = `assets/audio/narration-${id}-${k + 1}.mp3?v=2026120304`;
   a.onended = () => { mcCarNarrBtn(id, 'ended'); mcCarNarrDone(id, k); };
   mcCarNarrGate(id);
   mcCarNarrBtn(id, 'idle');                        /* Elad 30.11 (later): NEVER auto-plays - only a press on האזנה starts it */
@@ -711,14 +711,14 @@ function mcNarrEnter(n) {
   }
   /* QA 30.11.26 (producer): a screen whose narration already ended never auto-plays again - the whole text shows,
      המשך stays open, and only the play button starts the narration */
-  /* Arabic build: no Hebrew audio, no autoplay */
-  mcNarrHalt(n); mcNarrOpen(n); return;
+  if (mcNarrHeard[n]) { mcNarrHalt(n); mcNarrGate(n, true); return; }
+  mcNarrPlay(n);
 }
 /* the narrated lines start HIDDEN (before the first paint of the screen, not one frame after the
    enter hook) - mcNarrHalt / the end of the track shows them all */
 MC_NARRATED.forEach(k => { const scr = document.getElementById('s' + k); if (scr) scr.classList.add('mc-narr-on'); });
 /* Figma spec (19.11): a click anywhere on the picture plays / pauses, like the button */
-MC_NARRATED.forEach(k => { const st = document.querySelector('#s' + k + ' .fio-stage'); if (st) { st.style.cursor = 'pointer'; /* Arabic build: no narration on click */ } });
+MC_NARRATED.forEach(k => { const st = document.querySelector('#s' + k + ' .fio-stage'); if (st) { st.style.cursor = 'pointer'; st.addEventListener('click', () => mcNarrPauseToggle(k)); } });
 function mcNarrLeave(n) {
   mcCarNarrLeave(n);
   MC_NARRATED.forEach(k => {
