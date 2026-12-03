@@ -1,0 +1,9 @@
+{
+  "_about": "Largest box each image is DRAWN in, in 1280-wide design px (the #app canvas), measured 2026-12-03 in Chrome (getBoundingClientRect / canvas scale, goTo(n) on every screen 0-45 of the seven pages). reencode-media.py resizes to 2 x the box (cover rule: the larger of the two ratios), never upscales, and skips a shrink under 10 %. Absent here = natural size kept, only re-encoded: (a) every image the learner can ZOOM (no data-no-zoom: graph-ai-summary.png, graph-consensus.jpg, study-1.png, graph-1.png, plastic-road.jpg, bottle-graphs-deck.jpg, pb-graph-1/2/3.jpg - the overlay draws them near full canvas), (b) images already under 2 x their box (comic-1/2/3.jpg full-bleed 1280 wide at 1661 natural, carousel-1..5.jpg 388x390 at 628x632, phone-store.jpg 660x536 at 734x596, bottles-bg.jpg and packaging-story.jpg full-bleed, the companion stills at up to 344 px high), (c) every file under 100 KB. The carousel's cards 2-5 are hidden at measure time and share card 1's box.",
+  "thought-cloud.png":   [[384, 298]],
+  "pencil-boy.png":      [[158, 213]],
+  "card-landfill.jpg":   [[176, 116]],
+  "card-mining.jpg":     [[176, 116]],
+  "card-factory.jpg":    [[176, 116]],
+  "kids-laptop.jpg":     [[380, 253]]
+}

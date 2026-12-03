@@ -1,0 +1,21 @@
+| op | file | bytes before | bytes after | px before | px after | box | parameters | verdict |
+|---|---|---|---|---|---|---|---|---|
+| reencode | `methodica-science-materials-climate-01-01/assets/img/carousel-1.jpg` | 151,202 | 151,202 | 628x632 | 628x632 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | kept (no gain) |
+| reencode | `methodica-science-materials-climate-01-01/assets/img/comic-1.jpg` | 439,246 | 345,464 | 1661x895 | 1661x895 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-01/assets/img/comic-2.jpg` | 426,475 | 328,907 | 1661x895 | 1661x895 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-01/assets/img/comic-3.jpg` | 408,680 | 319,286 | 1661x895 | 1661x895 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-02/assets/img/graph-consensus.jpg` | 643,426 | 294,166 | 1600x1067 | 1600x1067 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| resize+quantize | `methodica-science-materials-climate-01-02/assets/img/pencil-boy.png` | 617,433 | 44,444 | 640x861 | 317x426 | 158x213 | LANCZOS 640x861 -> 317x426 (2 x box 158x213); libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `methodica-science-materials-climate-01-02/assets/img/study-1.png` | 272,184 | 70,552 | 2000x962 | 2000x962 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| reencode | `methodica-science-materials-climate-01-04/assets/img/plastic-road.jpg` | 159,542 | 141,600 | 1000x563 | 1000x563 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| quantize | `methodica-science-materials-climate-01-05/assets/img/graph-1.png` | 846,755 | 213,256 | 1600x965 | 1600x965 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| reencode | `methodica-science-materials-climate-01-06/assets/img/bottle-graphs-deck.jpg` | 395,674 | 165,100 | 1494x1006 | 1494x1006 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-06/assets/img/bottles-bg.jpg` | 443,359 | 443,359 | 2560x1435 | 2560x1435 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | kept (no gain) |
+| reencode | `methodica-science-materials-climate-01-07/assets/img/packaging-story.jpg` | 348,421 | 153,514 | 1550x1014 | 1550x1014 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-07/assets/img/pb-graph-1.jpg` | 149,212 | 80,386 | 1600x913 | 1600x913 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-07/assets/img/pb-graph-2.jpg` | 135,259 | 71,183 | 1600x909 | 1600x909 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| reencode | `methodica-science-materials-climate-01-07/assets/img/pb-graph-3.jpg` | 144,529 | 76,577 | 1600x908 | 1600x908 | none: native kept | Pillow JPEG q82 progressive optimize, EXIF dropped | written |
+| quantize | `unit-assets/img/character-purple.png` | 390,235 | 129,124 | 402x576 | 402x576 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/character-yellow-pencil.png` | 314,687 | 71,688 | 317x746 | 317x746 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/character-yellow.png` | 206,793 | 61,259 | 252x640 | 252x640 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |
+| quantize | `unit-assets/img/graph-ai-summary.png` | 1,352,595 | 423,848 | 1611x970 | 1611x970 | none: native kept | libimagequant 256 colours, dither 1.0, quality 70-95; oxipng -o4 --strip safe | written |

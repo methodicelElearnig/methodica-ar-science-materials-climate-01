@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-store">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</title>
+<!-- The shared xAPI library is fetched by unit-js/50-loader.js from the end of the body, after the parser
+     has queued the page's media; preloading it from the head puts it FIRST in the queue
+     (BOOT-AND-RESUME-HARDENING §2.3). The href must equal what 50-loader.js builds (no ?v=, no
+     crossorigin) or the browser fetches it twice; the letter changes together with LIB720 there. -->
+<link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapiwrapper.min.js">
+<link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapi-720-l.js">
+<link rel="preconnect" href="https://kata.cet.ac.il">
+<link rel="stylesheet" href="../unit-assets/fonts/fonts.css?v=2026120303ar">
+  <link rel="stylesheet" href="../unit-css/styles.css?v=2026120303ar">
+</head>
+<body data-subject-theme="science">
+<!-- Boot cover (Documentation/reporting-and-resume §8.11). A SIBLING of #stage, not inside the
+     scaled #app, inline-styled so a stale stylesheet cannot leave it useless. It hides the first
+     screen until the resume decision is known; 40-resume.js dropBootCover() removes it from every
+     exit path of 50-loader.js. The inline net below needs no other file: it lifts the cover
+     after 800ms - or, while a restore may be in flight (window.__resumeInFlight), waits for it up
+     to a hard 6s ceiling (the science family's). -->
+<div id="boot-cover" style="position:fixed;inset:0;z-index:9999;background:#fff"></div>
+<script>
+(function () {
+  /* A Kata launch (registration in the query) may have a document to restore: raise the flag HERE,
+     before any script is fetched. bootXAPI raises it too, but from the last script tag, which on a
+     cold cache arrives after the 800 ms below. Without a registration (local, dev) the 800 ms
+     behaviour is unchanged. */
+  if (/[?&]registration=/.test(location.search)) window.__resumeInFlight = true;
+  var t0 = Date.now();
+  function tick() {
+    var c = document.getElementById('boot-cover');
+    if (!c || !c.parentNode) return;
+    if (window.__resumeInFlight && Date.now() - t0 < 6000) { setTimeout(tick, 100); return; }
+    c.parentNode.removeChild(c);
+  }
+  setTimeout(tick, 800);
+})();
+</script>
+<div id="stage">
+<div id="app">
+  
+  <!-- Report/issue flag - the APPROVED chrome, copied verbatim from
+       shared/720-core/chrome/chrome-snippets.html. Do not restyle, do not
+       rebuild. The old PNG pair is gone: its hover export was a stale
+       SCIENCE-mode render (#019DE5), which is what made hover look wrong in
+       a maths unit. The glyph is live SVG driven by currentColor. -->
+  <button class="flag-btn" id="flag-btn" type="button" aria-label="هل وجدتم مشكلة؟">
+        <span class="flag-btn-icon">
+          <span class="flag-btn-glyph" aria-hidden="true">
+            <svg class="flag-btn-glyph-pole" viewBox="0 0 0.794329 17.0005" preserveAspectRatio="none" fill="none">
+              <path
+                d="M0.397164 17C0.177722 17 0 16.8239 0 16.6065V0.393501C0 0.176082 0.177722 0 0.397164 0C0.616607 0 0.794329 0.176082 0.794329 0.393501V16.607C0.794329 16.8245 0.616607 17.0005 0.397164 17.0005V17Z"
+                fill="currentColor" />
+            </svg>
+            <svg class="flag-btn-glyph-banner" viewBox="0 0 12 9.31542" preserveAspectRatio="none" fill="none">
+              <path
+                d="M2.76227 9.31542C1.91972 9.31542 1.06958 9.15545 0.213483 8.71363C0.0823588 8.64599 0 8.51124 0 8.36469V0.950975C0 0.814619 0.0715221 0.687925 0.188558 0.615989C0.305594 0.54459 0.45189 0.537611 0.574886 0.598811C0.577053 0.599884 0.578679 0.600958 0.580846 0.602032C2.31309 1.49586 4.05563 1.046 5.90003 0.569821C7.80946 0.0770055 9.78336 -0.431915 11.7865 0.601495C11.9176 0.669136 12 0.803882 12 0.950438V8.36415C12 8.4946 11.9344 8.617 11.8255 8.69001C11.7166 8.76302 11.5774 8.77805 11.4555 8.72974C11.443 8.7249 11.4311 8.71954 11.4197 8.71363C9.68745 7.8198 7.94491 8.26967 6.10051 8.7453C5.00709 9.02714 3.89199 9.31489 2.76281 9.31489L2.76227 9.31542ZM0.793787 8.11935C2.45559 8.87307 4.13094 8.44038 5.90003 7.98407C7.62469 7.53903 9.40191 7.08057 11.2062 7.75806V1.19631C9.54441 0.442591 7.86906 0.875281 6.09997 1.33159C4.37531 1.77663 2.59755 2.23509 0.793787 1.5576V8.11935Z"
+                fill="currentColor" />
+            </svg>
+          </span>
+        </span>
+        <span class="flag-btn-label">هل وجدتم مشكلة؟</span>
+      </button>
+
+  <!-- SCREENS - רכיב 1 · ללמוד משהו חדש · שקופיות 2-15 · מסכים 0-8 (KICKOFF.md) -->
+
+  <!-- ══ S0 - deck slide 2 · SelectionScreen-ShortText -> TwoOptionSelection (library). Yellow LEFT,
+       green RIGHT, as drawn (option-cards is ltr: the first child is leftmost). The notes' launch GIFs
+       are not supplied - the stills stand in. Yellow card = the popcorn clip (Elad 11.11: a clip that is not the next transition). ══ -->
+  <section class="screen" data-screen="0" id="s0">
+    <div class="select-content">
+      <div class="select-head">
+        <h1 class="select-title">من سيرافقنا في التعلّم؟</h1>
+        <p class="select-lead">اختاروا شخصية</p>
+      </div>
+      <div class="option-cards" role="radiogroup" aria-label="اختاروا شخصية">
+        <div class="option-card" role="radio" aria-checked="false" tabindex="0"
+             data-value="character-yellow" aria-label="وحش فروي أصفر، طويل ونحيف، على رأسه شريط بنفسجي" onclick="selectOption(this)">
+          <div class="option-card-img"><video class="option-card-video" src="../unit-assets/video/yellow-popcorn.mp4" autoplay loop muted playsinline preload="auto" aria-label="وحش فروي أصفر، طويل ونحيف، على رأسه شريط بنفسجي، يأكل الفشار" data-no-zoom></video></div>
+        </div>
+        <div class="option-card" role="radio" aria-checked="false" tabindex="0"
+             data-value="character-purple" aria-label="وحش فروي بنفسجي ومستدير" onclick="selectOption(this)">
+          <div class="option-card-img"><video class="option-card-video" src="../unit-assets/video/purple-selection.mp4" autoplay loop muted playsinline preload="auto" aria-label="وحش فروي بنفسجي ومستدير" data-no-zoom></video></div>
+        </div>
+      </div>
+    </div>
+    <button class="btn-continue" id="s0-continue" disabled onclick="advanceScreen()">اخترتُ</button>
+  </section>
+
+  <!-- ══ S1 - deck slide 4 · FullImageWithTextOverlay - A (comic 1). Narration (Intro + Merchant +
+       Kanji, one track) drives the reveal: caption with the picture, the merchant's bubble with his
+       voice, then the boy's; המשך after the narration (notes). ══ -->
+  <section class="screen mc-comic" data-screen="1" id="s1" data-flag="high">
+    <audio id="s1-narration" src="assets/audio/narration-s1.mp3" preload="none"></audio>
+    <div class="fio-stage mc-comic-stage"><img loading="lazy" class="fio-img" src="assets/img/comic-1.jpg?v=4" alt="شارع سوق: كانجي يحمل هاتفًا في يده، وتاجر يمدّ إليه هاتفًا جديدًا" data-no-zoom></div>
+    <div class="mc-comic-caption mc-nl" data-t="0"><p><strong>كانجي يتجوّل بين أكشاك السوق.</strong><br><strong>فجأة يقترب منه تاجر متحمّس ويعرض عليه عرضًا يصعب رفضه.</strong></p></div>
+    <div class="mc-bubble mc-nl" data-tip="0.14,0" data-at="0.646,0.452" data-t="7.68" style="left:802.1px;top:364.0px;width:344.6px;height:106.3px">
+      <img class="mc-bubble-art mc-flip-v" src="assets/img/bubble-wide.svg" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:23.2px;top:48.7px;width:293.6px;min-height:36.4px">يا صديقي، عندي لك هاتف جديد!</p>
+    </div>
+    <div class="mc-bubble mc-nl" data-tip="0.60,1" data-at="0.236,0.394" data-t="11.24" style="left:100.6px;top:101.8px;width:330px;height:258.2px">
+      <img class="mc-bubble-art" src="assets/img/bubble-tall.svg" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:24px;top:59.9px;width:270px;min-height:116.3px">هاتفي ما زال يعمل،<br>والغطاء ممتاز. فلماذا أستبدله؟<br>سمعتُ أن إنتاج أشياء<br>جديدة يؤثر في البيئة...</p>
+    </div>
+    <div class="mc-narr-ctrls" data-no-zoom>
+      <button type="button" class="mc-narr-btn mc-vc" id="s1-narr-btn" onclick="mcNarrPauseToggle(1)" aria-label="تشغيل القراءة الصوتية">
+        <svg class="mc-narr-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+        <svg class="mc-narr-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="2" fill="currentColor"/></svg>
+        <svg class="vc-ico-restart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.5 18.6a6.6 6.6 0 1 0-6.4-8.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M2.6 9.6h6.6L5.9 14z" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+    <button class="btn-continue" disabled onclick="advanceScreen()">متابعة</button>
+    <button class="btn-back" onclick="goTo(0)">رجوع</button>
+  </section>
+
+  <!-- ══ S2 - deck slide 5 · FullImageWithTextOverlay - A (comic 2): merchant first, then the boy. ══ -->
+  <section class="screen mc-comic" data-screen="2" id="s2" data-flag="high">
+    <audio id="s2-narration" src="assets/audio/narration-s2.mp3" preload="none"></audio>
+    <div class="fio-stage mc-comic-stage"><img loading="lazy" class="fio-img" src="assets/img/comic-2.jpg?v=4" alt="التاجر يعرض على كانجي هاتفًا جديدًا أمام كشك" data-no-zoom></div>
+    <div class="mc-bubble mc-nl" data-tip="0.09,1" data-at="0.714,0.440" data-t="1.0" style="left:871.3px;top:47.1px;width:335px;height:226.0px">
+      <img class="mc-bubble-art mc-flip-h" src="assets/img/bubble-tall.svg" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:24px;top:42.1px;width:271px;min-height:124.4px">هذا طراز أحدث. أذكى.<br>محسَّن أكثر. يوجد في العالم<br>مليارات الهواتف...<br>كم هاتفًا ستشتري اليوم؟</p>
+    </div>
+    <div class="mc-bubble mc-nl" data-tip="0.83,1" data-at="0.196,0.330" data-t="9.53" style="left:89.1px;top:101.7px;width:162.9px;height:120.6px">
+      <img class="mc-bubble-art mc-flip-h" src="assets/img/bubble-small.svg" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:24.5px;top:27.5px;width:107.0px;min-height:36.4px">واحد...</p>
+    </div>
+    <div class="mc-narr-ctrls" data-no-zoom>
+      <button type="button" class="mc-narr-btn mc-vc" id="s2-narr-btn" onclick="mcNarrPauseToggle(2)" aria-label="تشغيل القراءة الصوتية">
+        <svg class="mc-narr-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+        <svg class="mc-narr-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="2" fill="currentColor"/></svg>
+        <svg class="vc-ico-restart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.5 18.6a6.6 6.6 0 1 0-6.4-8.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M2.6 9.6h6.6L5.9 14z" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+    <button class="btn-continue" disabled onclick="advanceScreen()">متابعة</button>
+    <button class="btn-back" onclick="goTo(1)">رجوع</button>
+  </section>
+
+  <!-- ══ S3 - deck slide 6 · FullImageWithTextOverlay - A (comic 3): the merchant's bubble, then the
+       boy's THOUGHT cloud (the deck's own vector shape, lifted from the render). ══ -->
+  <section class="screen mc-comic" data-screen="3" id="s3" data-flag="high">
+    <audio id="s3-narration" src="assets/audio/narration-s3.mp3" preload="none"></audio>
+    <div class="fio-stage mc-comic-stage"><img loading="lazy" class="fio-img" src="assets/img/comic-3.jpg?v=4" alt="كانجي يفكّر أمام التاجر في السوق" data-no-zoom></div>
+    <div class="mc-bubble mc-nl" data-tip="0.11,1" data-at="0.744,0.400" data-t="1.0" style="left:923.4px;top:70.5px;width:284.4px;height:197.7px">
+      <img class="mc-bubble-art mc-flip-h" src="assets/img/bubble-tall.svg" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:13.9px;top:37.2px;width:241.5px;min-height:116.3px">إذن ما الفرق الذي سيحدثه ذلك؟<br>أنت لن تؤثر إطلاقًا في<br>البيئة بشرائك جهازًا واحدًا.</p>
+    </div>
+    <div class="mc-bubble mc-nl" data-tip="0.92,0.96" data-at="0.234,0.413" data-t="6.7" style="left:8px;top:47px;width:320px;height:248px">
+      <img loading="lazy" class="mc-bubble-art" src="assets/img/thought-cloud.png" alt="" data-no-zoom>
+      <p class="mc-bubble-text" style="left:22px;top:61px;width:228px;min-height:89.7px">أتساءل ما هي عملية<br>إنتاج هاتف واحد وغطاء<br>واحد...</p>
+    </div>
+    <div class="mc-narr-ctrls" data-no-zoom>
+      <button type="button" class="mc-narr-btn mc-vc" id="s3-narr-btn" onclick="mcNarrPauseToggle(3)" aria-label="تشغيل القراءة الصوتية">
+        <svg class="mc-narr-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+        <svg class="mc-narr-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="2" fill="currentColor"/></svg>
+        <svg class="vc-ico-restart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.5 18.6a6.6 6.6 0 1 0-6.4-8.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M2.6 9.6h6.6L5.9 14z" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+    <button class="btn-continue" disabled onclick="advanceScreen()">متابعة</button>
+    <button class="btn-back" onclick="goTo(2)">رجوع</button>
+  </section>
+
+  <!-- ══ S4 - deck slides 7-11 · Carousel (ONE screen, 5 cards; 5 dots - the deck draws 8,
+       KICKOFF Q). Forward on the LEFT, back on the RIGHT; first card forward only, last back
+       only (notes). Tooltips קובלט / בבתי גידול on card 1 (the approved Tooltip). The companion +
+       bubble on card 5 (drawn, no note). המשך after the last card (drawn grey on 7-10). ══ -->
+  <section class="screen mc-car" data-screen="4" id="s4" data-carousel="s4">
+    <h1 class="mc-car-title">المواد والمنتجات: الفائدة، والتكلفة البيئية، وتغيّر المناخ</h1>
+    <p class="mc-car-lead">لكل منتج وجهان: الفائدة التي يقدّمها لنا والتكلفة البيئية التي تنشأ في الطريق.<br>اضغطوا على الأسهم للانتقال بين مراحل إنتاج الهاتف والغطاء.</p>
+    <div class="mc-car-panels">
+      <div class="mc-car-panel" data-panel="0">
+        <img loading="lazy" class="mc-car-photo" src="assets/img/carousel-1.jpg" alt="منجم مكشوف: حفر تعدينية مدرّجة وشاحنات على طريق ترابي" data-no-zoom>
+        <div class="mc-car-copy">
+          <p class="mc-car-head">المرحلة 1</p>
+          <p class="mc-car-body">لإنتاج هاتف نستخرج من الأرض موادّ مثل<br><span class="tooltip-word"><em>كوبالت</em><button type="button" class="term-info" aria-label="عنصر معدني يُستخدم في إنتاج البطاريات القابلة للشحن" onclick="this.classList.toggle('is-open')"><svg class="term-info-icon" width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><rect width="15" height="15" rx="7.5" fill="#019DE5"/><path d="M7.12219 12.327C6.89019 12.327 6.69419 12.293 6.53419 12.225C6.37819 12.157 6.26419 12.063 6.19219 11.943C6.12019 11.819 6.09419 11.673 6.11419 11.505C6.13419 11.325 6.16219 11.105 6.19819 10.845C6.23819 10.585 6.28019 10.293 6.32419 9.969C6.37219 9.645 6.42419 9.295 6.48019 8.919C6.53619 8.543 6.59019 8.151 6.64219 7.743C6.69819 7.335 6.75419 6.919 6.81019 6.495L6.11419 6.165L6.19819 5.691L8.28019 5.397L8.57419 5.535L7.78219 10.995C7.76219 11.139 7.77019 11.249 7.80619 11.325C7.84219 11.397 7.90019 11.433 7.98019 11.433C8.05219 11.433 8.13019 11.411 8.21419 11.367C8.30219 11.319 8.41419 11.239 8.55019 11.127L8.70619 11.493C8.66219 11.553 8.57219 11.649 8.43619 11.781C8.30419 11.913 8.12819 12.037 7.90819 12.153C7.68819 12.269 7.42619 12.327 7.12219 12.327ZM7.84219 4.593C7.60619 4.593 7.40419 4.505 7.23619 4.329C7.07219 4.153 6.99619 3.947 7.00819 3.711C7.02019 3.419 7.11619 3.173 7.29619 2.973C7.48019 2.773 7.72619 2.673 8.03419 2.673C8.29819 2.673 8.50819 2.759 8.66419 2.931C8.82019 3.099 8.89619 3.293 8.89219 3.513C8.88819 3.817 8.79819 4.073 8.62219 4.281C8.44619 4.489 8.18619 4.593 7.84219 4.593Z" fill="white"/></svg><span class="term-tooltip">عنصر معدني يُستخدم<br>في إنتاج البطاريات القابلة للشحن</span></button></span> والنحاس، التي تأتي من مناجم مختلفة في العالم.</p>
+          <p class="mc-car-head mc-car-head--cost">التكلفة البيئية</p>
+          <p class="mc-car-body">استخدام الموارد الطبيعية وإضرار محتمل <span class="tooltip-word tooltip-word--end"><em>بالموائل الطبيعية</em><button type="button" class="term-info" aria-label="بيئة تعيش فيها كائنات حية، وتجد فيها الظروف والموارد اللازمة لبقائها" onclick="this.classList.toggle('is-open')"><svg class="term-info-icon" width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><rect width="15" height="15" rx="7.5" fill="#019DE5"/><path d="M7.12219 12.327C6.89019 12.327 6.69419 12.293 6.53419 12.225C6.37819 12.157 6.26419 12.063 6.19219 11.943C6.12019 11.819 6.09419 11.673 6.11419 11.505C6.13419 11.325 6.16219 11.105 6.19819 10.845C6.23819 10.585 6.28019 10.293 6.32419 9.969C6.37219 9.645 6.42419 9.295 6.48019 8.919C6.53619 8.543 6.59019 8.151 6.64219 7.743C6.69819 7.335 6.75419 6.919 6.81019 6.495L6.11419 6.165L6.19819 5.691L8.28019 5.397L8.57419 5.535L7.78219 10.995C7.76219 11.139 7.77019 11.249 7.80619 11.325C7.84219 11.397 7.90019 11.433 7.98019 11.433C8.05219 11.433 8.13019 11.411 8.21419 11.367C8.30219 11.319 8.41419 11.239 8.55019 11.127L8.70619 11.493C8.66219 11.553 8.57219 11.649 8.43619 11.781C8.30419 11.913 8.12819 12.037 7.90819 12.153C7.68819 12.269 7.42619 12.327 7.12219 12.327ZM7.84219 4.593C7.60619 4.593 7.40419 4.505 7.23619 4.329C7.07219 4.153 6.99619 3.947 7.00819 3.711C7.02019 3.419 7.11619 3.173 7.29619 2.973C7.48019 2.773 7.72619 2.673 8.03419 2.673C8.29819 2.673 8.50819 2.759 8.66419 2.931C8.82019 3.099 8.89619 3.293 8.89219 3.513C8.88819 3.817 8.79819 4.073 8.62219 4.281C8.44619 4.489 8.18619 4.593 7.84219 4.593Z" fill="white"/></svg><span class="term-tooltip mc-tip-wide">بيئة تعيش فيها كائنات حية،<br>وتجد فيها الظروف<br>والموارد اللازمة لبقائها</span></button></span>.</p>
+        </div>
+      </div>
+      <div class="mc-car-panel" data-panel="1">
+        <img loading="lazy" class="mc-car-photo" src="assets/img/carousel-2.jpg" alt="ذراع روبوتية تركّب الهواتف على خط الإنتاج" data-no-zoom>
+        <div class="mc-car-copy">
+          <p class="mc-car-head">المرحلة 2</p>
+          <p class="mc-car-body">بعد استخراج المواد الخام، تُنقل إلى المصانع.<br>هناك تُصنع منها البطاريات والرقائق والشاشات وأجزاء أخرى.</p>
+          <p class="mc-car-head mc-car-head--cost">التكلفة البيئية</p>
+          <p class="mc-car-body">استهلاك الطاقة والمياه، وانبعاث محتمل للملوِّثات.</p>
+        </div>
+      </div>
+      <div class="mc-car-panel" data-panel="2">
+        <img loading="lazy" class="mc-car-photo" src="assets/img/carousel-3.jpg" alt="سفينة حاويات في البحر، يتصاعد الدخان من مدخنتها" data-no-zoom>
+        <div class="mc-car-copy">
+          <p class="mc-car-head">المرحلة 3</p>
+          <p class="mc-car-body">بعد الإنتاج، يقطع الهاتف طريقًا طويلًا حتى يصل إلى المتجر، أحيانًا آلاف الكيلومترات.</p>
+          <p class="mc-car-head mc-car-head--cost">التكلفة البيئية</p>
+          <p class="mc-car-body">استخدام الوقود وانبعاث غازات الاحتباس الحراري، اللذان يسبّبان تغيّر المناخ.</p>
+        </div>
+      </div>
+      <div class="mc-car-panel" data-panel="3">
+        <img loading="lazy" class="mc-car-photo" src="assets/img/carousel-4.jpg" alt="هاتف قيد الشحن موصول بكابل" data-no-zoom>
+        <div class="mc-car-copy">
+          <p class="mc-car-head">المرحلة 4</p>
+          <p class="mc-car-body">أثناء استخدام الهاتف أيضًا تلزم طاقة، مثلًا للشحن، ولتشغيل الشبكة ولتخزين المعلومات في السحابة.</p>
+          <p class="mc-car-head mc-car-head--cost">التكلفة البيئية</p>
+          <p class="mc-car-body">استهلاك الكهرباء وانبعاث غازات الاحتباس الحراري، حسب مصدر الطاقة.</p>
+        </div>
+      </div>
+      <div class="mc-car-panel" data-panel="4">
+        <img loading="lazy" class="mc-car-photo" src="assets/img/carousel-5.jpg" alt="سلة مهملات وبداخلها هاتف بين النفايات" data-no-zoom>
+        <div class="mc-car-copy">
+          <p class="mc-car-head">المرحلة 5</p>
+          <p class="mc-car-body">في النهاية، عندما لا نعود نستخدم الهاتف، يجب إعادة تدويره أو معالجته كنفايات.</p>
+          <p class="mc-car-head mc-car-head--cost">التكلفة البيئية</p>
+          <p class="mc-car-body">إذا لم يُعالَج الجهاز بالشكل الصحيح، قد ينتج عنه نفايات وتلوّث.</p>
+        </div>
+        <div class="character-widget mc-car-char" data-no-zoom>
+          <div class="speech-bubble mc-car-bubble" data-tail-at="0.5">وفق تقدير عام، يتطلب إنتاج<br>هاتف محمول أكثر من<br>10,000 لتر من الماء، أي تقريبًا<br>مثل 200 مرة استحمام مدة كل منها 5 دقائق.<br>عدد يساعد على فهم<br>التكلفة البيئية.</div>
+          <img data-char-pose="standing" src="" alt="الشخصية المرافقة" data-no-zoom>
+        </div>
+      </div>
+    </div>
+    <audio id="s4-narration" preload="none"></audio>
+    <button type="button" class="tra-btn mc-car-tra" id="s4-narr-btn" aria-label="الاستماع إلى النص" aria-pressed="false" onclick="mcCarNarrToggle('s4')" data-no-zoom><span class="tra-label" data-play="استماع" data-pause="إيقاف">استماع</span><span class="tra-icon" aria-hidden="true"><img class="tra-ico-bg" src="../unit-assets/img/audio/circle.svg" alt=""><img class="tra-ico tra-ico-play" src="../unit-assets/img/audio/play.svg" alt=""><img class="tra-ico tra-ico-play-h" src="../unit-assets/img/audio/play-hover.svg" alt=""><img class="tra-ico tra-ico-bar1" src="../unit-assets/img/audio/pause-bar-1.svg" alt=""><img class="tra-ico tra-ico-bar2" src="../unit-assets/img/audio/pause-bar-1.svg" alt=""><img class="tra-ico tra-ico-pause-h" src="../unit-assets/img/audio/pause-hover.svg" alt=""></span></button>
+    <button class="btn-continue" id="s4-continue" disabled onclick="advanceScreen()">متابعة</button>
+    <button class="btn-back" onclick="goTo(3)">رجوع</button>
+  </section>
+
+  <!-- Screen 5 (deck 12, the flow-chart drag) is generated by quiz-engine.js from questions.js -->
+
+  <!-- ══ S6 - deck slide 13 · SectionIntroScreen (warm-up launch). The notes' warm-up / stretching
+       pose (a moving GIF per slide 2) is not supplied: the chosen companion's standing still. The
+       yellow author tag "שאלות חימום בין הקניה לתרגול" is a production label - not built. ══ -->
+  <section class="screen" data-screen="6" id="s6">
+    <div class="transition-content ts-content p3-top">
+      <h1 class="ts-title">ماذا بقيَ عالقًا في عقولنا؟</h1>
+      <p class="ts-lead">سؤالان بسيطان للإحماء قبل أن نتقدم</p>
+    </div>
+    <div class="character-widget p3-char p3-char-centre mc-launch-char">
+      <img data-char-pose="warmup" src="" alt="الشخصية المرافقة" data-no-zoom>
+    </div>
+    <button class="btn-continue" onclick="advanceScreen()">هل نبدأ؟</button>
+    <button class="btn-back" onclick="goTo(5)">رجوع</button>
+  </section>
+
+  <!-- Screens 7-8 (deck 14-15, the warm-up questions) are generated by quiz-engine.js -->
+
+  <!-- Quiz hint overlay - shared, outside all .screen divs -->
+  <div id="quiz-hint-overlay" class="hidden m-popup" role="dialog" aria-modal="true" aria-label="تلميح">
+    <div class="hint-popup">
+      <!-- 07.09: the bulb the hint card was missing. Plain-bulb variant
+           (viewBox 0 0 20.997 27.9988), the one the approved build uses in
+           the card title - deliberately NOT the button's rayed bulb. The
+           text lives in its own span so quizOpenHint() can rewrite it
+           without deleting the icon. -->
+      <h3 class="hint-title"><svg class="hint-title-icon" viewBox="0 0 40 35" fill="none" aria-hidden="true"><path d="M27.3745 4.25047C25.1822 2.12063 22.3177 1.05696 19.3069 1.25356C13.97 1.6014 9.65119 6.02493 9.25901 11.5398C9.01056 15.0358 10.3137 18.3755 12.8373 20.6995C14.2014 21.9572 14.9857 23.7921 14.9857 25.733H17.2754H22.7293H25.019C25.019 23.8224 25.8351 21.9547 27.26 20.6087C29.4937 18.5016 30.7726 15.4996 30.7726 12.3741C30.7726 9.24868 29.5327 6.34503 27.3721 4.24543L27.3745 4.25047ZM20.0012 8.53033C17.955 8.53033 16.2865 10.2544 16.2865 12.3767C16.2865 13.0295 15.7725 13.5613 15.1416 13.5613C14.5107 13.5613 13.9968 13.0295 13.9968 12.3767C13.9968 8.94874 16.6908 6.16104 20.0012 6.16104C20.6369 6.16104 21.1509 6.69287 21.1509 7.34569C21.1509 7.9985 20.6369 8.53033 20.0012 8.53033Z" fill="white"/><path d="M14.9829 30.1913C14.9829 31.2751 15.3824 32.2934 16.1205 33.0622L16.1448 33.0874C16.8902 33.8612 17.884 34.2896 18.9412 34.2896H21.0604C22.12 34.2896 23.1163 33.8637 23.8641 33.0848C24.6094 32.3136 25.0211 31.2852 25.0211 30.1963V27.6758H14.9829V30.1913ZM17.2726 30.0451H22.7265V30.1963C22.7265 30.6525 22.556 31.0886 22.2418 31.4137C21.93 31.7313 21.5013 31.9204 21.0604 31.9204H18.9412C18.5052 31.9204 18.0911 31.7439 17.7793 31.4314L17.7622 31.4112C17.4504 31.0936 17.2726 30.65 17.2726 30.1938V30.0476V30.0451Z" fill="white"/><path d="M38.8568 11.1914H34.7816C34.1482 11.1914 33.6367 11.7232 33.6367 12.3761C33.6367 13.0289 34.1507 13.5607 34.7816 13.5607H38.8568C39.4901 13.5607 40.0016 13.0289 40.0016 12.3761C40.0016 11.7232 39.4877 11.1914 38.8568 11.1914Z" fill="white"/><path d="M6.36734 12.3761C6.36734 11.7207 5.85338 11.1914 5.22249 11.1914H1.14486C0.511531 11.1914 0 11.7232 0 12.3761C0 13.0289 0.513967 13.5607 1.14486 13.5607H5.22005C5.85338 13.5607 6.36491 13.0289 6.36491 12.3761H6.36734Z" fill="white"/><path d="M32.1095 4.79094C32.3361 4.79094 32.565 4.72036 32.7648 4.57669L36.1043 2.15699C36.6232 1.78143 36.7474 1.04291 36.3845 0.506038C36.0215 -0.0308348 35.3078 -0.161902 34.789 0.216177L31.4494 2.63589C30.9306 3.01145 30.8063 3.74996 31.1693 4.28683C31.3909 4.61702 31.7466 4.79346 32.1095 4.79346V4.79094Z" fill="white"/><path d="M7.23672 20.1824L3.89716 22.6021C3.37832 22.9777 3.25409 23.7162 3.61703 24.2531C3.8387 24.5833 4.19433 24.7597 4.55727 24.7597C4.78381 24.7597 5.01278 24.6891 5.21252 24.5454L8.55209 22.1257C9.07093 21.7502 9.19516 21.0117 8.83221 20.4748C8.46927 19.9379 7.75556 19.8068 7.23672 20.1849V20.1824Z" fill="white"/><path d="M36.1042 22.5989L32.7646 20.1792C32.2457 19.8037 31.532 19.9347 31.1691 20.4691C30.8062 21.006 30.9328 21.7445 31.4492 22.12L34.7888 24.5397C34.9885 24.6859 35.2175 24.754 35.444 24.754C35.8045 24.754 36.1602 24.5776 36.3843 24.2474C36.7472 23.7105 36.6206 22.972 36.1042 22.5964V22.5989Z" fill="white"/><path d="M8.5524 2.63409L5.21283 0.214385C4.69399 -0.161174 3.98028 -0.0301066 3.61734 0.504246C3.2544 1.04112 3.38106 1.77963 3.89746 2.15519L7.23703 4.5749C7.43677 4.72109 7.66574 4.78915 7.89228 4.78915C8.25279 4.78915 8.60842 4.61271 8.83252 4.28252C9.19546 3.74565 9.0688 3.00713 8.5524 2.63157V2.63409Z" fill="white"/></svg><span class="hint-title-text"></span></h3>
+      <p class="hint-body"></p>
+      <button class="hint-close-btn" data-label="العودة إلى السؤال" onclick="quizCloseHint()">العودة إلى السؤال</button>
+    </div>
+  </div>
+
+  <!-- Problem-report modal (approved-units pattern; posts to the shared Google Form) -->
+  <div id="report-modal" class="report-modal-overlay m-popup" hidden role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="report-modal-box">
+      <button class="report-close-btn" onclick="tryCloseReportModal()" aria-label="إغلاق">&#10005;</button>
+      <h2 class="report-modal-title" id="report-modal-title">التبليغ عن مشكلة</h2>
+      <p class="report-modal-body">هل هناك شيء غير واضح أو لا يعمل كما يجب؟ أخبرونا بما حدث لنتمكن من معالجة المشكلة.</p>
+      <div class="report-field">
+        <label class="report-label" for="report-type">ما نوع المشكلة؟ <span class="required-star">*</span></label>
+        <select class="report-select" id="report-type">
+          <option value="" disabled selected>اختاروا نوع المشكلة</option>
+          <option value="technical">عطل تقني أو شيء ما لا يعمل</option>
+          <option value="unclear">هناك شيء لا أفهمه</option>
+          <option value="other">آخر</option>
+        </select>
+      </div>
+      <div class="report-field">
+        <label class="report-label" for="report-text">ماذا حدث؟ <span class="required-star">*</span></label>
+        <textarea class="report-textarea" id="report-text" maxlength="250" rows="4" placeholder="صفوا المشكلة..."></textarea>
+        <span class="report-char-count" id="report-char-count">0 / 250</span>
+      </div>
+      <p class="report-error" id="report-error" hidden>يرجى اختيار نوع المشكلة ووصف ما حدث.</p>
+      <div class="report-actions">
+        <button class="report-submit-btn" onclick="submitReport()">إرسال</button>
+        <button class="report-cancel-btn" onclick="tryCloseReportModal()">إلغاء</button>
+      </div>
+      <div class="report-thanks" id="report-thanks" hidden>
+        <p>شكرًا! تم إرسال التبليغ. سنعالج المشكلة في أقرب وقت.</p>
+        <button class="report-submit-btn" onclick="forceCloseReportModal()">إغلاق</button>
+      </div>
+    </div>
+  </div>
+  <div id="report-confirm-modal" class="report-modal-overlay m-popup" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="report-modal-box report-confirm-box">
+      <h2 class="report-modal-title" id="confirm-modal-title">هل أنتم متأكدون؟</h2>
+      <p class="report-modal-body">إذا ضغطتم على «إغلاق النافذة» فلن يتم إرسال التبليغ.</p>
+      <div class="report-actions">
+        <button class="report-cancel-btn" onclick="forceCloseReportModal()">إغلاق النافذة</button>
+        <button class="report-submit-btn" onclick="backToReportForm()">أريد التبليغ</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+  
+  <script src="../unit-js/10-identity.js?v=2026120303ar"></script>
+  <script src="../unit-js/20-xapi.js?v=2026120303ar"></script>
+  <script src="../unit-js/40-resume.js?v=2026120303ar"></script>
+  <script src="../unit-js/50-loader.js?v=2026120303ar"></script>
+  <script src="script.js?v=2026120303ar"></script>
+  <script src="../unit-js/motion.js?v=2026120303ar"></script>
+  <script src="../unit-js/quiz-engine.js?v=2026120303ar"></script>
+  <script src="../unit-js/questions.js?v=2026120303ar"></script>
+  <script src="../unit-js/unit.js?v=2026120303ar"></script>
+  <script src="../unit-js/report-modal.js?v=2026120303ar"></script>
+  <script src="../unit-js/engine.js?v=2026120303ar"></script>
+  <script src="../unit-js/70-platform.js?v=2026120303ar"></script>
+  <script src="../unit-js/90-boot.js?v=2026120303ar"></script>
+</body>
+</html>
