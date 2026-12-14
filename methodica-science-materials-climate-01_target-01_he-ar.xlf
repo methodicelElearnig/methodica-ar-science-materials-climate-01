@@ -4171,7 +4171,7 @@
       </trans-unit>
       <trans-unit id="01-02-17-008">
         <source>קלף 3 - מחיר לכל שימוש - לחצו להפוך</source>
-        <target>بطاقة 3: التكلفة لكل استخدام، اضغطوا للقلب</target>
+        <target>بطاقة 3: الثمن لكل استخدام، اضغطوا للقلب</target>
         <note from="screen-id">01-02-17</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html:120</note>
@@ -4179,7 +4179,7 @@
       </trans-unit>
       <trans-unit id="01-02-17-009">
         <source>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;מחיר לכל שימוש&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;מחיר לכל שימוש&lt;/strong&gt;&lt;br&gt;&lt;br&gt;מחלקים את המחיר הסביבתי&lt;br&gt;במספר השימושים. כך אפשר&lt;br&gt;להשוות בין מוצרים בצורה&lt;br&gt;הוגנת.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</source>
-        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;التكلفة لكل استخدام&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;التكلفة لكل استخدام&lt;/strong&gt;&lt;br&gt;&lt;br&gt;نقسم الثمن البيئي على عدد الاستخدامات. وهكذا يمكن المقارنة بين المنتجات بطريقة عادلة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
+        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;الثمن لكل استخدام&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;الثمن لكل استخدام&lt;/strong&gt;&lt;br&gt;&lt;br&gt;نقسم الثمن البيئي على عدد الاستخدامات. وهكذا يمكن المقارنة بين المنتجات بطريقة عادلة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
         <note from="screen-id">01-02-17</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html</note>
