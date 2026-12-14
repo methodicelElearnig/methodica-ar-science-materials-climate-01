@@ -1019,7 +1019,7 @@
       </trans-unit>
       <trans-unit id="01-00-22-011">
         <source>חשבו מה קורה לטבע בזמן כרייה, מה נדרש בתהליך&lt;br&gt;הייצור ומה עלול לקרות כאשר פסולת אלקטרונית&lt;br&gt;אינה מטופלת כראוי.</source>
-        <target>فكّروا فيما يحدث للطبيعة أثناء التعدين، وفيما هو مطلوب في عملية الإنتاج، وفيما قد يحدث عندما لا تُعالَج النفايات الإلكترونية بشكل صحيح.</target>
+        <target>فكّروا فيما يحدث للطبيعة أثناء التعدين (استخراج المعادن)، وفيما هو مطلوب في عملية الإنتاج، وفيما قد يحدث عندما لا تُعالَج النفايات الإلكترونية بشكل صحيح.</target>
         <note from="screen-id">01-00-22</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:486</note>
@@ -2736,7 +2736,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-066">
         <source>כריית קובלט וייצור רכיבים קשורים ישירות לייצור&lt;br&gt;הטלפון ולכן למחיר סביבתי גדול יותר.</source>
-        <target>تعدين الكوبالت وإنتاج المكوّنات مرتبطان مباشرة بإنتاج الهاتف، ولذلك ترتبطان بتكلفة بيئية أكبر.</target>
+        <target>تعدين الكوبالت (استخراج المعادن) وإنتاج المكوّنات يرتبطان مباشرة بإنتاج الهاتف، ولهما تكلفة بيئية أكبر.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:115</note>
@@ -3420,7 +3420,7 @@
       </trans-unit>
       <trans-unit id="01-01-03-002">
         <source>אז מה כבר זה משנה? אתה&lt;br&gt;לא תשפיע בכלל על&lt;br&gt;הסביבה מקניית מכשיר&lt;br&gt;בודד.</source>
-        <target>إذن ما الفرق الذي سيحدثه ذلك؟&lt;br&gt;أنت لن تؤثر إطلاقًا في&lt;br&gt;البيئة بشرائك جهازًا واحدًا.</target>
+        <target>إذًا ما الفرق الذي سيحدثه ذلك؟&lt;br&gt;أنت لن تؤثر إطلاقًا في&lt;br&gt;البيئة بشرائك جهازًا واحدًا.</target>
         <note from="screen-id">01-01-03</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:119</note>
@@ -3521,7 +3521,7 @@
       </trans-unit>
       <trans-unit id="01-01-04-010">
         <source>מחיר סביבתי</source>
-        <target>التكلفة البيئية</target>
+        <target>الثمن البيئي</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:7</note>
@@ -3630,7 +3630,7 @@
       </trans-unit>
       <trans-unit id="01-01-04-025">
         <source>גם בזמן השימוש בטלפון נדרשת אנרגיה, למשל&lt;br&gt;לטעינה, להפעלת הרשת ולאחסון מידע בענן.</source>
-        <target>أثناء استخدام الهاتف أيضًا تلزم طاقة، مثلًا للشحن، ولتشغيل الشبكة ولتخزين المعلومات في السحابة.</target>
+        <target>أثناء استخدام الهاتف أيضًا تلزم طاقة، مثلًا للشحن،&lt;br&gt;ولتشغيل الشبكة ولتخزين المعلومات في السحابة.</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:175</note>
@@ -3673,7 +3673,7 @@
       </trans-unit>
       <trans-unit id="01-01-04-031">
         <source>לפי הערכה כללית, ייצור&lt;br&gt;טלפון נייד דורש יותר מ-&lt;br&gt;10,000 ליטר מים, זה בערך&lt;br&gt;כמו 200 מקלחות של 5 דקות.&lt;br&gt;מספר שעוזר להבין את&lt;br&gt;המחיר הסביבתי.</source>
-        <target>وفق تقدير عام، يتطلب إنتاج&lt;br&gt;هاتف محمول أكثر من&lt;br&gt;10,000 لتر من الماء، أي تقريبًا&lt;br&gt;مثل 200 مرة استحمام مدة كل منها 5 دقائق.&lt;br&gt;عدد يساعد على فهم&lt;br&gt;التكلفة البيئية.</target>
+        <target>وفق تقدير عام، يتطلب إنتاج&lt;br&gt;هاتف محمول أكثر من 10,000 لتر&lt;br&gt;من الماء، أي تقريبًا مثل 200 مرة&lt;br&gt;استحمام مدة كل منها 5 دقائق.&lt;br&gt;عدد يساعد على فهم&lt;br&gt;التكلفة البيئية.</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:189</note>
@@ -4025,7 +4025,7 @@
       </trans-unit>
       <trans-unit id="01-02-12-009">
         <source>לכן, חשוב להעביר טלפונים ישנים ל&lt;strong&gt;מיחזור מְבוּקָּר&lt;/strong&gt; - תהליך מיחזור של פסולת אלקטרונית, חומרים&lt;br&gt;כימיים וחומרים מסוכנים, המתבצע תחת פיקוח. בתהליך מפרקים את הטלפון בצורה בטוחה כדי&lt;br&gt;להפחית פליטת חומרים רעילים וזיהום סביבתי.</source>
-        <target>لذلك، من المهم نقل الهواتف القديمة إلى &lt;strong&gt;إعادة تدوير مراقَبة&lt;/strong&gt;، وهي عملية إعادة تدوير للنفايات الإلكترونية والمواد&lt;br&gt;الكيميائية والمواد الخطرة، تُجرى تحت إشراف. يُفكَّك الهاتف في هذه العملية بطريقة آمنة من أجل&lt;br&gt;تقليل انبعاث المواد السامة والتلوث البيئي.</target>
+        <target>لذلك، من المهم نقل الهواتف القديمة إلى &lt;strong&gt;إعادة تدوير مراقَبة&lt;/strong&gt;، وهي عملية إعادة تدوير للنفايات الإلكترونية والمواد&lt;br&gt;الكيميائية والمواد الخطرة تتم بإشراف جهات مختصة.&lt;br&gt;يُفكَّك الهاتف في هذه العملية بطريقة آمنة من أجل تقليل انبعاث المواد السامة والتلوث البيئي.</target>
         <note from="screen-id">01-02-12</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html:63</note>
