@@ -11,7 +11,7 @@
       </trans-unit>
       <trans-unit id="01-00-05-002">
         <source>קאנג׳י ניסה לסדר את הדרך שעובר טלפון - מהחומרים שמהם הוא מיוצר ועד סוף השימוש בו.&lt;br&gt;לפניכם תרשים זרימה של מסלול חיי המוצר, גררו לכל שלב את המחיר הסביבתי המתאים.</source>
-        <target>حاول كانجي أن يرتّب المسار الذي يمر به الهاتف، من المواد التي يُصنع منها حتى نهاية استخدامه.&lt;br&gt;أمامكم مخطط انسيابي لمسار حياة المنتج، جرّوا إلى كل مرحلة التكلفة البيئية المناسبة.</target>
+        <target>حاول كانجي أن يرتّب المسار الذي يمر به الهاتف، من المواد التي يُصنع منها حتى نهاية استخدامه.&lt;br&gt;أمامكم مخطط انسيابي لمسار حياة المنتج، جرّوا إلى كل مرحلة الثمن البيئي المناسبة.</target>
         <note from="screen-id">01-00-05</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:141</note>
@@ -59,7 +59,7 @@
       </trans-unit>
       <trans-unit id="01-00-05-008">
         <source>חשבו על הפעולה המרכזית בכל שלב, איזה מחיר סביבתי נוצר בעקבות הפעולה הזו?</source>
-        <target>فكّروا في العملية الرئيسية في كل مرحلة: أيّ تكلفة بيئية تنشأ عنها؟</target>
+        <target>فكّروا في العملية الرئيسية في كل مرحلة: أيّ ثمن بيئي ينشأ عنها؟</target>
         <note from="screen-id">01-00-05</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:149</note>
@@ -307,7 +307,7 @@
       </trans-unit>
       <trans-unit id="01-00-10-006">
         <source>&lt;span class="mc-dd-label"&gt;המחיר הסביבתי של כיסוי לטלפון:&lt;/span&gt;{{2}}&lt;span class="mc-dd-and"&gt;ו-&lt;/span&gt;{{3}}</source>
-        <target>&lt;span class="mc-dd-label"&gt;التكلفة البيئية لغطاء الهاتف:&lt;/span&gt;{{2}}&lt;span class="mc-dd-and"&gt;و&lt;/span&gt;{{3}}</target>
+        <target>&lt;span class="mc-dd-label"&gt;الثمن البيئي لغطاء الهاتف:&lt;/span&gt;{{2}}&lt;span class="mc-dd-and"&gt;و&lt;/span&gt;{{3}}</target>
         <note from="screen-id">01-00-10</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:234</note>
@@ -603,7 +603,7 @@
       </trans-unit>
       <trans-unit id="01-00-16-002">
         <source>פסולת אלקטרונית היא אחד הגורמים למחיר הסביבתי של טלפונים</source>
-        <target>النفايات الإلكترونية هي أحد العوامل التي تسهم في التكلفة البيئية للهواتف</target>
+        <target>النفايات الإلكترونية هي أحد العوامل التي تسهم في الثمن البيئي للهواتف</target>
         <note from="screen-id">01-00-16</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:349</note>
@@ -771,7 +771,7 @@
       </trans-unit>
       <trans-unit id="01-00-19-014">
         <source>חפשו אפשרויות המתארות יתרון או תועלת לבני אדם, ולא מחיר סביבתי.</source>
-        <target>ابحثوا عن خيارات تصف ميزةً أو فائدةً للبشر، لا عن تكلفة بيئية.</target>
+        <target>ابحثوا عن خيارات تصف ميزةً أو فائدةً للبشر، لا عن ثمن بيئي.</target>
         <note from="screen-id">01-00-19</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:398</note>
@@ -835,7 +835,7 @@
       </trans-unit>
       <trans-unit id="01-00-20-006">
         <source>&lt;span class="mc-cat-pill"&gt;&lt;span&gt;קשור &lt;strong&gt;מאוד&lt;/strong&gt; למחיר סביבתי&lt;/span&gt;&lt;/span&gt;&lt;span class="mc-cat-pill"&gt;&lt;span&gt;קשור &lt;strong&gt;מעט&lt;/strong&gt; למחיר סביבתי&lt;/span&gt;&lt;/span&gt;</source>
-        <target>&lt;span class="mc-cat-pill"&gt;&lt;span&gt;مرتبط &lt;strong&gt;جدًا&lt;/strong&gt; بالتكلفة البيئية&lt;/span&gt;&lt;/span&gt;&lt;span class="mc-cat-pill"&gt;&lt;span&gt;مرتبط &lt;strong&gt;قليلًا&lt;/strong&gt; بالتكلفة البيئية&lt;/span&gt;&lt;/span&gt;</target>
+        <target>&lt;span class="mc-cat-pill"&gt;&lt;span&gt;مرتبط &lt;strong&gt;جدًا&lt;/strong&gt; بالثمن البيئي&lt;/span&gt;&lt;/span&gt;&lt;span class="mc-cat-pill"&gt;&lt;span&gt;مرتبط &lt;strong&gt;قليلًا&lt;/strong&gt; بالثمن البيئي&lt;/span&gt;&lt;/span&gt;</target>
         <note from="screen-id">01-00-20</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:420</note>
@@ -1187,7 +1187,7 @@
       </trans-unit>
       <trans-unit id="01-00-26-001">
         <source>בישיבת המועצה התקיים דיון על השימוש במחברות נייר: פעילי סביבה טענו שלמחברות יש מחיר&lt;br&gt;סביבתי, ואנשי חינוך וכלכלה טענו שיש להן תועלת לאדם.</source>
-        <target>دار نقاش في جلسة المجلس حول استخدام الدفاتر الورقية: ادّعى ناشطو البيئة أن للدفاتر تكلفة بيئية، وادّعى التربويون والاقتصاديون أن لها فائدة للإنسان.</target>
+        <target>دار نقاش في جلسة المجلس حول استخدام الدفاتر الورقية: ادّعى ناشطو البيئة أن للدفاتر ثمنًا بيئيًا، وادّعى التربويون والاقتصاديون أن لها فائدة للإنسان.</target>
         <note from="screen-id">01-00-26</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:557</note>
@@ -1243,7 +1243,7 @@
       </trans-unit>
       <trans-unit id="01-00-26-008">
         <source>&lt;strong&gt;תועלת או מחיר סביבתי?&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;فائدة أم تكلفة بيئية؟&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;فائدة أم ثمن بيئي؟&lt;/strong&gt;</target>
         <note from="screen-id">01-00-26</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:567</note>
@@ -1251,7 +1251,7 @@
       </trans-unit>
       <trans-unit id="01-00-26-009">
         <source>חשבו מה מתאר תועלת לבני אדם, ומה מתאר מחיר&lt;br&gt;סביבתי או שימוש במשאבי טבע.</source>
-        <target>فكّروا فيما يصف فائدة للبشر، وفيما يصف تكلفة بيئية أو استخدامًا للموارد الطبيعية.</target>
+        <target>فكّروا فيما يصف فائدة للبشر، وفيما يصف ثمنًا بيئيًا أو استخدامًا للموارد الطبيعية.</target>
         <note from="screen-id">01-00-26</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:567</note>
@@ -1539,7 +1539,7 @@
       </trans-unit>
       <trans-unit id="01-00-36-003">
         <source>לא, חסרים נתונים על המחיר הסביבתי של כל אחד מהבקבוקים</source>
-        <target>لا، تنقص بيانات عن التكلفة البيئية لكل قنينة</target>
+        <target>لا، تنقص بيانات عن الثمن البيئي لكل قنينة</target>
         <note from="screen-id">01-00-36</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:678</note>
@@ -1595,7 +1595,7 @@
       </trans-unit>
       <trans-unit id="01-00-39-002">
         <source>קאנג׳י מציע להשתמש במדד חדש: &lt;strong&gt;מחיר סביבתי אקלימי לשימוש אחד&lt;/strong&gt;.</source>
-        <target>يقترح كانجي استخدام مؤشر جديد: &lt;strong&gt;التكلفة البيئية المناخية للاستخدام الواحد&lt;/strong&gt;.</target>
+        <target>يقترح كانجي استخدام مؤشر جديد: &lt;strong&gt;الثمن البيئي المناخي للاستخدام الواحد&lt;/strong&gt;.</target>
         <note from="screen-id">01-00-39</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:702</note>
@@ -1603,7 +1603,7 @@
       </trans-unit>
       <trans-unit id="01-00-39-003">
         <source>היעזרו בנוסחה, חשבו את המחיר הסביבתי האקלימי לשימוש אחד בכל מיכל.&lt;br&gt;לאחר מכן השלימו את העמודה בטבלה.</source>
-        <target>استعينوا بالصيغة واحسبوا التكلفة البيئية المناخية للاستخدام الواحد لكل حاوية.&lt;br&gt;بعد ذلك أكملوا العمود في الجدول.</target>
+        <target>استعينوا بالصيغة واحسبوا الثمن البيئي المناخي للاستخدام الواحد لكل حاوية.&lt;br&gt;بعد ذلك أكملوا العمود في الجدول.</target>
         <note from="screen-id">01-00-39</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:702</note>
@@ -1619,7 +1619,7 @@
       </trans-unit>
       <trans-unit id="01-00-39-005">
         <source>מחיר סביבתי אקלימי&lt;br&gt;בייצור (ק"ג</source>
-        <target>التكلفة البيئية المناخية&lt;br&gt;في الإنتاج (كغم</target>
+        <target>الثمن البيئي المناخي&lt;br&gt;في الإنتاج (كغم</target>
         <note from="screen-id">01-00-39</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:707</note>
@@ -1635,7 +1635,7 @@
       </trans-unit>
       <trans-unit id="01-00-39-007">
         <source>מחיר סביבתי&lt;br&gt;אקלימי לשימוש</source>
-        <target>التكلفة البيئية&lt;br&gt;المناخية للاستخدام</target>
+        <target>الثمن البيئي&lt;br&gt;المناخي للاستخدام</target>
         <note from="screen-id">01-00-39</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:707</note>
@@ -1683,7 +1683,7 @@
       </trans-unit>
       <trans-unit id="01-00-39-013">
         <source>חלקו את המחיר הסביבתי במספר השימושים.</source>
-        <target>اقسموا التكلفة البيئية على عدد الاستخدامات.</target>
+        <target>اقسموا الثمن البيئي على عدد الاستخدامات.</target>
         <note from="screen-id">01-00-39</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:721</note>
@@ -1715,7 +1715,7 @@
       </trans-unit>
       <trans-unit id="01-00-40-002">
         <source>דרגו את המיכלים לפי המחיר הסביבתי לשימוש אחד, מהגבוה ביותר לנמוך ביותר.&lt;br&gt;היעזרו בערכים שחישבתם בחלק ב׳. הם מופיעים בתיבת התזכורת.</source>
-        <target>رتّبوا الحاويات حسب التكلفة البيئية للاستخدام الواحد، من الأعلى إلى الأدنى.&lt;br&gt;استعينوا بالقيم التي حسبتموها في الجزء ب. إنها تظهر في مربع التذكير.</target>
+        <target>رتّبوا الحاويات حسب الثمن البيئي للاستخدام الواحد، من الأعلى إلى الأدنى.&lt;br&gt;استعينوا بالقيم التي حسبتموها في الجزء ب. إنها تظهر في مربع التذكير.</target>
         <note from="screen-id">01-00-40</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:739</note>
@@ -2219,7 +2219,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">other</note>
         <note from="source-location">index.html:5</note>
@@ -2328,7 +2328,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-015">
         <source>התרשים עוזר לראות שלכל מוצר יש מסלול חיים,&lt;br&gt;ובכל שלב יכול להיות גם מחיר סביבתי.</source>
-        <target>يساعد المخطط على رؤية أن لكل منتج مسار حياة، وفي كل مرحلة قد تكون أيضًا تكلفة بيئية.</target>
+        <target>يساعد المخطط على رؤية أن لكل منتج مسار حياة، وفي كل مرحلة قد يكون أيضًا ثمن بيئي.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:28</note>
@@ -2392,7 +2392,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-023">
         <source>תועלת מתארת יתרון לבני אדם, ואילו מחיר סביבתי&lt;br&gt;מתאר השפעה על הסביבה.</source>
-        <target>الفائدة تصف ميزة للبشر، أما التكلفة البيئية فتصف تأثيرًا في البيئة.</target>
+        <target>الفائدة تصف ميزة للبشر، أما الثمن البيئي فيصف تأثيرًا في البيئة.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:36</note>
@@ -2416,7 +2416,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-026">
         <source>מחקר אחד מציג גידול בכמות הפסולת האלקטרונית,&lt;br&gt;ומחקר אחר מראה קשר בין כספית לבין פגיעה&lt;br&gt;ביצורים חיים. יחד הם מצביעים על מחיר סביבתי&lt;br&gt;אפשרי של פסולת אלקטרונית.</source>
-        <target>يعرض بحث واحد ازديادًا في كمية النفايات الإلكترونية، ويُظهر بحث آخر علاقة بين الزئبق والإضرار بالكائنات الحية. معًا يشيران إلى تكلفة بيئية محتملة للنفايات الإلكترونية.</target>
+        <target>يعرض بحث واحد ازديادًا في كمية النفايات الإلكترونية، ويُظهر بحث آخر علاقة بين الزئبق والإضرار بالكائنات الحية. معًا يشيران إلى ثمن بيئي محتمل للنفايات الإلكترونية.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:39</note>
@@ -2512,7 +2512,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-038">
         <source>שני גרפי עמודות של ארבעה מיכלי שתייה: בקבוק פלסטיק חד-פעמי, בקבוק פלסטיק רב-פעמי, בקבוק אלומיניום רב-פעמי ובקבוק נירוסטה רב-פעמי. גרף 1 - המחיר הסביבתי של ייצור המיכל, פליטת פחמן דו-חמצני בייצור מיכל אחד בקילוגרם: 0.5, 2.7, 12.0 ו-29.0. גרף 2 - מספר השימושים האפשרי לאורך חיי המיכל: 1, 100, 500 ו-1,000. הנתונים מבוססים על מחקר מחזור חיי מוצר (LCA) שפורסם על ידי הסוכנות הסביבתית של דנמרק (2021).</source>
-        <target>رسمان بيانيان بالأعمدة لأربع حاويات شرب: قنينة بلاستيكية للاستعمال مرة واحدة، قنينة بلاستيكية متعددة الاستعمال، قنينة ألومينيوم متعددة الاستعمال وقنينة فولاذ مقاوم للصدأ متعددة الاستعمال. الرسم البياني 1: التكلفة البيئية لإنتاج الحاوية، انبعاث ثاني أكسيد الكربون في إنتاج حاوية واحدة بالكيلوغرام: 0.5، 2.7، 12.0 و29.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة الحاوية: 1، 100، 500 و1,000. البيانات مبنية على بحث دورة حياة المنتج (LCA) الذي نشرته الوكالة البيئية الدنماركية (2021).</target>
+        <target>رسمان بيانيان بالأعمدة لأربع حاويات شرب: قنينة بلاستيكية للاستعمال مرة واحدة، قنينة بلاستيكية متعددة الاستعمال، قنينة ألومينيوم متعددة الاستعمال وقنينة فولاذ مقاوم للصدأ متعددة الاستعمال. الرسم البياني 1: الثمن البيئي لإنتاج الحاوية، انبعاث ثاني أكسيد الكربون في إنتاج حاوية واحدة بالكيلوغرام: 0.5، 2.7، 12.0 و29.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة الحاوية: 1، 100، 500 و1,000. البيانات مبنية على بحث دورة حياة المنتج (LCA) الذي نشرته الوكالة البيئية الدنماركية (2021).</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:72</note>
@@ -2520,7 +2520,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-039">
         <source>השוואה הוגנת צריכה להתחשב גם במחיר הסביבתי&lt;br&gt;של ייצור המיכל וגם במספר הפעמים שניתן&lt;br&gt;להשתמש בו. לכן כדאי ליצור מדד חדש המשלב בין&lt;br&gt;שני הנתונים.</source>
-        <target>المقارنة العادلة يجب أن تأخذ في الحسبان التكلفة البيئية لإنتاج الحاوية وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
+        <target>المقارنة العادلة يجب أن تأخذ في الحسبان الثمن البيئي لإنتاج الحاوية وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:74</note>
@@ -2528,7 +2528,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-040">
         <source>השוואה הוגנת צריכה להתחשב גם במחיר&lt;br&gt;הסביבתי של ייצור המיכל וגם במספר הפעמים&lt;br&gt;שניתן להשתמש בו. לכן כדאי ליצור מדד חדש&lt;br&gt;המשלב בין שני הנתונים.</source>
-        <target>المقارنة العادلة يجب أن تأخذ في الحسبان التكلفة البيئية لإنتاج الحاوية وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
+        <target>المقارنة العادلة يجب أن تأخذ في الحسبان الثمن البيئي لإنتاج الحاوية وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:75</note>
@@ -2536,7 +2536,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-041">
         <source>חישוב המחיר הסביבתי לכל שימוש משנה את&lt;br&gt;התמונה: בקבוק חד-פעמי נראה “זול” סביבתית&lt;br&gt;בייצור, אבל יקר יותר לכל שימוש. לכן חשוב לשלב&lt;br&gt;בין מחיר הייצור לבין מספר השימושים.</source>
-        <target>حساب التكلفة البيئية لكل استخدام يغيّر الصورة: القنينة للاستعمال مرة واحدة تبدو «رخيصة» بيئيًا في الإنتاج، لكنها أغلى لكل استخدام. لذلك من المهم الجمع بين تكلفة الإنتاج وعدد الاستخدامات.</target>
+        <target>حساب الثمن البيئي لكل استخدام يغيّر الصورة: القنينة للاستعمال مرة واحدة تبدو «رخيصة» بيئيًا في الإنتاج، لكنها أغلى لكل استخدام. لذلك من المهم الجمع بين تكلفة الإنتاج وعدد الاستخدامات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:76</note>
@@ -2544,7 +2544,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-042">
         <source>מחיר סביבתי לשימוש אחד שווה מחיר סביבתי אקלימי בייצור חלקי מספר שימושים אפשרי</source>
-        <target>التكلفة البيئية للاستخدام الواحد تساوي التكلفة البيئية المناخية في الإنتاج مقسومة على عدد الاستخدامات الممكنة</target>
+        <target>الثمن البيئي للاستخدام الواحد تساوي الثمن البيئي المناخي في الإنتاج مقسومة على عدد الاستخدامات الممكنة</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:79</note>
@@ -2552,7 +2552,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-043">
         <source>&lt;span class="mc-formula-label"&gt;&lt;strong&gt;מחיר סביבתי&lt;br&gt;לשימוש אחד&lt;/strong&gt;&lt;/span&gt;&lt;span class="mc-formula-eq"&gt;=&lt;/span&gt; &lt;span class="fraction fr-inline mc-formula-frac"&gt;&lt;span class="frac-top"&gt;מחיר סביבתי אקלימי בייצור&lt;/span&gt;&lt;span class="frac-bottom"&gt;מספר שימושים אפשרי&lt;/span&gt;&lt;/span&gt;</source>
-        <target>&lt;span class="mc-formula-label"&gt;&lt;strong&gt;التكلفة البيئية&lt;br&gt;للاستخدام الواحد&lt;/strong&gt;&lt;/span&gt;&lt;span class="mc-formula-eq"&gt;=&lt;/span&gt; &lt;span class="fraction fr-inline mc-formula-frac"&gt;&lt;span class="frac-top"&gt;التكلفة البيئية المناخية في الإنتاج&lt;/span&gt;&lt;span class="frac-bottom"&gt;عدد الاستخدامات الممكنة&lt;/span&gt;&lt;/span&gt;</target>
+        <target>&lt;span class="mc-formula-label"&gt;&lt;strong&gt;الثمن البيئي&lt;br&gt;للاستخدام الواحد&lt;/strong&gt;&lt;/span&gt;&lt;span class="mc-formula-eq"&gt;=&lt;/span&gt; &lt;span class="fraction fr-inline mc-formula-frac"&gt;&lt;span class="frac-top"&gt;الثمن البيئي المناخي في الإنتاج&lt;/span&gt;&lt;span class="frac-bottom"&gt;عدد الاستخدامات الممكنة&lt;/span&gt;&lt;/span&gt;</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:79</note>
@@ -2600,7 +2600,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-049">
         <source>כדי לקבל החלטה סביבתית מבוססת, יש לבחון נתונים על המחיר הסביבתי של המוצר לאורך חייו.</source>
-        <target>لاتخاذ قرار بيئي مبني على بيانات سليمة، يجب فحص بيانات عن التكلفة البيئية للمنتج على امتداد حياته.</target>
+        <target>لاتخاذ قرار بيئي مبني على بيانات سليمة، يجب فحص بيانات عن الثمن البيئي للمنتج على امتداد حياته.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:90</note>
@@ -2624,7 +2624,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-052">
         <source>השוואת המחיר הסביבתי של מוצרים מחייבת התייחסות למגוון השפעות סביבתיות לאורך כל חיי המוצר.</source>
-        <target>تتطلب مقارنة التكلفة البيئية للمنتجات النظر في مجموعة متنوعة من الآثار البيئية على امتداد دورة حياة المنتج.</target>
+        <target>تتطلب مقارنة الثمن البيئي للمنتجات النظر في مجموعة متنوعة من الآثار البيئية على امتداد دورة حياة المنتج.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:93</note>
@@ -2632,7 +2632,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-053">
         <source>&lt;strong&gt;תזכורת מחיר סביבתי אקלימי לשימוש&lt;/strong&gt;</source>
-        <target>&lt;strong&gt;تذكير: التكلفة البيئية المناخية للاستخدام&lt;/strong&gt;</target>
+        <target>&lt;strong&gt;تذكير: الثمن البيئي المناخي للاستخدام&lt;/strong&gt;</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:94</note>
@@ -2672,7 +2672,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-058">
         <source>שני גרפי עמודות של ארבע אפשרויות אריזה: נייר עטיפה או נייר שעווה, שקית או עטיפת פלסטיק, רדיד אלומיניום חד פעמי וקופסת אוכל רב-פעמית. גרף 1 - המחיר הסביבתי של ייצור האריזה, פליטת פחמן דו-חמצני בייצור אריזה אחת בקילוגרם: 10.0, 10.0, 5.0 ו-3.0. גרף 2 - מספר השימושים האפשרי לאורך חיי האריזה: 1, 1, 1 ו-100. הנתונים מוצגים לצורך התרגול וההשוואה בין האריזות.</source>
-        <target>رسمان بيانيان بالأعمدة لأربعة خيارات تغليف: ورق لفّ أو ورق شمع، كيس أو غلاف بلاستيكي، رقائق ألومينيوم للاستعمال مرة واحدة وعلبة طعام متعددة الاستعمال. الرسم البياني 1: التكلفة البيئية لإنتاج العبوة، انبعاث ثاني أكسيد الكربون في إنتاج عبوة واحدة بالكيلوغرام: 10.0، 10.0، 5.0 و3.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة العبوة: 1، 1، 1 و100. البيانات معروضة لغرض التدريب والمقارنة بين العبوات.</target>
+        <target>رسمان بيانيان بالأعمدة لأربعة خيارات تغليف: ورق لفّ أو ورق شمع، كيس أو غلاف بلاستيكي، رقائق ألومينيوم للاستعمال مرة واحدة وعلبة طعام متعددة الاستعمال. الرسم البياني 1: الثمن البيئي لإنتاج العبوة، انبعاث ثاني أكسيد الكربون في إنتاج عبوة واحدة بالكيلوغرام: 10.0، 10.0، 5.0 و3.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة العبوة: 1، 1، 1 و100. البيانات معروضة لغرض التدريب والمقارنة بين العبوات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:105</note>
@@ -2680,7 +2680,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-059">
         <source>גרף 3 - המחיר הסביבתי האקלימי לשימוש אחד: פליטת פחמן דו-חמצני עבור שימוש אחד באריזה, בקילוגרם. נייר עטיפה או נייר שעווה 10.0, שקית או עטיפת פלסטיק דקה 5.0, רדיד אלומיניום רב פעמי 10.0, קופסת אוכל רב-פעמית 0.03. הנתונים מוצגים לצורך התרגול וההשוואה בין האריזות.</source>
-        <target>الرسم البياني 3: التكلفة البيئية المناخية للاستخدام الواحد: انبعاث ثاني أكسيد الكربون لاستخدام واحد في العبوة، بالكيلوغرام. ورق لفّ أو ورق شمع 10.0، كيس أو غلاف بلاستيكي رقيق 5.0، رقائق ألومينيوم متعددة الاستعمال 10.0، علبة طعام متعددة الاستعمال 0.03. البيانات معروضة لغرض التدريب والمقارنة بين العبوات.</target>
+        <target>الرسم البياني 3: الثمن البيئي المناخي للاستخدام الواحد: انبعاث ثاني أكسيد الكربون لاستخدام واحد في العبوة، بالكيلوغرام. ورق لفّ أو ورق شمع 10.0، كيس أو غلاف بلاستيكي رقيق 5.0، رقائق ألومينيوم متعددة الاستعمال 10.0، علبة طعام متعددة الاستعمال 0.03. البيانات معروضة لغرض التدريب والمقارنة بين العبوات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:106</note>
@@ -2688,7 +2688,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-060">
         <source>מספר השימושים האפשרי חשוב להשוואה, כי הוא&lt;br&gt;מראה לאורך כמה זמן אפשר להשתמש בכל אריזה.&lt;br&gt;אריזה שמיועדת לשימושים רבים יכולה לחלק את&lt;br&gt;המחיר הסביבתי של הייצור על פני יותר שימושים.</source>
-        <target>عدد الاستخدامات الممكن مهم للمقارنة، لأنه يُظهر كم من الوقت يمكن استخدام كل عبوة.&lt;br&gt;العبوة المخصصة لاستخدامات كثيرة يمكنها أن توزّع التكلفة البيئية للإنتاج على استخدامات أكثر.</target>
+        <target>عدد الاستخدامات الممكن مهم للمقارنة، لأنه يُظهر كم من الوقت يمكن استخدام كل عبوة.&lt;br&gt;العبوة المخصصة لاستخدامات كثيرة يمكنها أن توزّع الثمن البيئي للإنتاج على استخدامات أكثر.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:107</note>
@@ -2696,7 +2696,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-061">
         <source>השוואה הוגנת צריכה להתחשב גם במחיר&lt;br&gt;הסביבתי של ייצור האריזה וגם במספר הפעמים&lt;br&gt;שניתן להשתמש בה. לכן כדאי ליצור מדד חדש&lt;br&gt;המשלב בין שני הנתונים.</source>
-        <target>المقارنة العادلة يجب أن تأخذ في الحسبان التكلفة البيئية لإنتاج العبوة وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
+        <target>المقارنة العادلة يجب أن تأخذ في الحسبان الثمن البيئي لإنتاج العبوة وكذلك عدد المرات التي يمكن استخدامها فيها. لذلك من المفيد إنشاء مؤشر جديد يدمج بين هذين النوعين من البيانات.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:108</note>
@@ -2704,7 +2704,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-062">
         <source>חלוקה של המחיר הסביבתי, בכמות השימושים&lt;br&gt;האפשרית, תאפשר לנו למצוא את המחיר&lt;br&gt;הסביבתי לשימוש בודד.</source>
-        <target>قسمة التكلفة البيئية على عدد الاستخدامات الممكن ستتيح لنا إيجاد التكلفة البيئية للاستخدام الواحد.</target>
+        <target>قسمة الثمن البيئي على عدد الاستخدامات الممكن ستتيح لنا إيجاد الثمن البيئي للاستخدام الواحد.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:108</note>
@@ -2712,7 +2712,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-063">
         <source>קופסת האוכל גורמת למחיר סביבתי גבוה יותר&lt;br&gt;בייצור, אבל אפשר להשתמש בה פעמים רבות.&lt;br&gt;לכן המחיר הסביבתי שלה לשימוש אחד&lt;br&gt;הוא הנמוך ביותר.</source>
-        <target>علبة الطعام تسبّب تكلفة بيئية أعلى في الإنتاج، لكن يمكن استخدامها مرات كثيرة.&lt;br&gt;لذلك تكلفتها البيئية للاستخدام الواحد هي الأدنى.</target>
+        <target>علبة الطعام تسبّب ثمنًا بيئيًا أعلى في الإنتاج، لكن يمكن استخدامها مرات كثيرة.&lt;br&gt;لذلك ثمنها البيئي للاستخدام الواحد هو الأدنى.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:110</note>
@@ -2768,7 +2768,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-070">
         <source>כפי שראיתם מוצרים וחומרים יכולים להעניק תועלת&lt;br&gt;רבה לאדם, אך פעמים רבות כרוכים במחיר סביבתי.</source>
-        <target>كما رأيتم، يمكن للمنتجات والمواد أن تمنح فائدة كبيرة للإنسان، لكنها كثيرًا ما تنطوي على تكلفة بيئية.</target>
+        <target>كما رأيتم، يمكن للمنتجات والمواد أن تمنح فائدة كبيرة للإنسان، لكنها كثيرًا ما تنطوي على ثمن بيئي.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:120</note>
@@ -3456,14 +3456,14 @@
       </trans-unit>
       <trans-unit id="01-01-04-001">
         <source>חומרים ומוצרים: תועלת, מחיר סביבתי ושינוי אקלים</source>
-        <target>المواد والمنتجات: الفائدة، والتكلفة البيئية، وتغيّر المناخ</target>
+        <target>المواد والمنتجات: الفائدة، والثمن البيئي، وتغيّر المناخ</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">main-heading</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:141</note>
       </trans-unit>
       <trans-unit id="01-01-04-002">
         <source>לכל מוצר יש שני צדדים: התועלת שהוא נותן לנו והמחיר הסביבתי שנוצר בדרך.&lt;br&gt;לחצו על החצים כדי לעבור בין שלבי ייצור הטלפון והכיסוי.</source>
-        <target>لكل منتج وجهان: الفائدة التي يقدّمها لنا والتكلفة البيئية التي تنشأ في الطريق.&lt;br&gt;اضغطوا على الأسهم للانتقال بين مراحل إنتاج الهاتف والغطاء.</target>
+        <target>لكل منتج وجهان: الفائدة التي يقدّمها لنا والثمن البيئي الذي ينشأ في الطريق.&lt;br&gt;اضغطوا على الأسهم للانتقال بين مراحل إنتاج الهاتف والغطاء.</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:142</note>
@@ -3673,7 +3673,7 @@
       </trans-unit>
       <trans-unit id="01-01-04-031">
         <source>לפי הערכה כללית, ייצור&lt;br&gt;טלפון נייד דורש יותר מ-&lt;br&gt;10,000 ליטר מים, זה בערך&lt;br&gt;כמו 200 מקלחות של 5 דקות.&lt;br&gt;מספר שעוזר להבין את&lt;br&gt;המחיר הסביבתי.</source>
-        <target>وفق تقدير عام، يتطلب إنتاج&lt;br&gt;هاتف محمول أكثر من 10,000 لتر&lt;br&gt;من الماء، أي تقريبًا مثل 200 مرة&lt;br&gt;استحمام مدة كل منها 5 دقائق.&lt;br&gt;عدد يساعد على فهم&lt;br&gt;التكلفة البيئية.</target>
+        <target>وفق تقدير عام، يتطلب إنتاج&lt;br&gt;هاتف محمول أكثر من 10,000 لتر&lt;br&gt;من الماء، أي تقريبًا مثل 200 مرة&lt;br&gt;استحمام مدة كل منها 5 دقائق.&lt;br&gt;عدد يساعد على فهم&lt;br&gt;الثمن البيئي.</target>
         <note from="screen-id">01-01-04</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:189</note>
@@ -3761,7 +3761,7 @@
       </trans-unit>
       <trans-unit id="01-01-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-01-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-01/index.html:7</note>
@@ -4061,7 +4061,7 @@
       </trans-unit>
       <trans-unit id="01-02-13-001">
         <source>לפניכם סיכום שנוצר בבינה מלאכותית על המחיר הסביבתי&lt;br&gt;של זיהום מקורות מים במתכות רעילות.</source>
-        <target>أمامكم ملخص أُنشئ بالذكاء الاصطناعي حول التكلفة البيئية لتلوث مصادر المياه بالمعادن السامة.</target>
+        <target>أمامكم ملخص أُنشئ بالذكاء الاصطناعي حول الثمن البيئي لتلوث مصادر المياه بالمعادن السامة.</target>
         <note from="screen-id">01-02-13</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html:84</note>
@@ -4141,7 +4141,7 @@
       </trans-unit>
       <trans-unit id="01-02-17-004">
         <source>קלף 1 - מחיר סביבתי - לחצו להפוך</source>
-        <target>بطاقة 1: التكلفة البيئية، اضغطوا للقلب</target>
+        <target>بطاقة 1: الثمن البيئي، اضغطوا للقلب</target>
         <note from="screen-id">01-02-17</note>
         <note from="element-role">accessibility-label</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html:108</note>
@@ -4149,7 +4149,7 @@
       </trans-unit>
       <trans-unit id="01-02-17-005">
         <source>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;מחיר סביבתי&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;מחיר סביבתי&lt;/strong&gt;&lt;br&gt;&lt;br&gt;כמה משאבים, אנרגיה&lt;br&gt;ופסולת נדרשים לייצור חומר.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</source>
-        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;التكلفة البيئية&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;التكلفة البيئية&lt;/strong&gt;&lt;br&gt;&lt;br&gt;كم من الموارد والطاقة والنفايات يتطلب إنتاج مادة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
+        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;الثمن البيئي&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;الثمن البيئي&lt;/strong&gt;&lt;br&gt;&lt;br&gt;كم من الموارد والطاقة والنفايات يتطلب إنتاج مادة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
         <note from="screen-id">01-02-17</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html</note>
@@ -4179,7 +4179,7 @@
       </trans-unit>
       <trans-unit id="01-02-17-009">
         <source>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;מחיר לכל שימוש&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;מחיר לכל שימוש&lt;/strong&gt;&lt;br&gt;&lt;br&gt;מחלקים את המחיר הסביבתי&lt;br&gt;במספר השימושים. כך אפשר&lt;br&gt;להשוות בין מוצרים בצורה&lt;br&gt;הוגנת.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</source>
-        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;التكلفة لكل استخدام&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;التكلفة لكل استخدام&lt;/strong&gt;&lt;br&gt;&lt;br&gt;نقسم التكلفة البيئية على عدد الاستخدامات. وهكذا يمكن المقارنة بين المنتجات بطريقة عادلة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
+        <target>&lt;span class="frc-card-inner"&gt; &lt;span class="frc-card-front"&gt;&lt;span class="mc-frc-label"&gt;التكلفة لكل استخدام&lt;/span&gt;&lt;/span&gt; &lt;span class="frc-card-back" aria-hidden="true"&gt;&lt;span class="frc-card-back-content"&gt;&lt;strong&gt;التكلفة لكل استخدام&lt;/strong&gt;&lt;br&gt;&lt;br&gt;نقسم الثمن البيئي على عدد الاستخدامات. وهكذا يمكن المقارنة بين المنتجات بطريقة عادلة.&lt;/span&gt;&lt;/span&gt; &lt;/span&gt;</target>
         <note from="screen-id">01-02-17</note>
         <note from="element-role">button-label</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html</note>
@@ -4200,7 +4200,7 @@
       </trans-unit>
       <trans-unit id="01-02-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-02-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-02/index.html:7</note>
@@ -4506,7 +4506,7 @@
       </trans-unit>
       <trans-unit id="01-03-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-03-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-03/index.html:7</note>
@@ -4727,7 +4727,7 @@
       </trans-unit>
       <trans-unit id="01-04-28-002">
         <source>קאנג׳י מודאג ממצב הסביבה, לכן הוא רוצה להגדיל את התועלת שמפיקים מחומרים,&lt;br&gt;ולהקטין את המחיר הסביבתי שלהם.</source>
-        <target>كانجي قلق من وضع البيئة، لذلك يريد أن يزيد الفائدة التي نحصل عليها من المواد، وأن يقلّل تكلفتها البيئية.</target>
+        <target>كانجي قلق من وضع البيئة، لذلك يريد أن يزيد الفائدة التي نحصل عليها من المواد، وأن يقلّل ثمنها البيئي.</target>
         <note from="screen-id">01-04-28</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-04/index.html:65</note>
@@ -4804,7 +4804,7 @@
       </trans-unit>
       <trans-unit id="01-04-28-013">
         <source>מחיר סביבתי&lt;br&gt;אפשרי</source>
-        <target>التكلفة البيئية&lt;br&gt;المحتملة</target>
+        <target>الثمن البيئي&lt;br&gt;المحتمل</target>
         <note from="screen-id">01-04-28</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-04/index.html</note>
@@ -4939,7 +4939,7 @@
       </trans-unit>
       <trans-unit id="01-04-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-04-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-04/index.html:7</note>
@@ -5139,7 +5139,7 @@
       </trans-unit>
       <trans-unit id="01-05-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-05-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-05/index.html:7</note>
@@ -5368,7 +5368,7 @@
       </trans-unit>
       <trans-unit id="01-06-35-004">
         <source>חשוב לו לבחור מיכל שיהיה שימושי לאורך זמן וגם בעל מחיר סביבתי נמוך ככל האפשר.</source>
-        <target>يهمّه أن يختار حاوية تكون صالحة للاستعمال لفترة طويلة، وأن يكون لها أقل تكلفة بيئية ممكنة.</target>
+        <target>يهمّه أن يختار حاوية تكون صالحة للاستعمال لفترة طويلة، وأن يكون لها أقل ثمن بيئي ممكن.</target>
         <note from="screen-id">01-06-35</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-06/index.html:64</note>
@@ -5389,7 +5389,7 @@
       </trans-unit>
       <trans-unit id="01-06-37-001">
         <source>כדי להשוות את המחיר הסביבתי של המיכלים, קאנג׳י בוחן שני נתונים:</source>
-        <target>لمقارنة التكلفة البيئية للحاويات، يفحص كانجي نوعين من البيانات:</target>
+        <target>لمقارنة الثمن البيئي للحاويات، يفحص كانجي نوعين من البيانات:</target>
         <note from="screen-id">01-06-37</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-06/index.html:81</note>
@@ -5410,7 +5410,7 @@
       </trans-unit>
       <trans-unit id="01-06-37-004">
         <source>&lt;strong&gt;מחיר סביבתי&lt;/strong&gt; = כמות גזי החממה הנפלטת במהלך ייצור המוצר.&lt;br&gt;ככל שהפליטה גבוהה יותר, הפגיעה באקלים גדולה יותר.</source>
-        <target>&lt;strong&gt;التكلفة البيئية&lt;/strong&gt; = كمية غازات الاحتباس الحراري المنبعثة خلال إنتاج المنتج.&lt;br&gt;كلما كان الانبعاث أعلى، كان الإضرار بالمناخ أكبر.</target>
+        <target>&lt;strong&gt;الثمن البيئي&lt;/strong&gt; = كمية غازات الاحتباس الحراري المنبعثة خلال إنتاج المنتج.&lt;br&gt;كلما كان الانبعاث أعلى، كان الإضرار بالمناخ أكبر.</target>
         <note from="screen-id">01-06-37</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-06/index.html</note>
@@ -5424,7 +5424,7 @@
       </trans-unit>
       <trans-unit id="01-06-37-006">
         <source>שני גרפי עמודות של ארבעה מיכלי שתייה: בקבוק פלסטיק חד-פעמי, בקבוק פלסטיק רב-פעמי, בקבוק אלומיניום רב-פעמי ובקבוק נירוסטה רב-פעמי. גרף 1 - המחיר הסביבתי של ייצור המיכל, פליטת פחמן דו-חמצני בייצור מיכל אחד בקילוגרם: 0.5, 2.7, 12.0 ו-29.0. גרף 2 - מספר השימושים האפשרי לאורך חיי המיכל: 1, 100, 500 ו-1,000. הנתונים מבוססים על מחקר מחזור חיי מוצר (LCA) שפורסם על ידי הסוכנות הסביבתית של דנמרק (2021).</source>
-        <target>رسمان بيانيان بالأعمدة لأربع حاويات شرب: قنينة بلاستيكية للاستعمال مرة واحدة، قنينة بلاستيكية متعددة الاستعمال، قنينة ألومينيوم متعددة الاستعمال وقنينة فولاذ مقاوم للصدأ متعددة الاستعمال. الرسم البياني 1: التكلفة البيئية لإنتاج الحاوية، انبعاث ثاني أكسيد الكربون في إنتاج حاوية واحدة بالكيلوغرام: 0.5، 2.7، 12.0 و29.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة الحاوية: 1، 100، 500 و1,000. البيانات مبنية على بحث دورة حياة المنتج (LCA) الذي نشرته الوكالة البيئية الدنماركية (2021).</target>
+        <target>رسمان بيانيان بالأعمدة لأربع حاويات شرب: قنينة بلاستيكية للاستعمال مرة واحدة، قنينة بلاستيكية متعددة الاستعمال، قنينة ألومينيوم متعددة الاستعمال وقنينة فولاذ مقاوم للصدأ متعددة الاستعمال. الرسم البياني 1: الثمن البيئي لإنتاج الحاوية، انبعاث ثاني أكسيد الكربون في إنتاج حاوية واحدة بالكيلوغرام: 0.5، 2.7، 12.0 و29.0. الرسم البياني 2: عدد الاستخدامات الممكنة على امتداد حياة الحاوية: 1، 100، 500 و1,000. البيانات مبنية على بحث دورة حياة المنتج (LCA) الذي نشرته الوكالة البيئية الدنماركية (2021).</target>
         <note from="screen-id">01-06-37</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-06/index.html:90</note>
@@ -5483,7 +5483,7 @@
       </trans-unit>
       <trans-unit id="01-06-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-06-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-06/index.html:7</note>
@@ -5733,7 +5733,7 @@
       </trans-unit>
       <trans-unit id="01-07-99-001">
         <source>תועלת, מחיר סביבתי ושינוי אקלים (יעד 22)</source>
-        <target>الفائدة، التكلفة البيئية وتغيّر المناخ (الهدف 22)</target>
+        <target>الفائدة، الثمن البيئي وتغيّر المناخ (الهدف 22)</target>
         <note from="screen-id">01-07-99</note>
         <note from="element-role">other</note>
         <note from="source-location">methodica-science-materials-climate-01-07/index.html:7</note>
