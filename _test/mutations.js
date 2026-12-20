@@ -1,4 +1,4 @@
-/* ═══════════════════ negative tests — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ negative tests — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. Each mutation breaks ONE thing in the real source; the suite named beside it must then
    FAIL (exit code not 0). A suite that still passes is reported here as a hole. Every file is restored,
    also when a run throws. Do not run it with uncommitted work in the mutated files open in an editor.
@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const BASE = path.join(__dirname, '..');
-const U = 'methodica-science-materials-climate-01';
+const U = 'methodica-ar-science-materials-climate-01';
 const FILTER = process.argv[2] || '';
 
 /* [name, file, find (string, once), replace, suite, suite argument] */

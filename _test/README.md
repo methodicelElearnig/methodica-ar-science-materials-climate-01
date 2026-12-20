@@ -1,4 +1,4 @@
-# `_test/` — regression oracle (methodica-science-materials-climate-01)
+# `_test/` — regression oracle (methodica-ar-science-materials-climate-01)
 
 **Not deployed.** The package allowlist leaves the whole folder out, including the stub libraries
 (`xapi-720-l.js` shares its basename with the CDN library by design: the loader's gate reads the name).

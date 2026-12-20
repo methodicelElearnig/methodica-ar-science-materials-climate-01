@@ -1,4 +1,4 @@
-/* ═══════════════════ resume, across a reload — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ resume, across a reload — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. jsdom (harness.js) + the scripted learner (drive.js), the REAL loader, the stub library.
    A "reload" is a NEW page booted with the old page's sessionStorage (the stub keeps the state document
    and the statement log there) and localStorage - a fresh tab would lose a gate kept only in memory.
@@ -229,7 +229,7 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
   eq(t, 'failed: 1 of 3', p.stmts().slice(-1)[0].result, { success: false, score: { scaled: 1 / 3 } });
   p = await reload(p);
   eq(t, 'comes back on S45, done, the button shut', [p.val('currentScreen'), p.val('quizState[45].done'), p.val('document.getElementById("q45-check").disabled')], [45, true, true]);
-  eq(t, 'the verdict is in the document', p.state().results.methodica_science_materials_climate_01_c07_result, 'fail');
+  eq(t, 'the verdict is in the document', p.state().results.methodica_ar_science_materials_climate_01_c07_result, 'fail');
   onlyInit(t, p);
   totals(t, p, 3, ['001']);
   errs(t, p); p.close();
@@ -249,7 +249,7 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
 
   /* ── the companion in a later component ── */
   t = 'companion';
-  p = await open('02', 'RF-C', { local: { matclimate01_selectedCharacter: 'character-purple' } });
+  p = await open('02', 'RF-C', { local: { ar_matclimate01_selectedCharacter: 'character-purple' } });
   eq(t, '02 with only the mirror: the purple companion', p.val('window.lomdaState.selectedCharacter'), 'character-purple');
   p.exec('__drive.forward();');
   p = await reload(p);

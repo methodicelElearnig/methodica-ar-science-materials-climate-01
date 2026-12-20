@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* =====================================================================
-   methodica-science-materials-climate-01 — prune unit-css/styles.css of what can never apply.
+   methodica-ar-science-materials-climate-01 — prune unit-css/styles.css of what can never apply.
    Copied from methodica-science-materials-uses-01/docs-and-tools/prune-css.js (2026-12-03; temp-volume-01 /
    character-materials-02's). One local change: names built around a value (dynHoles, below).
 

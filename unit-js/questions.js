@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-science-materials-climate-01 - question configs (יעד 22)
+   methodica-ar-science-materials-climate-01 - question configs (יעד 22)
    ONE array for the whole unit; each component builds only its own range (window.PART_CONFIG).
    Copy, keys and feedback come from docs/forensics/slides-*.md (read from the deck XML + render,
    never inferred). Popup line breaks = docs/forensics/popup-lines-all.md (PowerPoint render).

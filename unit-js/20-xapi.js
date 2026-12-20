@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════ xAPI (720) — item scope + question ids ═══════════════════
-   Shared by all seven components of methodica-science-materials-climate-01. Definition-only; 90-boot.js drives
+   Shared by all seven components of methodica-ar-science-materials-climate-01. Definition-only; 90-boot.js drives
    startup via bootXAPI(). Ported unchanged from methodica-math-percent-07 (2026-11-11), which took the
    item scope, B-1, O-1 and the ledgers from methodica-math-percent-08, the result.response layer from
    methodica-math-percent-05 and the numeric rule from methodica-math-percent-03 a9d9900. Design:
@@ -9,7 +9,7 @@
 
    Per-part seams read at CALL time (each component's own script.js declares them):
      SCREEN_TO_SUBCONTENT   screen -> [item suffix, page-in-item]; null = no catalog item
-     XAPI_COMP_SLUG         e.g. 'methodica-science-materials-climate-01-02'
+     XAPI_COMP_SLUG         e.g. 'methodica-ar-science-materials-climate-01-02'
      XAPI_COMP_ID           XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/'
      XAPI_EVAL_ITEMS        items that carry a graded question IN CODE
      XAPI_ITEM_RESULT       optional; item suffix -> function returning an explicit result
@@ -262,10 +262,14 @@ function xapiQMeta(suffix, qKey) {
 var XAPI_SEP_LIST = '[,]', XAPI_SEP_PAIR = '[.]';
 var _XAPI_DELIMS = /\[,\]|\[\.\]|\[:\]/g;
 
+/* Arabic twin: the invisible bidi marks (ALM, ZWSP..RLM, embeddings, isolates, BOM) never reach a
+   response (guide 6.3c rule 5, as methodica-ar-science-gas-uses-01). The apostrophe class is
+   written as \u escapes: no Hebrew characters in the Arabic package. */
+var _XAPI_BIDI = /[\u061C\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]/g;
 function _xapiNorm(s) {
   s = String(s == null ? '' : s);
   if (s.normalize) s = s.normalize('NFC');
-  return s.replace(/[׳’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
+  return s.replace(_XAPI_BIDI, '').replace(/[\u05F3\u2019\u02BC]/g, "'").replace(/\s+/g, ' ').trim();
 }
 /* learner-typed text: the delimiters cannot be escaped in xAPI, so they are blanked */
 function _xapiFree(s) { return _xapiNorm(s).replace(_XAPI_DELIMS, ' ').replace(/\s+/g, ' ').trim(); }

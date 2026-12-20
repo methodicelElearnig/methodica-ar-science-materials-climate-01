@@ -1,4 +1,4 @@
-/* ═══════════════════ the scripted learner - methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ the scripted learner - methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. A plain browser script: the jsdom harness reads this file and evaluates it in a booted
    page; in a real browser load it from the console of a localhost page
    (`await import('/_test/drive.js')` does not work for a classic script - use

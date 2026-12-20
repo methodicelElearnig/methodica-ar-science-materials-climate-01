@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════ xAPI — loader / init ═══════════════════
-   Shared by all seven components of methodica-science-materials-climate-01 (ported from methodica-math-percent-08
+   Shared by all seven components of methodica-ar-science-materials-climate-01 (ported from methodica-math-percent-08
    193274a, itself from methodica-math-ratio-01 35648a6). Definition-only; 90-boot.js calls bootXAPI() LAST, after every per-part hook exists.
    The platform owns routing (README.md): this step never navigates.
 

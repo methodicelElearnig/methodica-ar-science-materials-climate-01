@@ -1,4 +1,4 @@
-/* ═══════════════════ what the unit reports — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ what the unit reports — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. jsdom (harness.js) + the scripted learner (drive.js), through the REAL loader and the
    stub library. Every component is walked with the page's own handlers:
      right    every `answered.last` response = Kata's pattern character for character

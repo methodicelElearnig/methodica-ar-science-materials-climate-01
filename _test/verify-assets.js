@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* =====================================================================
-   methodica-science-materials-climate-01 — asset contract (guide §15.2 / §15.4 step 6,
+   methodica-ar-science-materials-climate-01 — asset contract (guide §15.2 / §15.4 step 6,
    BOOT-AND-RESUME-HARDENING §6 rules 4-5)
    Ported from methodica-science-temp-volume-01/_test/verify-assets.js (2026-11-29; itself
    character-materials-02's),
@@ -38,7 +38,7 @@ const vm = require('vm');
 const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
-const UNIT = 'methodica-science-materials-climate-01';
+const UNIT = 'methodica-ar-science-materials-climate-01';
 const PARTS = [1, 2, 3, 4, 5, 6, 7].map(n => `${UNIT}-0${n}`);
 const TAIL_MARK = '<!-- Quiz hint overlay';     // from here to </html> is shared
 const LANDING_BUDGET = 1024 * 1024;

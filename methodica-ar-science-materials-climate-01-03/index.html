@@ -12,8 +12,8 @@
 <link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapiwrapper.min.js">
 <link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapi-720-l.js">
 <link rel="preconnect" href="https://kata.cet.ac.il">
-<link rel="stylesheet" href="../unit-assets/fonts/fonts.css?v=2026120303ar">
-  <link rel="stylesheet" href="../unit-css/styles.css?v=2026120303ar">
+<link rel="stylesheet" href="../unit-assets/fonts/fonts.css?v=2026122001ar">
+  <link rel="stylesheet" href="../unit-css/styles.css?v=2026122001ar">
 </head>
 <body data-subject-theme="science">
 <!-- Boot cover (Documentation/reporting-and-resume §8.11). A SIBLING of #stage, not inside the
@@ -66,39 +66,40 @@
         <span class="flag-btn-label">هل وجدتم مشكلة؟</span>
       </button>
 
-  <!-- SCREENS - רכיב 7 · שאלת הערכה (שאלת שיא ב) · שקופיות 57-63 · מסכים 41-47 (KICKOFF.md).
-       A peak question: no stepper anywhere in the component. The unit's last component. -->
+  <!-- SCREENS - רכיב 3 · זמן תרגול #2 · שקופיות 29-37 · מסכים 18-26 (KICKOFF.md) -->
 
-  <!-- ══ S41 - deck slide 57 · SectionIntroScreen-ShortText (peak-question launch) - identical to deck 49 / S34.
-       Climbing GIF not supplied - the standing pose (OPEN-QUESTIONS-comp07). ══ -->
-  <section class="screen" data-screen="41" id="s41">
-    <div class="transition-content ts-content p3-top mc-launch mc-launch--peak">
-      <p class="mc-ts-kicker mc-ts-kicker--regular">أحسنتم!<br>إذا لم تنجحوا في الإجابة بشكل صحيح عن بعض الأسئلة،<br>فمن المهم أن تفهموا ما لا يزال غير واضح.</p>
-      <h1 class="ts-title">الآن يأتي سؤال التحدّي</h1>
-      <p class="ts-lead">فيه 3 بنود. عليكم أن تنجحوا في 2 منها على الأقل.</p>
+  <!-- ══ S18 - deck slide 29 · SectionIntroScreen-LongText (launch "תרגול בסיסי"). The yellow tag is a
+       production label (not shipped). Notes ask for the sport/weights GIF with a bubble - not supplied and
+       no bubble text given: the standing pose, no bubble (OPEN-QUESTIONS-comp03 #2). ══ -->
+  <section class="screen" data-screen="18" id="s18">
+    <div class="transition-content ts-content p3-top mc-launch">
+      <p class="mc-ts-kicker">لا شيء يعزّز التعلّم مثل التدريب</p>
+      <h1 class="ts-title">4 أسئلة</h1>
+      <p class="ts-lead">وهناك تلميح منذ البداية! أجيبوا إجابة صحيحة عن 3 أسئلة على الأقل كي تتقدّموا</p>
     </div>
     <div class="character-widget p3-char p3-char-centre mc-launch-char">
-      <img data-char-pose="climbing" src="" alt="الشخصية المرافقة" data-no-zoom>
+      <img data-char-pose="weights" src="" alt="الشخصية المرافقة" data-no-zoom>
     </div>
     <button class="btn-continue" onclick="advanceScreen()">هل نبدأ؟</button>
-    <button class="btn-back" onclick="goTo(40)">رجوع</button>
+    <button class="btn-back" onclick="goTo(17)">رجوع</button>
   </section>
 
-  <!-- ══ S42 - NEW DECK 29.11.26 slide 57 · FullImageWithTextOverlay - A: the deck's new picture (lunch box, bags, foil
-       and the sandwich) and the new three-line text. The old graphs screen (43) and bridge (45) are gone: peak B is
-       41 launch, 42 story, 43 / 44 / 45 = parts א / ב / ג. ══ -->
-  <section class="screen mc-story" data-screen="42" id="s42">
-    <div class="fio-stage"><img loading="lazy" class="fio-img" src="assets/img/packaging-story.jpg" alt="علبة طعام خضراء، أكياس بلاستيك، لفّة رقائق ألومينيوم وشطيرة على لوح تقطيع" data-no-zoom></div>
-    <div class="fio-card mc-story-card">
-      <p>يحاول الفريق الميداني أن يختار الطريقة الأفضل لتغليف شطيرة بأقل ضرر بيئي ممكن.</p>
-      <p>نفحص ثلاثة خيارات: كيس بلاستيك للاستعمال مرة واحدة، رقائق الألومينيوم (التي تُعرف باسم «ورق الألومينيوم») وعلبة طعام متعددة الاستعمال.</p>
-      <p>نقارن انبعاثات غازات الاحتباس الحراري المنسوبة إلى إنتاج العبوات، وعدد مرات استخدامها.</p>
+  <!-- ══ S23 - deck slide 34 · SectionIntroScreen-LongText (launch "סטנדרטי ב"): the companion centred,
+       its bubble BESIDE it (standing 10.11). Notes ask for a moving smiling GIF - the still stands in. ══ -->
+  <section class="screen" data-screen="23" id="s23">
+    <div class="transition-content ts-content p3-top mc-launch mc-launch--2">
+      <p class="mc-ts-kicker mc-ts-kicker--regular">يا له من عمل رائع!</p>
+      <h1 class="ts-title">إليكم تمرينين آخرين بمستوى صعوبة أعلى</h1>
     </div>
-    <button class="btn-continue" onclick="advanceScreen()">متابعة</button>
-    <button class="btn-back" onclick="goTo(41)">رجوع</button>
+    <div class="character-widget mc-dy-char mc-launch2-char" data-no-zoom>
+      <img data-char-pose="smiling" src="" alt="الشخصية المرافقة" data-no-zoom>
+      <div class="speech-bubble side-bubble side-bubble--right mc-dy-bubble mc-bubble-left">أنا واثق من أنكم ستنجحون!</div>
+    </div>
+    <button class="btn-continue" onclick="advanceScreen()">هل نبدأ؟</button>
+    <button class="btn-back" onclick="goTo(22)">رجوع</button>
   </section>
 
-<!-- Screens 43, 44, 45 (new deck 58, 59, 60 - parts א, ב, ג) are generated by quiz-engine.js -->
+<!-- Screens 19-22 and 24-26 (deck 30-33, 35-37 - the practice questions) are generated by quiz-engine.js -->
 
   <!-- Quiz hint overlay - shared, outside all .screen divs -->
   <div id="quiz-hint-overlay" class="hidden m-popup" role="dialog" aria-modal="true" aria-label="تلميح">
@@ -159,18 +160,18 @@
 </div>
 </div>
   
-  <script src="../unit-js/10-identity.js?v=2026120303ar"></script>
-  <script src="../unit-js/20-xapi.js?v=2026120303ar"></script>
-  <script src="../unit-js/40-resume.js?v=2026120303ar"></script>
-  <script src="../unit-js/50-loader.js?v=2026120303ar"></script>
-  <script src="script.js?v=2026120303ar"></script>
-  <script src="../unit-js/motion.js?v=2026120303ar"></script>
-  <script src="../unit-js/quiz-engine.js?v=2026120303ar"></script>
-  <script src="../unit-js/questions.js?v=2026120303ar"></script>
-  <script src="../unit-js/unit.js?v=2026120303ar"></script>
-  <script src="../unit-js/report-modal.js?v=2026120303ar"></script>
-  <script src="../unit-js/engine.js?v=2026120303ar"></script>
-  <script src="../unit-js/70-platform.js?v=2026120303ar"></script>
-  <script src="../unit-js/90-boot.js?v=2026120303ar"></script>
+  <script src="../unit-js/10-identity.js?v=2026122001ar"></script>
+  <script src="../unit-js/20-xapi.js?v=2026122001ar"></script>
+  <script src="../unit-js/40-resume.js?v=2026122001ar"></script>
+  <script src="../unit-js/50-loader.js?v=2026122001ar"></script>
+  <script src="script.js?v=2026122001ar"></script>
+  <script src="../unit-js/motion.js?v=2026122001ar"></script>
+  <script src="../unit-js/quiz-engine.js?v=2026122001ar"></script>
+  <script src="../unit-js/questions.js?v=2026122001ar"></script>
+  <script src="../unit-js/unit.js?v=2026122001ar"></script>
+  <script src="../unit-js/report-modal.js?v=2026122001ar"></script>
+  <script src="../unit-js/engine.js?v=2026122001ar"></script>
+  <script src="../unit-js/70-platform.js?v=2026122001ar"></script>
+  <script src="../unit-js/90-boot.js?v=2026122001ar"></script>
 </body>
 </html>

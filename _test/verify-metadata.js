@@ -1,4 +1,4 @@
-/* ═══════════════════ the catalogue contract — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ the catalogue contract — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. jsdom (harness.js). The code's map onto the catalogue (metadata/, which must equal Kata):
      ids        METADATA.id = XAPI_COMP_ID, learningUnitId = XAPI_UNIT_ID, the unit file's id
      screens    SCREEN_TO_SUBCONTENT has exactly the component's screens; every item has screens, in

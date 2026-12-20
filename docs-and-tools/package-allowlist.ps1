@@ -27,7 +27,7 @@
     Copied 2026-11-29 to methodica-science-materials-uses-01 from temp-volume-01; changes: no applets/
     (a component folder ships index.html, script.js and its own assets/ - img, video, audio), and
     translations/ (the XLF export and its reports) is excluded by name.
-    Copied 2026-12-03 to methodica-science-materials-climate-01 from materials-uses-01, unchanged.
+    Copied 2026-12-03 to methodica-ar-science-materials-climate-01 from materials-uses-01, unchanged.
     It ships metadata/, unit-js/, unit-css/styles.css and unit-assets/ (fonts, the shared clips, the
     narration and hint glyphs). CLAUDE.md, .deckignore and the repo-only root index.html never ship.
 #>
@@ -61,7 +61,7 @@ $UnitDirs = @{
 # Inside a component folder: these files, plus everything under assets/.
 $ComponentFiles = @('index.html', 'script.js')
 $ComponentDirs  = @('assets')
-$ComponentGlob  = 'methodica-science-*-[0-9][0-9]'
+$ComponentGlob  = 'methodica-ar-science-*-[0-9][0-9]'
 
 # ── Hygiene: if any of these turn up INSIDE a package, it is unsafe to upload ──
 $SecretPatterns = @('*key*', '*.ps1', '*.log', '*.py', '*.pptx', 'index_dev.html', 'README.md', 'CLAUDE.md', '.deckignore', '.git*', '_*')
