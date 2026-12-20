@@ -17,6 +17,7 @@
 | `harness.js` | Shared jsdom boot through the REAL loader (materials-uses-01's). |
 | `drive.js` | The scripted learner (page handlers only: options, dropdowns, drags; the companion pick, narration end, carousel, flip cards, text boxes). A plain browser script: usable from a localhost console too. |
 | `kata-patterns.json` | The 24 Arabic `correctXapiResponsesPattern` (derived by Kata's rule 20.12.26, `docs-and-tools/METADATA-REVIEW.md`). Refresh after a metadata re-send (`retrieve-metadata.ps1 -KeepRaw`). |
+| `kata-probe.mjs` | The live Kata round player (the Hebrew twin's copy of `Tools/kata-rounds/live-round.mjs` + `@open`, `# net slow4g`, `# expect none`). Round files and results live outside the repo: `../../kata-rounds/<date>/` (`make-rounds.js`); 20.12.26: 21/21 PASS. |
 | `xapi-720-l.js`, `xapi-720-k.js` | Local stand-ins for the CDN library (sessionStorage). Browser: `?slxapi=1&registration=X&xapiLib=../_test/xapi-720-l.js` on localhost. |
 
 ## Running
