@@ -2736,7 +2736,7 @@
       </trans-unit>
       <trans-unit id="01-00-99-066">
         <source>כריית קובלט וייצור רכיבים קשורים ישירות לייצור&lt;br&gt;הטלפון ולכן למחיר סביבתי גדול יותר.</source>
-        <target>تعدين الكوبالت (استخراج المعادن) وإنتاج المكوّنات يرتبطان مباشرة بإنتاج الهاتف، ولهما تكلفة بيئية أكبر.</target>
+        <target>تعدين الكوبالت (استخراج المعادن) وإنتاج المكوّنات يرتبطان مباشرة بإنتاج الهاتف، ولهما ثمن بيئي أكبر.</target>
         <note from="screen-id">01-00-99</note>
         <note from="element-role">body-text</note>
         <note from="source-location">unit-js/questions.js:115</note>
@@ -4755,7 +4755,7 @@
       </trans-unit>
       <trans-unit id="01-04-28-006">
         <source>כתבו מהו המחיר הסביבתי האפשרי שלו. למשל: פסולת, זיהום, שימוש במשאבי טבע ושימוש באנרגיה.</source>
-        <target>اكتبوا ما هي تكلفته البيئية المحتملة. مثلًا: النفايات، التلوث، استخدام الموارد الطبيعية واستخدام الطاقة.</target>
+        <target>اكتبوا ما هو ثمنه البيئي المحتمل. مثلًا: النفايات، التلوث، استخدام الموارد الطبيعية واستخدام الطاقة.</target>
         <note from="screen-id">01-04-28</note>
         <note from="element-role">body-text</note>
         <note from="source-location">methodica-science-materials-climate-01-04/index.html:70</note>
