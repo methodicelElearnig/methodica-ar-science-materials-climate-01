@@ -20,8 +20,8 @@
   ],
   "skills": [],
   "estimatedTimeInMinutes": 14,
-  "createdAt": "2026-12-01T00:00:00.000Z",
-  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "createdAt": "2026-12-15T07:29:56.000Z",
+  "updatedAt": "2026-12-15T07:29:56.000Z",
   "subContent": [
     {
       "id": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-001/",
@@ -33,7 +33,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-001/q1",
           "questionType": "choice",
-          "questionText": "أمامكم وصف قصير: شركة النفط تبيع النفط لمصافي التكرير؛ ومنتجو البلاستيك يبيعون مواد خام للمصانع؛ ويشتري المستخدمون أغطية للهواتف لحماية الجهاز المحمول. اختاروا جميع الخيارات التي تصف فائدة للإنسان.",
+          "questionText": "أمامكم وصف قصير: اختاروا جميع الخيارات التي تصف فائدة للإنسان. شركة النفط تبيع النفط لمصافي التكرير مُنتجو البلاستيك يبيعون المواد الخام للمصانع يشتري المستخدمون أغطية للهاتف لحماية الجهاز المحمول",
           "answers": [
             "شركة نفط تربح من بيع النفط",
             "يمكن أن يتحول البلاستيك إلى نفايات في نهاية الاستخدام",
@@ -104,7 +104,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-003/q1",
           "questionType": "choice",
-          "questionText": "أمامكم مخطط انسيابي جزئي لمسار حياة الهاتف: ؟ ← إنتاج المكوّنات ← استخدام الهاتف ← النفايات الإلكترونية ← إعادة التدوير. أيّ مرحلة هي الأنسب للمكان الناقص؟",
+          "questionText": "أمامكم مخطط انسيابي جزئي لمسار حياة الهاتف ؟ ← إنتاج المكوّنات ← استخدام الهاتف ← النفايات الإلكترونية ← إعادة التدوير أيّ مرحلة هي الأنسب للمكان الناقص؟",
           "answers": [
             "طلب هاتف عبر موقع إنترنت",
             "استخراج المواد الخام",
@@ -167,7 +167,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-005/q1",
           "questionType": "matching",
-          "questionText": "البند أ. أمامكم رسم بياني يصف كمية النفايات الإلكترونية في العالم في سنوات مختلفة (2010، 2016، 2022). جرّوا البطاقات إلى المكان المناسب أسفل كل عمود.",
+          "questionText": "البند أ. أمامكم رسم بياني يصف كمية النفايات الإلكترونية في العالم في سنوات مختلفة. جرّوا البطاقات إلى المكان المناسب أسفل كل عمود.",
           "answers": {
             "source": [
               "62 مليون طن",
@@ -198,7 +198,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-005/q2",
           "questionType": "choice",
-          "questionText": "البند ب. (رسم النفايات الإلكترونية في العالم البياني: 2010 - 34 مليون طن، 2016 - 42 مليون طن، 2022 - 62 مليون طن.) أيّ ادعاء يدعمه الرسم البياني على أفضل وجه؟",
+          "questionText": "البند ب. أيّ ادعاء يدعمه الرسم البياني بأفضل صورة؟",
           "answers": [
             "ازدياد النفايات يشير إلى استخدام أكثر كفاءة للمواد",
             "ارتفاع كمية النفايات يدل على أن الأثر البيئي صغير",
@@ -220,7 +220,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-03/methodica-science-materials-climate-01-03-006/q1",
           "questionType": "matching",
-          "questionText": "دار نقاش في جلسة المجلس حول استخدام الدفاتر الورقية: ادّعى ناشطو البيئة أن للدفاتر ثمنًا بيئيًا، وادّعى التربويون والاقتصاديون أن لها فائدة للإنسان. أكملوا كلام المتحدثين بمساعدة بنك الكلمات: الورق يساعدنا ___ لكن إنتاجه قد يؤدي إلى ___ وإلى استهلاك كبير من ___.",
+          "questionText": "دار نقاش في جلسة المجلس حول استخدام الدفاتر الورقية: ادّعى ناشطو البيئة أن للدفاتر ثمنًا بيئيًا، وادّعى التربويون والاقتصاديون أن لها فائدة للإنسان. أكملوا كلام المتحدثين بمساعدة بنك الكلمات. الورق يساعدنا ___ لكن إنتاجه قد يؤدي إلى ___ وإلى استهلاك كبير من ___.",
           "answers": {
             "source": [
               "القائمة 1",

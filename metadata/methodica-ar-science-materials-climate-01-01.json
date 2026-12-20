@@ -1,6 +1,6 @@
 {
   "id": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-01/",
-  "title": "هيا نتعلّم شيئًا جديدًا",
+  "title": "تعالوا نتعلم شيئًا جديدًا",
   "learningUnitId": "methodica-science-materials-climate-01",
   "componentPurpose": "instruction",
   "isAssessment": false,
@@ -18,8 +18,8 @@
   ],
   "skills": [],
   "estimatedTimeInMinutes": 8,
-  "createdAt": "2026-12-01T00:00:00.000Z",
-  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "createdAt": "2026-12-15T07:29:56.000Z",
+  "updatedAt": "2026-12-15T07:29:56.000Z",
   "subContent": [
     {
       "id": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-01/methodica-science-materials-climate-01-01-001/",
@@ -99,7 +99,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-01/methodica-science-materials-climate-01-01-004/q1",
           "questionType": "choice",
-          "questionText": "تأمّلوا البيانات من عام 2024 (الهواتف الذكية: بيع نحو 1.24 مليار في عام 2024؛ أغطية الهواتف: نحو مليار). أيّ استنتاج تدعمه البيانات في الجدول؟",
+          "questionText": "تأمّلوا البيانات من عام 2024 منتج | الكمية المباعة في عام 2024 ؛ الهواتف الذكية | حوالي 1.24 مليار ؛ أغطية الهاتف | حوالي 1 مليار ؛ أيّ استنتاج تدعمه البيانات في الجدول؟",
           "answers": [
             "يُباع عدد أكبر من الأغطية مقارنةً بالهواتف",
             "معظم الناس لديهم هواتف",
@@ -122,7 +122,7 @@
         {
           "questionId": "https://lomdot.education.gov.il/metodica/720active/science/materials-climate/01/methodica-science-materials-climate-01-01/methodica-science-materials-climate-01-01-005/q1",
           "questionType": "choice",
-          "questionText": "احسبوا بالتقريب: كم هاتفًا يُباع في العالم في المتوسط كل يوم؟ (حسب الجدول: الهواتف الذكية، بيع نحو 1.24 مليار في عام 2024)",
+          "questionText": "احسبوا بالتقريب كم هاتفًا يُباع في العالم في المتوسط كل يوم؟ منتج | الكمية المباعة في عام 2024 ؛ الهواتف الذكية | حوالي 1.24 مليار ؛ أغطية الهاتف | حوالي 1 مليار",
           "answers": [
             "حوالي 3 ملايين",
             "حوالي 30 ألفًا",
