@@ -111,7 +111,7 @@
     if (n === 17) document.querySelectorAll('#s17 .frc-card').forEach(function (c) { if (!mcFlipState.flipped[Number(c.dataset.index)]) mcFlip(c); });
     if (n === 29) document.querySelectorAll('#s29 .mc-vi-input').forEach(function (inp, i) {
       if (inp.value) return;
-      inp.value = i ? 'מדף לספרים' : 'בקבוק פלסטיק';
+      inp.value = i ? 'رف للكتب' : 'قنينة بلاستيكية';
       inp.dispatchEvent(new Event('input', { bubbles: true }));
     });
     if (Q(n) && sec(n)) D.solve(n, planOf(plans, opts, n));
