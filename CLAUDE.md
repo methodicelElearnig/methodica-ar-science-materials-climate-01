@@ -1,17 +1,75 @@
-# Unit: methodica-science-materials-climate-01
+# Unit: methodica-ar-science-materials-climate-01 (Arabic twin)
 
-720 SCIENCE unit, יעד 22 "תועלת, מחיר סביבתי, שינוי אקלים ותרשים זרימה". Hebrew RTL, client `-main` shape: seven
-component folders `methodica-science-materials-climate-01-01…07` + shared `unit-js/`, `unit-css/`, `unit-assets/`,
-and `metadata/` (unit + one JSON per component). Screens are numbered globally (0-45, `TOTAL_SCREENS = 46`); each
-component's `script.js` `PART_CONFIG` bounds its range. Everything stays in this one folder; popup renders never go
-in it (scratch only).
+**Before any change, read `../../KNOWN-ISSUES.md` (the unit folder, outside git) and remind Vadim of it.**
+
+The Arabic twin of `methodica-science-materials-climate-01` (Hebrew repo
+`methodicelElearnig/methodica-science-materials-climate-01`), 720 science, יעד 22 "תועלת, מחיר סביבתי, שינוי אקלים
+ותרשים זרימה" / "المواد: الفائدة والثمن البيئي". Same engine, screens, flow, gates, hints, scoring, reporting and
+resume: **functionality is the Hebrew unit's; only learner-visible text (and the Arabic narration / charts) differs.**
+Comments and docs stay Hebrew/English. Arabic RTL (`<html lang="ar" dir="rtl">`), client `-main` shape: seven
+component folders `methodica-ar-science-materials-climate-01-01…07` + shared `unit-js/`, `unit-css/`,
+`unit-assets/`, and `metadata/` (unit + one JSON per component). Screens are numbered globally (0-45,
+`TOTAL_SCREENS = 46`); each component's `script.js` `PART_CONFIG` bounds its range.
+
+## Twin status
+
+- **Level with Hebrew `ab224ba` (03.12.26, = the Hebrew head and its live package on 20.12.26).** The Arabic build
+  (`0e31dfb` 03.12, XLIFF `methodica-science-materials-climate-01_target-01_he-ar.xlf` applied, repainted charts;
+  `c67f5ef` Arabic narration re-timed; `f7e2b47` / `2ffe528` / `cd2ba1a` reviewer notes and terms, 14-15.12) was made
+  from the Hebrew tree after reporting and resume (≈ `ac9756f`), and the Hebrew commits after it are records only
+  (`dcb3f52` LIVE-VERIFICATION + `_test/kata-probe.mjs`, `9653b00` CLAUDE.md), so no Hebrew code had to be ported.
+  On 20.12.26 it got the twin layer (branch `vadimr/feat/parity-with-he-2026-12`): Arabic identity, the 15.12 Arabic
+  metadata with Kata's patterns, Hebrew literals as `\u` escapes, `_test/verify-arabic.js`, this file.
+- **Porting a Hebrew change from now on:** `git -C <he> format-patch -1 <sha> --stdout -- . ':!metadata'` →
+  rename `methodica-science-materials-climate-01` → `methodica-ar-science-materials-climate-01` in the patch paths →
+  `git apply -C1 --reject`; redo rejected hunks by hand keeping the Arabic text (after a reduced-context apply read
+  every hunk back: guide §9, the climate-02 `onQuizCommitted` trap); port the matching `_test` change; bump `?v=`
+  in all seven pages and on `XAPI_METADATA_FILE` (one value); metadata changes go into the Arabic files by hand
+  (Kata is the source of truth); commit as "… - port of methodica-science-materials-climate-01 <sha>". Then
+  `node _test/verify-arabic.js`.
+
+## Identity (differs from Hebrew on purpose)
+
+| | Hebrew | Arabic (this repo) |
+|---|---|---|
+| component folders / slugs | `methodica-science-materials-climate-01-0N` | `methodica-ar-science-materials-climate-01-0N` |
+| `XAPI_ID_PREFIX` | `…/metodica/720active/science/materials-climate/01/` | `…/metodica/720/ar/science/materials-climate/01/` |
+| `XAPI_UNIT_ID` | `methodica-science-materials-climate-01` | `methodica-ar-science-materials-climate-01` |
+| storage keys | `matclimate01_selectedCharacter`, `lomda_nav_edges::methodica-science-…`, `methodica_science_materials_climate_01_c0N_result` | `ar_matclimate01_selectedCharacter`, `lomda_nav_edges::methodica-ar-science-…`, `methodica_ar_science_materials_climate_01_c0N_result` |
+| content served from | `…/720/science/materials-climate/01/` | `…/720/ar/science/materials-climate/01/` |
+| `XAPI_METADATA_FILE` | no `?v=` | `?v=` like every code reference (guide §9: CloudFront keeps a copy per encoding) |
+| Kata | its own unit (published 03.12) | **no unit of its own**: 7 components inside the Hebrew unit (`send-metadata.ps1` parent-unit mode); read through the Hebrew key (`retrieve-metadata.ps1 -UnitKey methodica-science-materials-climate-01`; a `methodica-ar-…` key is a 404) |
+
+The xAPI library stays `…/720active/common/xapi-720-l.js` (shared by all of 720).
+
+- **Arabic components stay `draft`** until MOE approves the Arabic version in writing. `send-metadata.ps1 -Publish` throws.
+- **No Arab sectors from us** (MOE, 25.11): MOE adds them after approving. The unit's `ar` title is a separate,
+  owner-approved title-only PATCH (the Hebrew sender sends `{ he }` only, `$UnitTitleAr = $null`).
+- Metadata: the 15.12 Arabic files (Vadim 20.12), re-ided and given Kata's patterns by rule on 20.12.26;
+  `informationToBot` stays Hebrew. Review: `docs-and-tools/METADATA-REVIEW.md`.
+- `docs-and-tools/*.md` records (KATA-REGISTRATION, REPORTING-RESUME, CATALOGUE-MAP, OPTIMIZATION-*) are the Hebrew
+  unit's of 03.12, kept as they came: their ids, dates and counts are the Hebrew ones.
+
+## Arabic conventions in this unit
+
+- **No Hebrew character outside comments in shipped code** (`_test/verify-arabic.js`,
+  `Tools/kata-rounds/scan-hebrew-in-arabic.py`). The only Hebrew that code needs is written as `\u` escapes: the
+  issue form's problem-type labels (`unit-js/report-modal.js` `REPORT_TYPE_HE`: the shared form gets the Hebrew
+  label, the learner sees the Arabic option), the `שימו לב` hint regex and the apostrophe class in `_xapiNorm`.
+- `_xapiNorm` strips invisible bidi characters (`_XAPI_BIDI`, guide §6.3c rule 5).
+- Free text keeps Arabic letters (`quizInputChange` allowText strip includes `\u0600-\u06FF`).
+- Font Calibri (Carlito, Arial) instead of Assistant; the Arabic build's layout rules sit at the end of
+  `unit-css/styles.css` ("Arabic build"): wider check button, wrapping tokens, flip-card backs, S13, S43.
+- Arabic media under the Hebrew names: narration `narration-s1…s3`, `narration-s4-1…5` (sped ×1.15, `data-t`
+  re-timed), charts `graph-consensus.jpg`, `study-1.png`, `waste-graph*.svg`, `graph-1.png`, `bottle-graphs-deck.jpg`,
+  `pb-graph-1…3.jpg`, `unit-assets/img/graph-ai-summary.png`. The other pictures are the Hebrew ones and carry no text.
 
 ## Facts
 
-- **Deck (01.12.26):** "יעד 22_להפקה_ 291126", **60 slides**. Peak A = slides 48-54 -> screens 34-40 (36 = part א,
+- **Hebrew deck (01.12.26):** "יעד 22_להפקה_ 291126", **60 slides**. Peak A = slides 48-54 -> screens 34-40 (36 = part א,
   37 = graphs: swapped), peak B = slides 56-60 -> screens 41-45. The deck, its PDF export, `docs/forensics/`,
   `KICKOFF.md`, `producer-assets/`, `tools/*.py` and `index_dev.html` were removed from the tree by the producer;
-  they exist **only in git history** (before `1fd0512`).
+  they exist only in the Hebrew repo's history (before `1fd0512`).
 - **Components and screens:** 01 = 0-8 (learn), 02 = 9-17 (practice), 03 = 18-26 (practice 2), 04 = 27-29 (class
   task), 05 = 30-33 (challenge), 06 = 34-40 (peak A), 07 = 41-45 (peak B).
 - **Engine:** the generator engine (`engine.js` / `quiz-engine.js` / `questions.js` / `unit.js`), character-materials-02's
@@ -20,7 +78,7 @@ in it (scratch only).
   engine from this unit, so it is the closest sibling.
 - **SCIENCE theme** (`data-subject-theme="science"`).
 - **Companions:** tall YELLOW `character-yellow` (LEFT on screen 0) + PURPLE `character-purple` (RIGHT); storage key
-  `matclimate01_selectedCharacter`. Every transition slot plays a clip per monster (`CHARACTER_ASSETS`, unit.js);
+  `ar_matclimate01_selectedCharacter`. Every transition slot plays a clip per monster (`CHARACTER_ASSETS`, unit.js);
   `mcSwapMedia` swaps img<->video and carries the img's slot height. Screen 0 plays yellow-popcorn / purple-selection.
   Peak launches = the climbing clips.
 - **Narration:** comic panels (S1-S3) play one joined track each (`assets/audio/narration-sN.mp3`); the audio clock
@@ -56,8 +114,7 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 | 06 | 001 | 34-40 | q1 S36: single -> choice; q2 S39: dropdown -> matching; q3 S40: dnd -> sequencing |
 | 07 | 001 | 41-45 | q1 S43: single -> choice; q2 S44: dropdown -> matching; q3 S45: dropdown -> performance |
 
-- **Thresholds promised on screen:** 02 "4 שאלות לפחות" (of 5), 03 "3 שאלות לפחות כדי להתקדם", 06 and 07
-  "להצליח ב-2 לפחות" (of 3). 01, 04 and 05 promise none.
+- **Thresholds promised on screen** (Arabic "على الأقل"): 02 4 of 5, 03 3 to go on, 06 and 07 2 of 3. 01, 04 and 05 promise none.
 - **Gates that hold המשך without a question:** narration end (S1-S3), last carousel card (S4), all three flip cards
   (S17), both text boxes filled (S29).
 - Every question has `maxAttempts: 2`. No learning-path choice, no true/false, no guided items, no video.
@@ -67,7 +124,7 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Line endings are LF (`.gitattributes`). Build packages from a fresh checkout.
 - `metadata/` in the repo must equal Kata. Kata is the source of truth once the unit is registered: sync Kata -> repo,
   never the other way as a side effect of a code change.
-- One `?v=` value on every code reference, the same in all seven pages (now `2026120303`), bumped with any code change.
+- One `?v=` value on every code reference, the same in all seven pages (now `2026122001ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
 - Reporting and resume follow `Documentation/reporting-and-resume/` (the guide and the 03.11 hardening document).
 
 ## Platform layer (reporting and resume)
@@ -84,10 +141,10 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Each component's last forward click reports `completed` and navigates nowhere; 03 can end on S22 (`XAPI_STOP`).
   `?dev=1` without `?registration` keeps the walk across components.
 - Records: `docs-and-tools/REPORTING-RESUME.md`, `CATALOGUE-MAP.md`, `KATA-REGISTRATION.md`, `OPTIMIZATION-REPORT.md`.
-- Kata: 7 **draft** components (03.12). Every Kata write and every CDN upload only on the owner's word. Key:
+- Kata: 7 **draft** Arabic components inside the Hebrew unit. Every Kata write and every CDN upload only on the owner's word. Key:
   `2026/Tools/full-kata-link/kata-api-key.txt` via `$env:KATA_API_KEY`, never printed.
 
 ## Toolchain
 
-Serve the unit root on **8800**. Headless Chrome may stall the audio clock - test the narration with a simulated
+Serve the unit root on **8801** (`materials-climate-01-ar` in `2026/.claude/launch.json`; the Hebrew twin uses 8800). Headless Chrome may stall the audio clock - test the narration with a simulated
 clock.
