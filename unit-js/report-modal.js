@@ -85,7 +85,8 @@ function submitReport() {
   body.append('entry.1555704258', where.item);
   body.append('entry.1671046914', where.page);
   /* Arabic build: the shared form's choices are Hebrew, so the type is sent by value, not by the shown text */
-  var REPORT_TYPE_HE = { technical: 'תקלה טכנית או שמשהו לא עובד', unclear: 'משהו לא ברור לי', other: 'אחר' };
+  /* the form's Hebrew choice labels, written as \u escapes: no Hebrew characters in the Arabic package */
+  var REPORT_TYPE_HE = { technical: '\u05EA\u05E7\u05DC\u05D4 \u05D8\u05DB\u05E0\u05D9\u05EA \u05D0\u05D5 \u05E9\u05DE\u05E9\u05D4\u05D5 \u05DC\u05D0 \u05E2\u05D5\u05D1\u05D3', unclear: '\u05DE\u05E9\u05D4\u05D5 \u05DC\u05D0 \u05D1\u05E8\u05D5\u05E8 \u05DC\u05D9', other: '\u05D0\u05D7\u05E8' };
   body.append('entry.1179822443', REPORT_TYPE_HE[typeSel.value] || typeSel.options[typeSel.selectedIndex].text);
   body.append('entry.806447525', textVal);
   fetch(REPORT_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: body })

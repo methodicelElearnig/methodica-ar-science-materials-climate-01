@@ -1,4 +1,4 @@
-/* ═══════════════════ negative tests — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ negative tests — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. Each mutation breaks ONE thing in the real source; the suite named beside it must then
    FAIL (exit code not 0). A suite that still passes is reported here as a hole. Every file is restored,
    also when a run throws. Do not run it with uncommitted work in the mutated files open in an editor.
@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const BASE = path.join(__dirname, '..');
-const U = 'methodica-science-materials-climate-01';
+const U = 'methodica-ar-science-materials-climate-01';
 const FILTER = process.argv[2] || '';
 
 /* [name, file, find (string, once), replace, suite, suite argument] */
@@ -25,8 +25,8 @@ const M = [
   ['a question mapped to another item', U + '-01/script.js', "7: ['004', 'q1']", "7: ['005', 'q1']", 'verify-metadata.js'],
   ['a screen moved to another item', U + '-06/script.js', "35: ['001', 2]", "35: ['002', 2]", 'verify-metadata.js'],
   ['two options swapped in questions.js', 'unit-js/questions.js', null, null, 'verify-metadata.js'],
-  ['a catalogue key changed', 'metadata/' + U + '-05.json', '"target": "בקשת מקורות מבינה מלאכותית"\n            },\n            {\n              "source": "תפריט 2"', '"target": "בדיקת עקביות בתשובות הבינה המלאכותית בלבד"\n            },\n            {\n              "source": "תפריט 2"', 'verify-metadata.js'],
-  ['a Kata pattern changed', '_test/kata-patterns.json', '"01-005/q1": "כ-3 מיליון"', '"01-005/q1": "כ-3 מיליון "', 'verify-report.js', '01'],
+  ['a catalogue key changed', 'metadata/' + U + '-05.json', '"target": "طلب مصادر من الذكاء الاصطناعي"\n            },\n            {\n              "source": "القائمة 2"', '"target": "فحص اتساق إجابات الذكاء الاصطناعي فقط"\n            },\n            {\n              "source": "القائمة 2"', 'verify-metadata.js'],
+  ['a Kata pattern changed', '_test/kata-patterns.json', '"01-005/q1": "حوالي 3 ملايين"', '"01-005/q1": "حوالي 3 ملايين "', 'verify-report.js', '01'],
   ['05 has no 60 % rule', U + '-05/script.js', 'var XAPI_PART_PASS = 0.6;', 'var XAPI_PART_PASS = 0.3;', 'verify-report.js', '05'],
   ['the component end does not shut its button', 'unit-js/70-platform.js', "try { xapiEndComponent(res, lastScreenButton()); }", "try { xapiEndComponent(res, null); }", 'verify-report.js', '04'],
   ['resume switched off', 'unit-js/10-identity.js', 'var RESUME_ENABLED = true;', 'var RESUME_ENABLED = false;', 'resume-flow.js'],

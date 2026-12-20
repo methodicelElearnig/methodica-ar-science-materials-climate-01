@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-science-materials-climate-01 - unit behaviour (יעד 22: תועלת, מחיר סביבתי,
+   methodica-ar-science-materials-climate-01 - unit behaviour (יעד 22: תועלת, מחיר סביבתי,
    שינוי אקלים ותרשים זרימה - SCIENCE). Started 08.11.26 from character-materials-02's shared
    layer (liquid-uses lineage: the 25.10/04.11 QA defaults) + read-visual-rep-02's character
    choice and carousel (QA'd 05.11). Screens are numbered ONCE across all seven components;
@@ -15,7 +15,7 @@ const TOTAL_SCREENS = 46;   /* NEW DECK 29.11.26: peak B is 5 screens (41-45), w
    Poses the notes ask for and the drop lacks walk POSE_FALLBACK to `standing`. */
 const CHARACTER_IDS = ['character-yellow', 'character-purple'];
 const DEFAULT_CHARACTER = 'character-yellow';
-const CHARACTER_STORAGE_KEY = 'matclimate01_selectedCharacter';
+const CHARACTER_STORAGE_KEY = 'ar_matclimate01_selectedCharacter';
 
 const CHARACTER_ASSETS = {
   'character-yellow': { standing: '../unit-assets/img/character-yellow.png', pencil: '../unit-assets/img/character-yellow-pencil.png',   /* pencil = deck 29's own drawing, cut off its white ground */

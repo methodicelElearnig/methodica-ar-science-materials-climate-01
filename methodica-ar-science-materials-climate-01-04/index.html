@@ -12,8 +12,8 @@
 <link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapiwrapper.min.js">
 <link rel="preload" as="script" fetchpriority="high" href="https://lomdot.education.gov.il/metodica/720active/common/xapi-720-l.js">
 <link rel="preconnect" href="https://kata.cet.ac.il">
-<link rel="stylesheet" href="../unit-assets/fonts/fonts.css?v=2026120303ar">
-  <link rel="stylesheet" href="../unit-css/styles.css?v=2026120303ar">
+<link rel="stylesheet" href="../unit-assets/fonts/fonts.css?v=2026122001ar">
+  <link rel="stylesheet" href="../unit-css/styles.css?v=2026122001ar">
 </head>
 <body data-subject-theme="science">
 <!-- Boot cover (Documentation/reporting-and-resume §8.11). A SIBLING of #stage, not inside the
@@ -66,39 +66,86 @@
         <span class="flag-btn-label">هل وجدتم مشكلة؟</span>
       </button>
 
-  <!-- SCREENS - רכיב 7 · שאלת הערכה (שאלת שיא ב) · שקופיות 57-63 · מסכים 41-47 (KICKOFF.md).
-       A peak question: no stepper anywhere in the component. The unit's last component. -->
+  <!-- SCREENS - רכיב 4 · פעילות בכיתה · שקופיות 39-42 · מסכים 27-29 (KICKOFF.md) -->
 
-  <!-- ══ S41 - deck slide 57 · SectionIntroScreen-ShortText (peak-question launch) - identical to deck 49 / S34.
-       Climbing GIF not supplied - the standing pose (OPEN-QUESTIONS-comp07). ══ -->
-  <section class="screen" data-screen="41" id="s41">
-    <div class="transition-content ts-content p3-top mc-launch mc-launch--peak">
-      <p class="mc-ts-kicker mc-ts-kicker--regular">أحسنتم!<br>إذا لم تنجحوا في الإجابة بشكل صحيح عن بعض الأسئلة،<br>فمن المهم أن تفهموا ما لا يزال غير واضح.</p>
-      <h1 class="ts-title">الآن يأتي سؤال التحدّي</h1>
-      <p class="ts-lead">فيه 3 بنود. عليكم أن تنجحوا في 2 منها على الأقل.</p>
+  <!-- ══ S27 - deck slide 39 · SectionIntroScreen-ShortText (class-activity launch). The notes' bubble
+       (not drawn) beside the companion, as on S23; the GIF is not supplied - the standing pose
+       (OPEN-QUESTIONS-comp04 #1). Transition button = שנתחיל? (standing 10.11; the deck draws המשך). ══ -->
+  <section class="screen" data-screen="27" id="s27">
+    <div class="transition-content ts-content p3-top mc-launch mc-launch--2">
+      <p class="mc-ts-kicker mc-ts-kicker--regular">أكملتم التدريب. أحسنتم!</p>
+      <h1 class="ts-title">وقت رائع للتعلم بطريقة مختلفة أيضًا</h1>
+      <p class="ts-lead">لأن التعلم يحدث بأشكال مختلفة.</p>
     </div>
-    <div class="character-widget p3-char p3-char-centre mc-launch-char">
-      <img data-char-pose="climbing" src="" alt="الشخصية المرافقة" data-no-zoom>
+    <div class="character-widget mc-dy-char mc-launch2-char" data-no-zoom>
+      <img data-char-pose="classtask" src="" alt="الشخصية المرافقة" data-no-zoom>
+      <div class="speech-bubble side-bubble side-bubble--right mc-dy-bubble mc-bubble-left">سننفّذ المهمة التالية دون حاسوب<br>داخل الصف أو في أرجاء المدرسة!</div>
     </div>
     <button class="btn-continue" onclick="advanceScreen()">هل نبدأ؟</button>
-    <button class="btn-back" onclick="goTo(40)">رجوع</button>
+    <button class="btn-back" onclick="goTo(26)">رجوع</button>
   </section>
 
-  <!-- ══ S42 - NEW DECK 29.11.26 slide 57 · FullImageWithTextOverlay - A: the deck's new picture (lunch box, bags, foil
-       and the sandwich) and the new three-line text. The old graphs screen (43) and bridge (45) are gone: peak B is
-       41 launch, 42 story, 43 / 44 / 45 = parts א / ב / ג. ══ -->
-  <section class="screen mc-story" data-screen="42" id="s42">
-    <div class="fio-stage"><img loading="lazy" class="fio-img" src="assets/img/packaging-story.jpg" alt="علبة طعام خضراء، أكياس بلاستيك، لفّة رقائق ألومينيوم وشطيرة على لوح تقطيع" data-no-zoom></div>
-    <div class="fio-card mc-story-card">
-      <p>يحاول الفريق الميداني أن يختار الطريقة الأفضل لتغليف شطيرة بأقل ضرر بيئي ممكن.</p>
-      <p>نفحص ثلاثة خيارات: كيس بلاستيك للاستعمال مرة واحدة، رقائق الألومينيوم (التي تُعرف باسم «ورق الألومينيوم») وعلبة طعام متعددة الاستعمال.</p>
-      <p>نقارن انبعاثات غازات الاحتباس الحراري المنسوبة إلى إنتاج العبوات، وعدد مرات استخدامها.</p>
+  <!-- ══ S28 - deck slides 40+41 · TextWithCallout, ONE scroll run (the deck draws the bar with the thumb
+       at the top on 40 and at the bottom on 41): the task copy, then the example table (drawn from shapes
+       in the deck - here the unit's car-table skin) with the producer photo in column 4. ══ -->
+  <section class="screen mc-scroll-screen mc-ct" data-screen="28" id="s28">
+    <div class="mc-scroll">
+      <div class="mc-scroll-inner">
+        <h1 class="mc-ct-title">مهمة خارج الحاسوب</h1>
+        <div class="mc-ct-copy">
+          <p>كانجي قلق من وضع البيئة، لذلك يريد أن يزيد الفائدة التي نحصل عليها من المواد، وأن يقلّل ثمنها البيئي.</p>
+          <p class="mc-ct-sub"><strong>مهمّتكم:</strong></p>
+          <ol class="mc-ct-list">
+            <li>اختاروا غرضًا أو مادة موجودة في الصف.</li>
+            <li>اكتبوا ما هي فائدته: لماذا نستخدمه؟ بماذا يساعد؟</li>
+            <li>اكتبوا ما هو ثمنه البيئي المحتمل. مثلًا: النفايات، التلوث، استخدام الموارد الطبيعية واستخدام الطاقة.</li>
+            <li>فكّروا في استخدام جديد أو أكثر فائدة للغرض أو للمادة.</li>
+            <li>اذكروا كيف يمكن للاستخدام الجديد الذي وجدتموه أن يوفّر إنتاج منتج جديد أو أن يقلّل الإضرار بالبيئة.</li>
+            <li>اكتبوا أفكاركم في الدفتر.</li>
+          </ol>
+        </div>
+        <div class="mc-ct-example">
+          <p class="mc-ct-lead">إليكم مثال لجدول يمكنكم إعداده في الدفتر</p>
+          <table class="car-table mc-ct-table">
+            <thead><tr><th>غرض أو مادة</th><th>الفائدة العادية</th><th>الثمن البيئي<br>المحتمل</th><th>استخدام جديد</th><th>توفير في إنتاج<br>منتج جديد</th></tr></thead>
+            <tbody><tr>
+              <td>بلاستيك</td>
+              <td>عبوة للاستعمال مرة واحدة</td>
+              <td>النفايات والتلوث</td>
+              <td class="mc-ct-photo-cell">طرق بلاستيكية في هولندا، النفايات<br>البلاستيكية تتحوّل إلى بنية تحتية للطرق
+                <img loading="lazy" class="mc-ct-photo" src="assets/img/plastic-road.jpg" alt="من جهة أكوام نفايات بلاستيكية، ومن جهة أخرى طريق نظيف ومنظر مدينة" data-zoom></td>
+              <td>يمكن أن يوفّر استخدام مواد<br>بناء جديدة</td>
+            </tr></tbody>
+          </table>
+        </div>
+      </div>
     </div>
     <button class="btn-continue" onclick="advanceScreen()">متابعة</button>
-    <button class="btn-back" onclick="goTo(41)">رجوع</button>
+    <button class="btn-back" onclick="goTo(27)">رجوع</button>
   </section>
 
-<!-- Screens 43, 44, 45 (new deck 58, 59, 60 - parts א, ב, ג) are generated by quiz-engine.js -->
+  <!-- ══ S29 - deck slide 42 · ValueInputQuestion, free text (no key, no feedback): two fields. Notes: the
+       companion (and its bubble) appear only after typing, then המשך opens - here once BOTH fields hold
+       text (OPEN-QUESTIONS-comp04 #4). The thinking-happily pose is not supplied - standing. ══ -->
+  <section class="screen mc-ct mc-ct-input" data-screen="29" id="s29">
+    <h1 class="mc-ct-title mc-ct-title--abs">مهمة خارج الحاسوب</h1>
+    <div class="mc-vi">
+      <div class="mc-vi-block">
+        <p class="mc-vi-q" id="s29-q1">الغرض أو المادة التي اخترتها</p>
+        <div class="mc-vi-row"><strong>اكتبوا هنا:</strong><input class="mc-vi-input" type="text" maxlength="40" autocomplete="off" aria-labelledby="s29-q1" oninput="mcViInput()"></div>
+      </div>
+      <div class="mc-vi-block">
+        <p class="mc-vi-q" id="s29-q2">الاستخدام الجديد الذي وجدته له</p>
+        <div class="mc-vi-row"><strong>اكتبوا هنا:</strong><input class="mc-vi-input" type="text" maxlength="40" autocomplete="off" aria-labelledby="s29-q2" oninput="mcViInput()"></div>
+      </div>
+    </div>
+    <div class="character-widget mc-dy-char mc-vi-char is-hidden" data-no-zoom>
+      <img data-char-pose="thinking" src="" alt="الشخصية المرافقة" data-no-zoom>
+      <div class="speech-bubble side-bubble side-bubble--right mc-dy-bubble mc-bubble-left">نفايات أقل،<br>فائدة أكثر!</div>
+    </div>
+    <button class="btn-continue" id="s29-continue" onclick="advanceScreen()" disabled>متابعة</button>
+    <button class="btn-back" onclick="goTo(28)">رجوع</button>
+  </section>
 
   <!-- Quiz hint overlay - shared, outside all .screen divs -->
   <div id="quiz-hint-overlay" class="hidden m-popup" role="dialog" aria-modal="true" aria-label="تلميح">
@@ -159,18 +206,18 @@
 </div>
 </div>
   
-  <script src="../unit-js/10-identity.js?v=2026120303ar"></script>
-  <script src="../unit-js/20-xapi.js?v=2026120303ar"></script>
-  <script src="../unit-js/40-resume.js?v=2026120303ar"></script>
-  <script src="../unit-js/50-loader.js?v=2026120303ar"></script>
-  <script src="script.js?v=2026120303ar"></script>
-  <script src="../unit-js/motion.js?v=2026120303ar"></script>
-  <script src="../unit-js/quiz-engine.js?v=2026120303ar"></script>
-  <script src="../unit-js/questions.js?v=2026120303ar"></script>
-  <script src="../unit-js/unit.js?v=2026120303ar"></script>
-  <script src="../unit-js/report-modal.js?v=2026120303ar"></script>
-  <script src="../unit-js/engine.js?v=2026120303ar"></script>
-  <script src="../unit-js/70-platform.js?v=2026120303ar"></script>
-  <script src="../unit-js/90-boot.js?v=2026120303ar"></script>
+  <script src="../unit-js/10-identity.js?v=2026122001ar"></script>
+  <script src="../unit-js/20-xapi.js?v=2026122001ar"></script>
+  <script src="../unit-js/40-resume.js?v=2026122001ar"></script>
+  <script src="../unit-js/50-loader.js?v=2026122001ar"></script>
+  <script src="script.js?v=2026122001ar"></script>
+  <script src="../unit-js/motion.js?v=2026122001ar"></script>
+  <script src="../unit-js/quiz-engine.js?v=2026122001ar"></script>
+  <script src="../unit-js/questions.js?v=2026122001ar"></script>
+  <script src="../unit-js/unit.js?v=2026122001ar"></script>
+  <script src="../unit-js/report-modal.js?v=2026122001ar"></script>
+  <script src="../unit-js/engine.js?v=2026122001ar"></script>
+  <script src="../unit-js/70-platform.js?v=2026122001ar"></script>
+  <script src="../unit-js/90-boot.js?v=2026122001ar"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* ═══════════════════ resume, across a reload — methodica-science-materials-climate-01 ═══════════════════
+/* ═══════════════════ resume, across a reload — methodica-ar-science-materials-climate-01 ═══════════════════
    NOT DEPLOYED. jsdom (harness.js) + the scripted learner (drive.js), the REAL loader, the stub library.
    A "reload" is a NEW page booted with the old page's sessionStorage (the stub keeps the state document
    and the statement log there) and localStorage - a fresh tab would lose a gate kept only in memory.
@@ -182,15 +182,15 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
   /* ── 04: the text boxes ── */
   t = '04';
   p = await open('04', 'RF-04');
-  p.exec('__drive.forward(); __drive.forward(); var i0 = document.querySelector("#s29 .mc-vi-input"); i0.value = "בקבוק"; i0.dispatchEvent(new Event("input", { bubbles: true }));');
+  p.exec('__drive.forward(); __drive.forward(); var i0 = document.querySelector("#s29 .mc-vi-input"); i0.value = "قنينة"; i0.dispatchEvent(new Event("input", { bubbles: true }));');
   p = await reload(p);
-  eq(t, 'one box typed: the text is back, the button still shut', [p.val('currentScreen'), p.json('[...document.querySelectorAll("#s29 .mc-vi-input")].map(function (i) { return i.value; })'), p.val('document.getElementById("s29-continue").disabled')], [29, ['בקבוק', ''], true]);
+  eq(t, 'one box typed: the text is back, the button still shut', [p.val('currentScreen'), p.json('[...document.querySelectorAll("#s29 .mc-vi-input")].map(function (i) { return i.value; })'), p.val('document.getElementById("s29-continue").disabled')], [29, ['قنينة', ''], true]);
   p.exec('__drive.screen();');
   eq(t, 'both boxes filled open it', p.val('document.getElementById("s29-continue").disabled'), false);
   p.exec('__drive.forward();');
   p = await reload(p);
   eq(t, 'after the end: both texts, the button shut', [p.json('[...document.querySelectorAll("#s29 .mc-vi-input")].map(function (i) { return i.value; })').every(v => v !== ''), p.val('document.getElementById("s29-continue").disabled')], [true, true]);
-  p.exec('var i1 = document.querySelectorAll("#s29 .mc-vi-input")[1]; i1.value = "עוד"; i1.dispatchEvent(new Event("input", { bubbles: true }));');
+  p.exec('var i1 = document.querySelectorAll("#s29 .mc-vi-input")[1]; i1.value = "أيضًا"; i1.dispatchEvent(new Event("input", { bubbles: true }));');
   eq(t, 'typing after the end keeps it shut', p.val('document.getElementById("s29-continue").disabled'), true);
   onlyInit(t, p);
   totals(t, p, 0, ['001']);
@@ -229,7 +229,7 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
   eq(t, 'failed: 1 of 3', p.stmts().slice(-1)[0].result, { success: false, score: { scaled: 1 / 3 } });
   p = await reload(p);
   eq(t, 'comes back on S45, done, the button shut', [p.val('currentScreen'), p.val('quizState[45].done'), p.val('document.getElementById("q45-check").disabled')], [45, true, true]);
-  eq(t, 'the verdict is in the document', p.state().results.methodica_science_materials_climate_01_c07_result, 'fail');
+  eq(t, 'the verdict is in the document', p.state().results.methodica_ar_science_materials_climate_01_c07_result, 'fail');
   onlyInit(t, p);
   totals(t, p, 3, ['001']);
   errs(t, p); p.close();
@@ -249,7 +249,7 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
 
   /* ── the companion in a later component ── */
   t = 'companion';
-  p = await open('02', 'RF-C', { local: { matclimate01_selectedCharacter: 'character-purple' } });
+  p = await open('02', 'RF-C', { local: { ar_matclimate01_selectedCharacter: 'character-purple' } });
   eq(t, '02 with only the mirror: the purple companion', p.val('window.lomdaState.selectedCharacter'), 'character-purple');
   p.exec('__drive.forward();');
   p = await reload(p);

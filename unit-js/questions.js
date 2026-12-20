@@ -1,6 +1,6 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-science-materials-climate-01 - question configs (יעד 22)
+   methodica-ar-science-materials-climate-01 - question configs (יעד 22)
    ONE array for the whole unit; each component builds only its own range (window.PART_CONFIG).
    Copy, keys and feedback come from docs/forensics/slides-*.md (read from the deck XML + render,
    never inferred). Popup line breaks = docs/forensics/popup-lines-all.md (PowerPoint render).
@@ -109,7 +109,7 @@ const S63_FB = `<p>علبة الطعام تسبّب ثمنًا بيئيًا أع
 /* ═══ component 03 shared copy ═══ */
 const S30_FB_OK = `<p>قد تكون للمنتج نفسه فوائد لـ<strong>مجموعات مختلفة من الأشخاص/الشركات</strong>. في هذه الحالة، الشركات تربح من بيع المنتجات، العمال يحصلون على فرص عمل، والمستخدمون يستفيدون من حماية الهاتف.</p>`;
 const S30_FB_NO = `<p>قد تكون للمنتج نفسه فوائد لمجموعات مختلفة من الناس. في هذه الحالة، الشركات تربح من بيع المنتجات، العمال يحصلون على فرص عمل، والمستخدمون يستفيدون من حماية الهاتف.</p>`;
-const S31_FB = `<p>تعدين الكوبالت (استخراج المعادن) وإنتاج المكوّنات يرتبطان مباشرة بإنتاج الهاتف، ولهما تكلفة بيئية أكبر.</p>`;
+const S31_FB = `<p>تعدين الكوبالت (استخراج المعادن) وإنتاج المكوّنات يرتبطان مباشرة بإنتاج الهاتف، ولهما ثمن بيئي أكبر.</p>`;
 const S32_FB = `<p>قبل إنتاج مكوّنات الهاتف، يجب استخراج المواد الخام اللازمة لإنتاجها.</p>`;
 const S33_FB = `<p>يساعد المخطط على رؤية أن لكل منتج مسار حياة، وفي كل مرحلة قد يكون أيضًا ثمن بيئي.</p>`;
 const S35_FB = `<p>كمية النفايات تزداد مع مرور السنين.</p>`;

@@ -286,8 +286,8 @@ function quizInteractionHTML(q) {
           <span class="stmt-text">${s.text}</span>
         </div>
         <div class="stmt-pills">
-          ${/* 15.10 - a row may carry its OWN pills (liquid-uses deck 49: גדל/קטן/לא
-             משתנה, עולה/יורד/נשאר קבוע …) and any number of them */ ''}${(s.pills || PAIR).map(o => pill(i, o.val, o.label)).join('')}
+          ${/* 15.10 - a row may carry its OWN pills (liquid-uses deck 49: grows/shrinks/does not
+             change, rises/falls/stays the same …) and any number of them */ ''}${(s.pills || PAIR).map(o => pill(i, o.val, o.label)).join('')}
         </div>
       </div>`).join('') + `</div>`;
   }
@@ -1693,7 +1693,7 @@ function quizOpenHint(screen) {
      standing label is dropped; any other title opens the body as its first line. */
   overlay.querySelector('.hint-title-text').textContent = '';
   const t = (q.hint.title || '').trim();
-  const lead = /^(?:שימו לב|انتبهوا)[!:.]?$/.test(t) ? '' : (t ? t + '<br>' : '');
+  const lead = /^(?:\u05E9\u05D9\u05DE\u05D5 \u05DC\u05D1|انتبهوا)[!:.]?$/.test(t) ? '' : (t ? t + '<br>' : '');
   overlay.querySelector('.hint-body').innerHTML = lead + q.hint.body;
   overlay.classList.remove('hidden');
 }

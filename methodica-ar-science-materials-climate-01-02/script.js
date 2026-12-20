@@ -1,22 +1,22 @@
 'use strict';
 /* ═══════════════════════════════════════════════════════════════════
-   methodica-science-materials-climate-01-02 - רכיב 2 מתוך 7 · זמן תרגול · שקופיות 17-27
+   methodica-ar-science-materials-climate-01-02 - רכיב 2 מתוך 7 · זמן תרגול · שקופיות 17-27
 
    CONFIGURATION ONLY. Every behaviour is shared in ../unit-js/.
    ═══════════════════════════════════════════════════════════════════ */
 /* next/prev are folder paths; engine.js appends index.html. start/end = KICKOFF.md screen map. */
-window.PART_CONFIG = { start: 9, end: 17, next: "../methodica-science-materials-climate-01-03/", prev: "../methodica-science-materials-climate-01-01/" };
+window.PART_CONFIG = { start: 9, end: 17, next: "../methodica-ar-science-materials-climate-01-03/", prev: "../methodica-ar-science-materials-climate-01-01/" };
 
-var COMPONENT_SLUG = 'methodica-science-materials-climate-01-02';
+var COMPONENT_SLUG = 'methodica-ar-science-materials-climate-01-02';
 var COMPONENT_ID = 2;
 
 /* ═══════════════════ xAPI (720) - this component's configuration ═══════════════════ */
 
-var XAPI_COMP_SLUG     = 'methodica-science-materials-climate-01-02';
+var XAPI_COMP_SLUG     = 'methodica-ar-science-materials-climate-01-02';
 var XAPI_COMP_ID       = XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/';     // must equal metadata `id`
-var XAPI_METADATA_FILE = '../metadata/methodica-science-materials-climate-01-02.json';
+var XAPI_METADATA_FILE = '../metadata/methodica-ar-science-materials-climate-01-02.json?v=2026122001ar';
 
-/* ═══════════════════ the catalogue map (metadata/methodica-science-materials-climate-01-02.json) ═══════════════════
+/* ═══════════════════ the catalogue map (metadata/methodica-ar-science-materials-climate-01-02.json) ═══════════════════
    Read by the platform layer (../unit-js/20-xapi.js, 70-platform.js) at CALL time. `var`, never
    const/let: the shared layer reads these through typeof guards. docs-and-tools/CATALOGUE-MAP.md;
    _test/verify-metadata.js holds every entry against the catalogue. */
