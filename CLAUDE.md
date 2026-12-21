@@ -96,7 +96,7 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 | 01 | 003 | 5 | S5: dnd -> matching |
 | 01 | 004 | 6-7 | S7: single -> choice |
 | 01 | 005 | 8 | S8: single -> choice |
-| 02 | 001 | 9-10 | S10: dropdown, any order -> matching (alternatives) |
+| 02 | 001 | 9-10 | S10: dropdown, any order -> performance |
 | 02 | 002 | 11 | S11: dnd -> sequencing |
 | 02 | 003 | 12-14 | S14: single -> choice |
 | 02 | 004 | 15 | S15: single -> choice |
@@ -106,13 +106,13 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 | 03 | 003 | 21 | S21: single -> choice |
 | 03 | 004 | 22 | S22: dnd -> matching |
 | 03 | 005 | 23-25 | q1 S24: dnd -> matching; q2 S25: single -> choice |
-| 03 | 006 | 26 | S26: dropdown -> matching |
+| 03 | 006 | 26 | S26: dropdown -> performance |
 | 04 | 001 | 27-29 | none (S29 = two free-text boxes, never checked) |
 | 05 | 001 | 30-31 | S31: multi -> choice |
-| 05 | 002 | 32 | S32: dropdown, any order -> matching (alternatives) |
+| 05 | 002 | 32 | S32: dropdown, any order -> performance |
 | 05 | 003 | 33 | S33: single -> choice |
-| 06 | 001 | 34-40 | q1 S36: single -> choice; q2 S39: dropdown -> matching; q3 S40: dnd -> sequencing |
-| 07 | 001 | 41-45 | q1 S43: single -> choice; q2 S44: dropdown -> matching; q3 S45: dropdown -> performance |
+| 06 | 001 | 34-40 | q1 S36: single -> choice; q2 S39: dropdown -> performance; q3 S40: dnd -> sequencing |
+| 07 | 001 | 41-45 | q1 S43: single -> choice; q2 S44: dropdown -> performance; q3 S45: dropdown -> performance |
 
 - **Thresholds promised on screen** (Arabic "على الأقل"): 02 4 of 5, 03 3 to go on, 06 and 07 2 of 3. 01, 04 and 05 promise none.
 - **Gates that hold המשך without a question:** narration end (S1-S3), last carousel card (S4), all three flip cards
@@ -124,7 +124,12 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Line endings are LF (`.gitattributes`). Build packages from a fresh checkout.
 - `metadata/` in the repo must equal Kata. Kata is the source of truth once the unit is registered: sync Kata -> repo,
   never the other way as a side effect of a code change.
-- One `?v=` value on every code reference, the same in all seven pages (now `2026122001ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
+- One `?v=` value on every code reference, the same in all seven pages (now `2026122101ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
+- **21.12.2026 (branch `vadimr/fix/moe-monday-2026-12-21`, MOE Monday items):** every multi-dropdown question is
+  Kata `performance` (stepId = the old matching source label, so the xAPI string is unchanged); `_canonTargets`
+  reads `response`. The item of 06 / 07 (one item = the whole promised set) reports the gate's result
+  (`_itemIsPartSet`, proportion-01's rule). Text fixes in 02-002, 03-004, 03-006, 07-001 and the consensus alt.
+  Record: `../../../QA/2026-12-21_lane6-materials-climate-01/STATUS.md`.
 - Reporting and resume follow `Documentation/reporting-and-resume/` (the guide and the 03.11 hardening document).
 
 ## Platform layer (reporting and resume)

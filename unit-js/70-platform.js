@@ -115,14 +115,19 @@ function onQuizAnswered(screen, q, st, correct) {
   var isLast = correct || st.attempts >= q.maxAttempts;
   xapiAnswered(m[0], m[1], correct, isLast, quizAnswerSpec(q, st, correct ? _canonTargets(q, m) : null));
 }
-/* An any-order dropdown's canonical answer: the target of each catalogue correctAnswers entry, in
-   catalogue order (blank i = answers.source[i]). null for every other question, or when the
-   catalogue does not carry one pair per blank - the answer is then reported as filled. */
+/* An any-order dropdown's canonical answer: the value of each catalogue correctAnswers entry, in
+   catalogue order (blank i = step i / answers.source[i]): `response` for a performance question
+   ({stepId, response}: 02 S10 and 05 S32 since MOE 21.12.26, Monday 13741410404 / 13741466515),
+   `target` for a matching one. null for every other question, or when the catalogue does not
+   carry one entry per blank - the answer is then reported as filled. */
 function _canonTargets(q, m) {
   if (q.type !== 'dropdown' || !q.anyOrder) return null;
   var ca = xapiQMeta(m[0], m[1]).correctAnswers;
   if (!Array.isArray(ca) || ca.length !== q.blanks.length) return null;
-  var out = ca.map(function (c) { return (c && c.target != null) ? String(c.target) : null; });
+  var out = ca.map(function (c) {
+    var v = c ? (c.response != null ? c.response : c.target) : null;
+    return (v != null) ? String(v) : null;
+  });
   return out.some(function (t) { return t === null; }) ? null : out;
 }
 /* quizCheck()'s tail, after the last commitment on every path (§8.3, D-13). */
@@ -134,10 +139,21 @@ function onQuizHint(screen) {
 }
 
 /* An explicit result for every graded item's 'completed' (xapiItemResult, 20-xapi.js), from
-   XAPI_Q_RESULTS: success = all its questions right, scaled = right / count. */
+   XAPI_Q_RESULTS: success = all its questions right, scaled = right / count - except an item that
+   IS its component's whole promised set (06 and 07: one item, PART_PASS "2 of 3"), whose result is
+   the gate's, the same as the component's (MOE Monday 13741391147, 21.12.26; proportion-01's rule). */
+function _itemIsPartSet(item) {
+  var pass = (typeof PART_PASS !== 'undefined') ? PART_PASS : null;
+  if (!pass || !pass.sets) return false;
+  var setKeys = [].concat.apply([], pass.sets);
+  var own = _partQKeys(true).filter(function (k) { return k.split('/')[0] === item; });
+  return own.length > 0 && setKeys.length === own.length &&
+         setKeys.every(function (k) { return own.indexOf(k) !== -1; });
+}
 var XAPI_ITEM_RESULT = {};
 Object.keys((typeof XAPI_EVAL_ITEMS !== 'undefined') ? XAPI_EVAL_ITEMS : {}).forEach(function (item) {
   XAPI_ITEM_RESULT[item] = function () {
+    if (_itemIsPartSet(item)) return partResult();
     var keys = _partQKeys(true).filter(function (k) { return k.split('/')[0] === item; });
     var n = keys.filter(function (k) { return !!XAPI_Q_RESULTS[k]; }).length;
     return { success: keys.length > 0 && n === keys.length, score: { scaled: keys.length ? n / keys.length : 0 } };

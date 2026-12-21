@@ -16,7 +16,7 @@ var COMPONENT_ID = 1;
 
 var XAPI_COMP_SLUG     = 'methodica-ar-science-materials-climate-01-01';
 var XAPI_COMP_ID       = XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/';     // must equal metadata `id`
-var XAPI_METADATA_FILE = '../metadata/methodica-ar-science-materials-climate-01-01.json?v=2026122001ar';
+var XAPI_METADATA_FILE = '../metadata/methodica-ar-science-materials-climate-01-01.json?v=2026122101ar';
 
 /* ═══════════════════ the catalogue map (metadata/methodica-ar-science-materials-climate-01-01.json) ═══════════════════
    Read by the platform layer (../unit-js/20-xapi.js, 70-platform.js) at CALL time. `var`, never

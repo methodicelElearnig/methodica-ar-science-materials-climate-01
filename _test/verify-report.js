@@ -182,6 +182,13 @@ function common(tag, c, F, p, plans, defPlan, endScreen) {
         common(tag, c, F, p, plans, 'right', endAt);
         const res = p.stmts()[p.stmts().length - 1].result;
         eq(tag, 'success = ' + (k >= need), res.success, k >= need);
+        /* a component whose only graded item IS the promised set (06, 07): the item's completed carries
+           the gate's result too, not "all right" (MOE Monday 13741391147, 21.12.26) */
+        if (G.need && H.metadata(c).subContent.filter(it => (it.questions || []).length).length === 1) {
+          const ic = p.stmts().filter(s => s.objectType === 'question' && s.verb === 'completed').pop();
+          eq(tag, 'the item completed = the component result', [ic && ic.result.success, ic && ic.result.score && ic.result.score.scaled],
+             [res.success, res.score && res.score.scaled]);
+        }
         if (c === '03' && k < need) ok(tag, 'the harder exercises were never opened (no item 005)', !p.stmts().some(s => short(s.objectId).endsWith('-005')));
         p.close();
       }
