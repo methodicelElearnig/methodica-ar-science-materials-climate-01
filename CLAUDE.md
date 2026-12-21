@@ -13,7 +13,9 @@ component folders `methodica-ar-science-materials-climate-01-01…07` + shared `
 
 ## Twin status
 
-- **Level with Hebrew `ab224ba` (03.12.26, = the Hebrew head and its live package on 20.12.26).** The Arabic build
+- **Level with Hebrew `1ddbbd7` (21.12.26, the Hebrew head and its live package `2026-12-21`).** The 21.12 Monday
+  fixes went into both repos together (Hebrew PR #11, this repo's PR #3), not as a port. Before that: level with
+  Hebrew `ab224ba` (03.12.26). The Arabic build
   (`0e31dfb` 03.12, XLIFF `methodica-science-materials-climate-01_target-01_he-ar.xlf` applied, repainted charts;
   `c67f5ef` Arabic narration re-timed; `f7e2b47` / `2ffe528` / `cd2ba1a` reviewer notes and terms, 14-15.12) was made
   from the Hebrew tree after reporting and resume (≈ `ac9756f`), and the Hebrew commits after it are records only
@@ -37,7 +39,7 @@ component folders `methodica-ar-science-materials-climate-01-01…07` + shared `
 | `XAPI_UNIT_ID` | `methodica-science-materials-climate-01` | `methodica-ar-science-materials-climate-01` |
 | storage keys | `matclimate01_selectedCharacter`, `lomda_nav_edges::methodica-science-…`, `methodica_science_materials_climate_01_c0N_result` | `ar_matclimate01_selectedCharacter`, `lomda_nav_edges::methodica-ar-science-…`, `methodica_ar_science_materials_climate_01_c0N_result` |
 | content served from | `…/720/science/materials-climate/01/` | `…/720/ar/science/materials-climate/01/` |
-| `XAPI_METADATA_FILE` | no `?v=` | `?v=` like every code reference (guide §9: CloudFront keeps a copy per encoding) |
+| `XAPI_METADATA_FILE` | `?v=` (since Hebrew PR #10, live 21.12) | `?v=` like every code reference (guide §9: CloudFront keeps a copy per encoding) |
 | Kata | its own unit (published 03.12) | **no unit of its own**: 7 components inside the Hebrew unit (`send-metadata.ps1` parent-unit mode); read through the Hebrew key (`retrieve-metadata.ps1 -UnitKey methodica-science-materials-climate-01`; a `methodica-ar-…` key is a 404) |
 
 The xAPI library stays `…/720active/common/xapi-720-l.js` (shared by all of 720).
@@ -125,11 +127,13 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - `metadata/` in the repo must equal Kata. Kata is the source of truth once the unit is registered: sync Kata -> repo,
   never the other way as a side effect of a code change.
 - One `?v=` value on every code reference, the same in all seven pages (now `2026122101ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
-- **21.12.2026 (branch `vadimr/fix/moe-monday-2026-12-21`, MOE Monday items):** every multi-dropdown question is
-  Kata `performance` (stepId = the old matching source label, so the xAPI string is unchanged); `_canonTargets`
-  reads `response`. The item of 06 / 07 (one item = the whole promised set) reports the gate's result
-  (`_itemIsPartSet`, proportion-01's rule). Text fixes in 02-002, 03-004, 03-006, 07-001 and the consensus alt.
-  Record: `../../../QA/2026-12-21_lane6-materials-climate-01/STATUS.md`.
+- **21.12.2026 (MOE Monday items, PR #3, LIVE):** every multi-dropdown question is Kata `performance`
+  (stepId = the old matching source label, so the xAPI string is unchanged); `_canonTargets` reads `response`. The
+  item of 06 / 07 (one item = the whole promised set) reports the gate's result (`_itemIsPartSet`, proportion-01's
+  rule). Text fixes in 02-002, 03-004, 03-006, 07-001 and the consensus alt; Arabic rows: 03-002 الكوبالت, 01-003 المناسب, 03-001 no tatweel. 22 Kata item PATCHes
+  (he 10 + ar 12) sent 21.12, Kata = `metadata/`. Open (decisions): 02-003 yellow marks (vendor art: the producer's
+  `a00a15a` redraw lost them), 02-002 transport card, 06 S38 wording. Record:
+  `../../../QA/2026-12-21_lane6-materials-climate-01/STATUS.md`.
 - Reporting and resume follow `Documentation/reporting-and-resume/` (the guide and the 03.11 hardening document).
 
 ## Platform layer (reporting and resume)
@@ -146,6 +150,9 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Each component's last forward click reports `completed` and navigates nowhere; 03 can end on S22 (`XAPI_STOP`).
   `?dev=1` without `?registration` keeps the walk across components.
 - Records: `docs-and-tools/REPORTING-RESUME.md`, `CATALOGUE-MAP.md`, `KATA-REGISTRATION.md`, `OPTIMIZATION-REPORT.md`.
+- **State (21.12.2026): live on the CDN as a draft.** `gs://dgt-gcp-moe-metodica/720/ar/science/materials-climate/01/`;
+  package `../../deployments/2026-12-21` (105 files, from `main` `790c2db`; bucket and public CDN 105/105); live rounds
+  9/9 (`../../kata-rounds/2026-12-21/`). Before: `2026-12-20`.
 - Kata: 7 **draft** Arabic components inside the Hebrew unit. Every Kata write and every CDN upload only on the owner's word. Key:
   `2026/Tools/full-kata-link/kata-api-key.txt` via `$env:KATA_API_KEY`, never printed.
 
