@@ -103,7 +103,16 @@ const PROMISE = { '02': [9, 4], '03': [18, 3], '06': [34, 2], '07': [41, 2] };
       } else if (q.type === 'dropdown' && mq.questionType === 'performance') {
         eq(tag, where + ': answers null (Kata performance shape)', mq.answers, null);
         eq(tag, where + ': one blank per step', q.blanks.length, mq.correctAnswers.length);
-        eq(tag, where + ': the engine key = the step responses', q.blanks.map(bl => bl.correct), mq.correctAnswers.map(x => x.response));
+        q.blanks.forEach((bl, i) => ok(tag, where + ': blank ' + (i + 1) + ' pool holds its step response', bl.pool.indexOf(mq.correctAnswers[i].response) !== -1));
+        if (q.anyOrder) {
+          /* the catalogue's canonical key must be ONE of the fills the engine accepts (02 S10, 05 S32) */
+          const canon = mq.correctAnswers.map(x => x.response);
+          const sameSets = q.anyOrder.every(g => JSON.stringify(g.map(i => canon[i]).sort()) === JSON.stringify(g.map(i => q.blanks[i].correct).sort()));
+          const fixed = q.blanks.every((bl, i) => q.anyOrder.some(g => g.indexOf(i) !== -1) || bl.correct === canon[i]);
+          ok(tag, where + ': the canonical key is a fill the engine accepts (any-order groups)', sameSets && fixed);
+        } else {
+          eq(tag, where + ': the engine key = the step responses', q.blanks.map(bl => bl.correct), mq.correctAnswers.map(x => x.response));
+        }
       } else if (q.type === 'dnd' && mq.questionType === 'sequencing') {
         eq(tag, where + ': tokens = answers, in order', q.tokens.map(t => strip(t.html || t.text || t.label || t)), mq.answers);
         eq(tag, where + ': the engine key = correctAnswers', q.zones.map(z => mq.answers[z.correct]), mq.correctAnswers);

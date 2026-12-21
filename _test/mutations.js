@@ -16,6 +16,8 @@ const FILTER = process.argv[2] || '';
 /* [name, file, find (string, once), replace, suite, suite argument] */
 const M = [
   ['any-order answer reported as filled', 'unit-js/70-platform.js', 'if (canon) vals = canon.slice();', '', 'verify-report.js', '05'],
+  ['06 item reports all-right instead of the gate', 'unit-js/70-platform.js', 'if (_itemIsPartSet(item)) return partResult();', '', 'verify-report.js', '06'],
+  ['any-order performance key read from target only', 'unit-js/70-platform.js', 'var v = c ? (c.response != null ? c.response : c.target) : null;', 'var v = c ? c.target : null;', 'verify-report.js', '02'],
   ['the answered hook taken out of quizCheck', 'unit-js/quiz-engine.js', "try { onQuizAnswered(screen, q, st, correct); }", "try { /* gone */ }", 'verify-report.js', '01'],
   ['the hint hook taken out', 'unit-js/quiz-engine.js', "try { onQuizHint(screen); }", "try { /* gone */ }", 'verify-report.js', '03'],
   ['02 passes at 3 of 5', U + '-02/script.js', 'var PART_PASS = { need: 4,', 'var PART_PASS = { need: 3,', 'verify-report.js', '02'],
@@ -25,7 +27,7 @@ const M = [
   ['a question mapped to another item', U + '-01/script.js', "7: ['004', 'q1']", "7: ['005', 'q1']", 'verify-metadata.js'],
   ['a screen moved to another item', U + '-06/script.js', "35: ['001', 2]", "35: ['002', 2]", 'verify-metadata.js'],
   ['two options swapped in questions.js', 'unit-js/questions.js', null, null, 'verify-metadata.js'],
-  ['a catalogue key changed', 'metadata/' + U + '-05.json', '"target": "طلب مصادر من الذكاء الاصطناعي"\n            },\n            {\n              "source": "القائمة 2"', '"target": "فحص اتساق إجابات الذكاء الاصطناعي فقط"\n            },\n            {\n              "source": "القائمة 2"', 'verify-metadata.js'],
+  ['a catalogue key changed', 'metadata/' + U + '-05.json', '"response": "طلب مصادر من الذكاء الاصطناعي"\n            },\n            {\n              "stepId": "القائمة 2"', '"response": "فحص اتساق إجابات الذكاء الاصطناعي فقط"\n            },\n            {\n              "stepId": "القائمة 2"', 'verify-metadata.js'],
   ['a Kata pattern changed', '_test/kata-patterns.json', '"01-005/q1": "حوالي 3 ملايين"', '"01-005/q1": "حوالي 3 ملايين "', 'verify-report.js', '01'],
   ['05 has no 60 % rule', U + '-05/script.js', 'var XAPI_PART_PASS = 0.6;', 'var XAPI_PART_PASS = 0.3;', 'verify-report.js', '05'],
   ['the component end does not shut its button', 'unit-js/70-platform.js', "try { xapiEndComponent(res, lastScreenButton()); }", "try { xapiEndComponent(res, null); }", 'verify-report.js', '04'],
