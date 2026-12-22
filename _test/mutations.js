@@ -40,6 +40,11 @@ const M = [
   ['the any-order key is not re-aligned on a repaint', 'unit-js/70-platform.js', "if (q.type === 'dropdown' && q.anyOrder && st.attempts) { try { quizDdAlignKeys(q, st); } catch (e) {} }", '', 'resume-flow.js'],
   ['the Retry gate is not saved', 'unit-js/70-platform.js', "'selectedSet', 'lastWrongSig', 'tgl',", "'selectedSet', 'tgl',", 'resume-flow.js'],
   ['the companion is not written to the document', 'unit-js/unit.js', "try { setUnitCharacter(cardEl.dataset.value); }", "try { localStorage.setItem(CHARACTER_STORAGE_KEY, cardEl.dataset.value); }", 'resume-flow.js'],
+  ['an older payload is not upgraded', 'unit-js/70-platform.js', 'st = upgradePayload(st);', '', 'resume-flow.js'],
+  ['the payload is not stamped', 'unit-js/70-platform.js', 'if (_layout()) p.lay = _layout().v;', '', 'resume-flow.js'],
+  ['02 cards are not re-numbered', U + '-02/script.js', 't > 4 ? t - 1 : t', 't', 'resume-flow.js'],
+  ['06 old bridge skips part ב', U + '-06/script.js', 'p.currentScreen === 38 && done', 'p.currentScreen === 38', 'resume-flow.js'],
+  ['06 bridge and part ב swapped back in the map', U + '-06/script.js', "38: ['001', 'q2'],", "39: ['001', 'q2'],", 'verify-metadata.js'],
   ['a write before the restore', 'unit-js/40-resume.js', null, null, 'write-guard.js'],
   ['the preload names another library letter', U + '-03/index.html', 'common/xapi-720-l.js">', 'common/xapi-720-k.js">', 'write-guard.js'],
 ];

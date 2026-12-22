@@ -5277,7 +5277,7 @@ body:has(.screen.active[data-flag="high"]) .flag-btn-label {
 .mc-launch--peak .mc-ts-kicker { line-height: 1.3; }
 .mc-launch--peak .ts-title { white-space: nowrap; max-width: none; margin-bottom: 6px; }
 #s34 .character-widget.mc-launch-char img { height: 296px; }
-/* S35 / S38 · deck 50 / 53: the photo covers the stage, the white card at the deck rect (788 wide, right 40,
+/* S35 / S39 · deck 50 / 53: the photo covers the stage, the white card at the deck rect (788 wide, right 40,
    bottom edge 36px above the bar); text 22px, right-aligned, one paragraph per deck paragraph */
 .mc-story .fio-img { object-position: 50% 30%; }
 .mc-story .fio-card.mc-story-card { left: auto; right: 40px; bottom: 110px; box-sizing: border-box; min-height: 144px;
@@ -5290,7 +5290,7 @@ body:has(.screen.active[data-flag="high"]) .flag-btn-label {
 .mc-gs-text p.mc-gs-ask { margin-top: 33px; }
 /* S37 · deck 52: the graphs at the question-picture width (CLIENT TEMPLATE FIT: 380), zoom chip outside */
 .quiz-stem p.mc-part { margin: 0 0 2px; }
-/* S39 · deck 54: the formula box (light blue, 409 wide at the right) - label | = | fraction; the table at the
+/* S38 (class mc-s39) · deck 54: the formula box (light blue, 409 wide at the right) - label | = | fraction; the table at the
    deck's 813 width on the right, rows 52 / inputs 145x40 */
 .quiz-screen.mc-s39 .quiz-cols { display: block; }
 .quiz-screen.mc-s39 .quiz-main { width: 100%; max-width: none; }
@@ -5648,7 +5648,7 @@ video[data-char-pose] { mix-blend-mode: multiply; clip-path: inset(0 0 3px 0); }
 .tra-btn.is-playing:hover .tra-icon .tra-ico-pause-h { display: block; }
 /* QA 30.11.26 (ds 38 + ds 42): the first line of the story card was removed - the card hugs the two lines that are left
    (the 144px floor was for three), with even padding */
-#s35 .fio-card.mc-story-card, #s38 .fio-card.mc-story-card, #s42 .fio-card.mc-story-card { min-height: 0; padding: 14px 16px; }   /* 01.12: + S35 (three lines, no dead strip below); the old S45 bridge is gone */
+#s35 .fio-card.mc-story-card, #s39 .fio-card.mc-story-card, #s42 .fio-card.mc-story-card { min-height: 0; padding: 14px 16px; }   /* 01.12: + S35 (three lines, no dead strip below); the old S45 bridge is gone */
 /* QA 30.11.26 (producer, ds 19): the description is a three-step flow with left arrows; a step never breaks inside,
    so a narrow window wraps only after an arrow */
 
@@ -5670,7 +5670,7 @@ video[data-char-pose] { mix-blend-mode: multiply; clip-path: inset(0 0 3px 0); }
 /* ═══ NEW DECK 29.11.26 ("יעד 22_להפקה_ 291126") · the re-written peak questions ═══ */
 /* the graphs scroll screen moved from 36 to 37 */
 #s37 { container-type: inline-size; }
-#s38 .fio-card.mc-story-card, #s42 .fio-card.mc-story-card { white-space: normal; }
+#s39 .fio-card.mc-story-card, #s42 .fio-card.mc-story-card { white-space: normal; }
 /* peak A part א (S36): a text-only single choice, the full width */
 .quiz-screen.mc-pa1 .quiz-cols { display: block; }
 .quiz-screen.mc-pa1 .quiz-main { width: 100%; max-width: none; }

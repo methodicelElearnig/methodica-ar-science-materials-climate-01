@@ -14,7 +14,7 @@ var COMPONENT_ID = 2;
 
 var XAPI_COMP_SLUG     = 'methodica-ar-science-materials-climate-01-02';
 var XAPI_COMP_ID       = XAPI_ID_PREFIX + XAPI_COMP_SLUG + '/';     // must equal metadata `id`
-var XAPI_METADATA_FILE = '../metadata/methodica-ar-science-materials-climate-01-02.json?v=2026122101ar';
+var XAPI_METADATA_FILE = '../metadata/methodica-ar-science-materials-climate-01-02.json?v=2026122201ar';
 
 /* ═══════════════════ the catalogue map (metadata/methodica-ar-science-materials-climate-01-02.json) ═══════════════════
    Read by the platform layer (../unit-js/20-xapi.js, 70-platform.js) at CALL time. `var`, never
@@ -50,3 +50,25 @@ var XAPI_EVAL_ITEMS = { '001': 1, '002': 1, '003': 1, '004': 1, '005': 1 };
 /* S9: "נענה על 5 שאלות - צריך לענות נכון על 4 שאלות לפחות". A set is one question. Below 4 the
    component ends with success:false (guide §6.4). */
 var PART_PASS = { need: 4, sets: [['001/q1'], ['002/q1'], ['003/q1'], ['004/q1'], ['005/q1']] };
+
+/* A saved payload older than 22.12.26 (70-platform.js upgradePayload). S11 lost its fifth card,
+   "transport to the shop" (token 4), and a board is saved as token INDEXES: 5 -> 4, 6 -> 5. A slot
+   that held the removed card comes back empty; in the last wrong answer it stays as -1, so the
+   retry reads as an edited board (no mark on the empty slot, the check opens once it is full). */
+var RESUME_LAYOUT = { v: 2, upgrade: function (p) {
+  var s = p.q && p.q[11];
+  if (!s) return;
+  var move = function (drops, gone) {
+    var o = {};
+    Object.keys(drops || {}).forEach(function (z) {
+      var t = Number(drops[z]);
+      if (t !== 4) o[z] = t > 4 ? t - 1 : t; else if (gone !== undefined) o[z] = gone;
+    });
+    return o;
+  };
+  if (s.drops) s.drops = move(s.drops);
+  if (s.lastWrongSig) {
+    var sig = JSON.parse(s.lastWrongSig);
+    if (sig[2]) { sig[2] = move(sig[2], -1); s.lastWrongSig = JSON.stringify(sig); }
+  }
+} };

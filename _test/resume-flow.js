@@ -15,6 +15,7 @@
                 component
      companion  02 opened with only the mirror adopts the pick
      hints      a hint requested before the reload is not requested again
+     old        progress saved before 22.12.26 (02 S11 with seven cards, 06 with the bridge before part ב)
      gate flush a gate that opens without a click (narration end, last card) is saved at once
    Over BOTH loads together every walk must still show: each question's answered.last once, each item
    completed once, the component completed once - and a reload re-sends nothing but `initialized`.
@@ -212,13 +213,13 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
   /* ── 06: final wrong with the answer toggle ── */
   t = '06';
   p = await open('06', 'RF-06');
-  p.exec('__drive.walk({ 39: "wrong" }, { until: 40 });');
-  p.exec('goTo(39); var tg = document.querySelector("#q39-feedbox .fb-answer-toggle"); if (tg) tg.click();');
-  const tgl = p.val('quizState[39].tgl');
-  ok(t, 'S39 final wrong has an answer toggle', !!tgl, String(tgl));
-  const shown = p.json('[...document.querySelectorAll("#q39 .dd-select")].map(function (s) { return s.value; })');
+  p.exec('__drive.walk({ 38: "wrong" }, { until: 40 });');
+  p.exec('goTo(38); var tg = document.querySelector("#q38-feedbox .fb-answer-toggle"); if (tg) tg.click();');
+  const tgl = p.val('quizState[38].tgl');
+  ok(t, 'S38 final wrong has an answer toggle', !!tgl, String(tgl));
+  const shown = p.json('[...document.querySelectorAll("#q38 .dd-select")].map(function (s) { return s.value; })');
   p = await reload(p);
-  eq(t, 'S39 comes back done, wrong, on the same toggle side with the same values', [p.val('currentScreen'), p.val('quizState[39].done'), p.val('quizState[39].wasCorrect'), p.val('quizState[39].tgl'), p.json('[...document.querySelectorAll("#q39 .dd-select")].map(function (s) { return s.value; })')], [39, true, false, tgl, shown]);
+  eq(t, 'S38 comes back done, wrong, on the same toggle side with the same values', [p.val('currentScreen'), p.val('quizState[38].done'), p.val('quizState[38].wasCorrect'), p.val('quizState[38].tgl'), p.json('[...document.querySelectorAll("#q38 .dd-select")].map(function (s) { return s.value; })')], [38, true, false, tgl, shown]);
   onlyInit(t, p);
   errs(t, p); p.close();
 
@@ -232,6 +233,72 @@ const cls = (p, sel) => p.json('[...document.querySelectorAll(' + JSON.stringify
   eq(t, 'the verdict is in the document', p.state().results.methodica_ar_science_materials_climate_01_c07_result, 'fail');
   onlyInit(t, p);
   totals(t, p, 3, ['001']);
+  errs(t, p); p.close();
+
+  /* ── progress saved BEFORE 22.12.26 (RESUME_LAYOUT): 02 S11 had seven cards, the fifth of them now gone; 06 had the
+     bridge on S38 and part ב on S39. The old document is written into the storage by hand, then booted. ── */
+  const oldDoc = async (c, reg, payload) => {
+    const a = await open(c, reg);
+    a.exec('__drive.forward(); flushResumeSaveLeaving ? flushResumeSaveLeaving() : flushResumeSave();');
+    await H.sleep(60);
+    const session = a.session(), local = a.local();
+    let hit = 0;
+    Object.keys(session).forEach(k => {
+      let d = null; try { d = JSON.parse(session[k]); } catch (e) {}
+      if (d && d.v === 6 && 'payload' in d) { d.payload = payload; session[k] = JSON.stringify(d); hit++; }
+    });
+    ok('old ' + c, reg + ': the old document was put in place', hit === 1, String(hit));
+    a.close();
+    return open(c, reg, { session, local });
+  };
+  const marks11 = p => cls(p, '#q11 [id^="q11-zone-"]');
+  const OLD_KEY = { 0: 2, 1: 6, 2: 0, 3: 5, 4: 3 }, OLD_TRANSPORT = { 0: 2, 1: 6, 2: 0, 3: 4, 4: 3 }, OLD_SWAP = { 0: 6, 1: 2, 2: 0, 3: 5, 4: 3 };
+  const old11 = (drops, over) => ({ currentScreen: 11, qResults: {}, q: { 11: Object.assign({ attempts: 1, done: false, wasCorrect: false, hintUsed: false, selected: null, selectedSet: [], drops, lastWrongSig: JSON.stringify([null, [], drops, null]) }, over || {}) } });
+  t = 'old 02';
+  p = await oldDoc('02', 'RF-OLD1', old11(OLD_TRANSPORT));
+  eq(t, 'a wrong board with the removed card: that slot is empty, the others hold the same cards', [p.val('currentScreen'), p.json('quizState[11].drops')], [11, { 0: 2, 1: 5, 2: 0, 4: 3 }]);
+  eq(t, 'the right cards keep their mark, the empty slot has none', marks11(p), ['mark-ok', 'mark-ok', 'mark-ok', '-', 'mark-ok']);
+  eq(t, 'the check is shut while a slot is empty', p.val('document.getElementById("q11-check").disabled'), true);
+  p.exec('quizDndPick(11, 4); quizDndDrop(11, 3);');
+  eq(t, 'and opens once it is filled', p.val('document.getElementById("q11-check").disabled'), false);
+  p.exec('quizCheck(11);');
+  eq(t, 'the second attempt is right', [p.val('quizState[11].wasCorrect'), p.val('quizState[11].attempts')], [true, 2]);
+  errs(t, p);
+  p = await reload(p);
+  eq(t, 'a document saved by this version is not converted again', [p.json('quizState[11].drops'), p.state().payload.lay], [{ 0: 2, 1: 5, 2: 0, 3: 4, 4: 3 }, 2]);
+  p.close();
+  p = await oldDoc('02', 'RF-OLD2', old11(OLD_KEY, { attempts: 1, done: true, wasCorrect: true, lastWrongSig: undefined }));
+  eq(t, 'a finished right board is still right in every slot', [p.json('quizState[11].drops'), marks11(p)], [{ 0: 2, 1: 5, 2: 0, 3: 4, 4: 3 }, ['mark-ok', 'mark-ok', 'mark-ok', 'mark-ok', 'mark-ok']]);
+  errs(t, p); p.close();
+  p = await oldDoc('02', 'RF-OLD3', old11(OLD_SWAP));
+  eq(t, 'a wrong board without the removed card: untouched, its marks back, the check shut', [marks11(p), p.val('document.getElementById("q11-check").disabled')], [['mark-bad', 'mark-bad', 'mark-ok', 'mark-ok', 'mark-ok'], true]);
+  errs(t, p); p.close();
+  p = await oldDoc('02', 'RF-OLD4', old11(OLD_TRANSPORT, { attempts: 2, done: true }));
+  p.exec('document.querySelector("#q11-feedbox .fb-answer-toggle").click();');
+  eq(t, 'a finished wrong board opens and its answer toggle works', [p.val('quizState[11].done'), p.val('document.getElementById("q11-check").disabled')], [true, false]);
+  errs(t, p); p.close();
+
+  t = 'old 06';
+  const old06 = (screen, q39) => ({ currentScreen: screen, qResults: q39 && q39.done ? { '001/q2': q39.wasCorrect } : {}, q: q39 ? { 39: q39 } : {} });
+  const DONE39 = { attempts: 1, done: true, wasCorrect: true, hintUsed: false, selected: null, selectedSet: ['0.50', '0.027', '0.029'] };
+  p = await oldDoc('06', 'RF-OLD5', old06(38, null));
+  eq(t, 'saved on the old bridge, part ב unanswered: opens on part ב', [p.val('currentScreen'), !!p.val('!!document.querySelector("#q38.active")')], [38, true]);
+  errs(t, p); p.close();
+  p = await oldDoc('06', 'RF-OLD6', old06(39, { attempts: 0, done: false, selectedSet: ['0.50', '', ''] }));
+  eq(t, 'saved inside part ב: opens on it with the picked value', [p.val('currentScreen'), p.val('document.querySelector("#q38 .dd-select").value')], [38, '0.50']);
+  errs(t, p); p.close();
+  p = await oldDoc('06', 'RF-OLD7', old06(39, DONE39));
+  eq(t, 'part ב finished: still finished and right', [p.val('currentScreen'), p.val('quizState[38].done'), p.val('quizState[38].wasCorrect')], [38, true, true]);
+  p.exec('__drive.forward();');
+  eq(t, 'and its forward goes to the bridge', p.val('document.querySelector(".screen.active").id'), 's39');
+  p.exec('__drive.forward();');
+  eq(t, 'then to part ג', p.val('currentScreen'), 40);
+  errs(t, p); p.close();
+  p = await oldDoc('06', 'RF-OLD8', old06(38, DONE39));
+  eq(t, 'back on the old bridge after part ב: opens on the bridge', p.val('currentScreen'), 39);
+  errs(t, p); p.close();
+  p = await oldDoc('06', 'RF-OLD9', old06(40, DONE39));
+  eq(t, 'saved on part ג: stays there', [p.val('currentScreen'), p.val('quizState[38].done')], [40, true]);
   errs(t, p); p.close();
 
   /* ── a gate earned without a click is in the document AT ONCE (no leave save, no debounce) ── */

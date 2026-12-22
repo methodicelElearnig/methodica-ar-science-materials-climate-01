@@ -250,8 +250,9 @@ const QUESTIONS = [
   },
 
   /* ═══ screen 11 · deck slide 19 · question 2 (OrderedDragAndDropQuestion) ═══
-     Five numbered slots (right), a bank of seven cards (left): five stages + two distractors. Key =
-     notes order. Attempts / hint not stated - 2 + after the first wrong, as the other questions
+     Five numbered slots (right), a bank of six cards (left): five stages + one distractor (the deck's
+     "transport to the shop" card is out: component 01 teaches transport as a stage - MOE Monday 13741397138,
+     22.12.26; older saved boards are converted, RESUME_LAYOUT in 02/script.js). Key = notes order. Attempts / hint not stated - 2 + after the first wrong, as the other questions
      (OPEN-QUESTIONS #7). The deck draws only the answered state; the bank is mixed so the order is not
      handed over. Skin = Figma 1717:40975 (white cards, bank column beside the slots). */
   {
@@ -260,12 +261,12 @@ const QUESTIONS = [
     type: 'dnd',
     secClass: 'mc-s11',
     wrapClass: 'mc-order',
-    stem: `<p>هيا نحاول بناء مخطط انسيابي لمسار حياة قلم الرصاص.<br>أمامكم سبع بطاقات. <strong>اختاروا البطاقات التي تصف مراحل في دورة حياة قلم الرصاص، ورتّبوها في مخطط انسيابي من المرحلة الأولى حتى الأخيرة.</strong></p>
+    stem: `<p>هيا نحاول بناء مخطط انسيابي لمسار حياة قلم الرصاص.<br>أمامكم ست بطاقات. <strong>اختاروا البطاقات التي تصف مراحل في دورة حياة قلم الرصاص، ورتّبوها في مخطط انسيابي من المرحلة الأولى حتى الأخيرة.</strong></p>
       <p>انتبهوا، لا حاجة لاستخدام جميع البطاقات.</p>`,
-    tokens: ['استخدام قلم الرصاص', 'بري قلم الرصاص', 'قطع الأشجار', 'إعادة التدوير', 'نقل قلم الرصاص إلى المتجر', 'نفايات', 'إنتاج أقلام الرصاص'],
+    tokens: ['استخدام قلم الرصاص', 'بري قلم الرصاص', 'قطع الأشجار', 'إعادة التدوير', 'نفايات', 'إنتاج أقلام الرصاص'],
     layout: `<div class="mc-order-slots">${[0, 1, 2, 3, 4].map(i =>
       `<div class="mc-order-row${i < 4 ? ' mc-order-row--arrow' : ''}"><span class="mc-order-num">${i + 1}</span>{{${i}}}</div>`).join('')}</div>`,
-    zones: [{ correct: 2 }, { correct: 6 }, { correct: 0 }, { correct: 5 }, { correct: 3 }],
+    zones: [{ correct: 2 }, { correct: 5 }, { correct: 0 }, { correct: 4 }, { correct: 3 }],
     maxAttempts: 2,
     hintPolicy: 'after-wrong',
     hint: { title: '<strong>مرحلة رئيسية أم إجراء؟</strong>', body: `<p>فكّروا أيّ البطاقات تصف مراحل رئيسية في مسار حياة قلم الرصاص. تذكّروا أن قلم الرصاص مصنوع من الخشب.</p>` },
@@ -688,12 +689,14 @@ const QUESTIONS = [
     },
   },
 
-  /* ═══ screen 39 · NEW DECK 29.11.26 slide 53 · peak A חלק ב' (table, the left column = dropdowns) ═══
+  /* ═══ screen 38 (was 39 until 22.12.26) · NEW DECK 29.11.26 slide 53 · peak A חלק ב' (table, the left column = dropdowns) ═══
+     Comes BEFORE the "Kanji finished the calculations" bridge, now S39 (MOE Monday 13741401193). The skin class keeps
+     its old name, mc-s39: S44 shares it.
      Producer 01.12.26: a DROPDOWN question, one list for every field: 0.027 / 0.50 / 0.029 (this reverses Elad's
      typed inputs of the same morning; the deck notes name DropdownQuestion). Row 3 (aluminium, 0.024) is plain text.
      The unit "(ק"ג CO₂)" in column 2 = the producer's 30.11 QA note. */
   {
-    screen: 39,
+    screen: 38,
     type: 'dropdown',
     secClass: 'mc-s39 mc-ddt-q',
     stem: `<p class="mc-q-blue mc-part"><strong>الجزء ب</strong></p>
