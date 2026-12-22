@@ -133,12 +133,13 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
   rule). Text fixes in 02-002, 03-004, 03-006, 07-001 and the consensus alt; Arabic rows: 03-002 الكوبالت, 01-003 المناسب, 03-001 no tatweel. 22 Kata item PATCHes
   (he 10 + ar 12) sent 21.12, Kata = `metadata/`. Its three open decisions were settled 22.12 (below). Record:
   `../../../QA/2026-12-21_lane6-materials-climate-01/STATUS.md`.
-- **22.12.2026 (the last MOE Monday items, branch `vadimr/fix/moe-monday-2026-12-22`, NOT live yet):** 02-002 has six cards (the
+- **22.12.2026 (the last MOE Monday items, PR #5, LIVE):** 02-002 has six cards (the
   transport card is out); S13 shows `unit-assets/img/graph-ai-summary-marked.png` (yellow marks, drawn by us, with two misspellings added on purpose: الإلكتورنية, المصرد; S32
   keeps the unmarked picture); in 06 part ב is S38 and the "Kanji finished the calculations" bridge S39 (they changed places).
   Saved progress from before is upgraded: `RESUME_LAYOUT` in 02 / 06 `script.js`, `upgradePayload` in `70-platform.js`.
   **Any later move of a screen or a drag card needs the same** (answers are saved by screen number, cards by index).
-  Kata PATCHes (he 2, ar 3) are prepared, not sent. Record: `../../../QA/2026-12-22_lane17-materials-climate-01/STATUS.md`.
+  Kata PATCHes (he 2, ar 3) sent 22.12, Kata = `metadata/`. Package
+  `../../deployments/2026-12-22` (106 files, `main` `d2c565c`), live rounds 6/6. Rolling back to `2026-12-21` would misread new saved progress. Record: `../../../QA/2026-12-22_lane17-materials-climate-01/STATUS.md`.
 - Reporting and resume follow `Documentation/reporting-and-resume/` (the guide and the 03.11 hardening document).
 
 ## Platform layer (reporting and resume)
@@ -155,7 +156,7 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Each component's last forward click reports `completed` and navigates nowhere; 03 can end on S22 (`XAPI_STOP`).
   `?dev=1` without `?registration` keeps the walk across components.
 - Records: `docs-and-tools/REPORTING-RESUME.md`, `CATALOGUE-MAP.md`, `KATA-REGISTRATION.md`, `OPTIMIZATION-REPORT.md`.
-- **State (21.12.2026): live on the CDN as a draft.** `gs://dgt-gcp-moe-metodica/720/ar/science/materials-climate/01/`;
+- **Live package since 22.12.2026: `2026-12-22`** (above). The state on 21.12: **live on the CDN as a draft.** `gs://dgt-gcp-moe-metodica/720/ar/science/materials-climate/01/`;
   package `../../deployments/2026-12-21` (105 files, from `main` `790c2db`; bucket and public CDN 105/105); live rounds
   9/9 (`../../kata-rounds/2026-12-21/`). Before: `2026-12-20`.
 - Kata: 7 **draft** Arabic components inside the Hebrew unit. Every Kata write and every CDN upload only on the owner's word. Key:
