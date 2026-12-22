@@ -23,7 +23,7 @@
 
    Definition-only. Seams it reads (each component's script.js):
      PART_CONFIG, SCREEN_TO_SUBCONTENT, XAPI_QMAP, XAPI_DND, XAPI_EVAL_ITEMS, PART_PASS,
-     XAPI_PART_PASS (05), XAPI_STOP (03)
+     XAPI_PART_PASS (05), XAPI_STOP (03), RESUME_LAYOUT (02, 06)
    Seams it provides: partExit, partResult, stopBlocks, endComponentAtStop, stopButton,
      lastScreenButton, capturePartPayload, applyResumeVars, applyResumeDom, restoreScreenUI,
      repaintScreen, applyExecutionState, onQuizAnswered, onQuizCommitted, onQuizHint,
@@ -288,11 +288,26 @@ function _pick(src, fields) {
   return o;
 }
 
+/* Saved answers are keyed by SCREEN number and a drag board by token INDEX, so moving a screen or
+   removing a card would misread what is already saved. A component that did either declares
+   RESUME_LAYOUT = { v, upgrade(payload) }: capturePartPayload stamps `lay: v`, and a payload with a
+   lower stamp (or none) is upgraded, on a copy, before it is applied. */
+function _layout() { return (typeof RESUME_LAYOUT !== 'undefined' && RESUME_LAYOUT) || null; }
+function upgradePayload(st) {
+  var l = _layout();
+  if (!l || !st || (Number(st.lay) || 1) >= l.v) return st;
+  var c = _copy(st);
+  try { l.upgrade(c); } catch (e) { console.error('[resume] upgrade', e); return st; }
+  c.lay = l.v;
+  return c;
+}
+
 /* This component's payload. */
 function capturePartPayload() {
   var qs = {};
   _partQuestions().forEach(function (q) { qs[q.screen] = _pick(quizState[q.screen], RESUME_Q_FIELDS); });
   var p = { currentScreen: currentScreen, qResults: _copy(XAPI_Q_RESULTS), q: qs };
+  if (_layout()) p.lay = _layout().v;
   var mc = {};
   if (_mcHere('narr')) mc.narr = _copy(mcNarrHeard);
   if (_mcHere('car') && mcCar.s4) mc.car = { k: mcCar.s4.k || 0, seen: mcCar.s4.seen || 0 };
@@ -550,6 +565,7 @@ function repaintScreen(n) {
 /* Replay a saved payload onto this component (materials-uses-01's / character-materials-02's). */
 function applyExecutionState(st, screenOverride) {
   if (!st) return;
+  st = upgradePayload(st);
   _restoring = true;
   var _origSend = window.sendStatement720;
   window.sendStatement720 = function () {};

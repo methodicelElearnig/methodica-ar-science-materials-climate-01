@@ -113,7 +113,7 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 | 05 | 001 | 30-31 | S31: multi -> choice |
 | 05 | 002 | 32 | S32: dropdown, any order -> performance |
 | 05 | 003 | 33 | S33: single -> choice |
-| 06 | 001 | 34-40 | q1 S36: single -> choice; q2 S39: dropdown -> performance; q3 S40: dnd -> sequencing |
+| 06 | 001 | 34-40 | q1 S36: single -> choice; q2 S38: dropdown -> performance; q3 S40: dnd -> sequencing |
 | 07 | 001 | 41-45 | q1 S43: single -> choice; q2 S44: dropdown -> performance; q3 S45: dropdown -> performance |
 
 - **Thresholds promised on screen** (Arabic "على الأقل"): 02 4 of 5, 03 3 to go on, 06 and 07 2 of 3. 01, 04 and 05 promise none.
@@ -126,14 +126,19 @@ Items are `<component>-NNN` in `metadata/`. 24 graded questions = 24 metadata qu
 - Line endings are LF (`.gitattributes`). Build packages from a fresh checkout.
 - `metadata/` in the repo must equal Kata. Kata is the source of truth once the unit is registered: sync Kata -> repo,
   never the other way as a side effect of a code change.
-- One `?v=` value on every code reference, the same in all seven pages (now `2026122101ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
+- One `?v=` value on every code reference, the same in all seven pages (now `2026122201ar`, also on `XAPI_METADATA_FILE`), bumped with any code change.
 - **21.12.2026 (MOE Monday items, PR #3, LIVE):** every multi-dropdown question is Kata `performance`
   (stepId = the old matching source label, so the xAPI string is unchanged); `_canonTargets` reads `response`. The
   item of 06 / 07 (one item = the whole promised set) reports the gate's result (`_itemIsPartSet`, proportion-01's
   rule). Text fixes in 02-002, 03-004, 03-006, 07-001 and the consensus alt; Arabic rows: 03-002 الكوبالت, 01-003 المناسب, 03-001 no tatweel. 22 Kata item PATCHes
-  (he 10 + ar 12) sent 21.12, Kata = `metadata/`. Open (decisions): 02-003 yellow marks (vendor art: the producer's
-  `a00a15a` redraw lost them), 02-002 transport card, 06 S38 wording. Record:
+  (he 10 + ar 12) sent 21.12, Kata = `metadata/`. Its three open decisions were settled 22.12 (below). Record:
   `../../../QA/2026-12-21_lane6-materials-climate-01/STATUS.md`.
+- **22.12.2026 (the last MOE Monday items, branch `vadimr/fix/moe-monday-2026-12-22`, NOT live yet):** 02-002 has six cards (the
+  transport card is out); S13 shows `unit-assets/img/graph-ai-summary-marked.png` (yellow marks, drawn by us, with two misspellings added on purpose: الإلكتورنية, المصرد; S32
+  keeps the unmarked picture); in 06 part ב is S38 and the "Kanji finished the calculations" bridge S39 (they changed places).
+  Saved progress from before is upgraded: `RESUME_LAYOUT` in 02 / 06 `script.js`, `upgradePayload` in `70-platform.js`.
+  **Any later move of a screen or a drag card needs the same** (answers are saved by screen number, cards by index).
+  Kata PATCHes (he 2, ar 3) are prepared, not sent. Record: `../../../QA/2026-12-22_lane17-materials-climate-01/STATUS.md`.
 - Reporting and resume follow `Documentation/reporting-and-resume/` (the guide and the 03.11 hardening document).
 
 ## Platform layer (reporting and resume)

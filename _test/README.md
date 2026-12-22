@@ -11,7 +11,7 @@
 | `verify-report.js` | jsdom. Every component walked right / retry / wrong by the scripted learner: each `answered.last` response = Kata's pattern character for character, items opened and closed once in order, the component result from each promise (stated in the suite, not read from the page), the gates at their edges, the stop in 03, the hint once, Back, the shut end button. `node _test/verify-report.js 03` runs one component. |
 | `resume-flow.js` | jsdom. Reloads on the same storage: the gates (narration, carousel, flip cards, text boxes), pending and finished answers, the any-order key, the stop, the end button, the companion with and without its mirror, hints, and the gates saved at once. |
 | `write-guard.js` | jsdom. No write before the restore, a failed read closes the writes, the leave save through `-l`, the page head (preloads, cover net), lazy boot media. Family suite, from materials-uses-01. |
-| `mutations.js` | Negative tests: 25 mutations of the real source, each must make its suite fail. Restores every file. `node _test/mutations.js <text>` runs the ones whose name or suite contains the text. |
+| `mutations.js` | Negative tests: 32 mutations of the real source, each must make its suite fail. Restores every file. `node _test/mutations.js <text>` runs the ones whose name or suite contains the text. |
 | `boot-walk.js` | A tool, real Chrome, served from a subpath: what each component's boot downloads, then every screen opened through `goTo`. |
 | `css-snapshot.js` | A tool: computed style of every element in every state, in Chrome, for a before / after diff. |
 | `harness.js` | Shared jsdom boot through the REAL loader (materials-uses-01's). |

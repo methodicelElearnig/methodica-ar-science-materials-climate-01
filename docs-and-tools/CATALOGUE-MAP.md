@@ -26,7 +26,7 @@ Source of truth: each component's `script.js` (`SCREEN_TO_SUBCONTENT`, `XAPI_QMA
 | 05 | 001 | 30–31 | q1 (S31) | multi → choice | |
 | 05 | 002 | 32 | q1 | dropdown, any order → matching | canonical when correct |
 | 05 | 003 | 33 | q1 | single → choice | |
-| 06 | 001 | 34–40 | q1 (S36), q2 (S39), q3 (S40) | single → choice; dropdown → matching; dnd → sequencing | |
+| 06 | 001 | 34–40 | q1 (S36), q2 (S38), q3 (S40) | single → choice; dropdown → matching; dnd → sequencing | |
 | 07 | 001 | 41–45 | q1 (S43), q2 (S44), q3 (S45) | single → choice; dropdown → matching; dropdown → performance | S45: the four values in step order |
 
 Every screen 0–45 is mapped to exactly one item; every catalogue question is mapped to exactly one screen.
